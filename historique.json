@@ -1,0 +1,255 @@
+{
+ "source": "ANSM, data.ansm (historique des déclarations de ruptures)",
+ "fichiers": {
+  "historique": "https://ansm.sante.fr/uploads/2026/03/03/260302-cada26v21-data-ansm-historique-ruptures-2026.xlsx",
+  "synthese": "https://ansm.sante.fr/uploads/2026/03/03/260302-cada26v21-data-ansm-ruptures-2026.xlsx"
+ },
+ "calcule_le": "2026-11-29T19:49+00:00",
+ "indicateurs": {
+  "premiere_annee": 2014,
+  "premiere_total": 436,
+  "pic_annee": 2023,
+  "pic_total": 4925,
+  "multiplication": 11.3,
+  "derniere_annee": 2024,
+  "derniere_total": 3809,
+  "part_risques_derniere": 72
+ },
+ "annees": [
+  {
+   "annee": 2014,
+   "rupture": 345,
+   "risque": 91,
+   "total": 436
+  },
+  {
+   "annee": 2015,
+   "rupture": 333,
+   "risque": 58,
+   "total": 391
+  },
+  {
+   "annee": 2016,
+   "rupture": 356,
+   "risque": 69,
+   "total": 425
+  },
+  {
+   "annee": 2017,
+   "rupture": 425,
+   "risque": 108,
+   "total": 533
+  },
+  {
+   "annee": 2018,
+   "rupture": 693,
+   "risque": 169,
+   "total": 862
+  },
+  {
+   "annee": 2019,
+   "rupture": 1222,
+   "risque": 275,
+   "total": 1497
+  },
+  {
+   "annee": 2020,
+   "rupture": 874,
+   "risque": 1511,
+   "total": 2385
+  },
+  {
+   "annee": 2021,
+   "rupture": 963,
+   "risque": 1205,
+   "total": 2168
+  },
+  {
+   "annee": 2022,
+   "rupture": 1621,
+   "risque": 2140,
+   "total": 3761
+  },
+  {
+   "annee": 2023,
+   "rupture": 1581,
+   "risque": 3344,
+   "total": 4925
+  },
+  {
+   "annee": 2024,
+   "rupture": 1076,
+   "risque": 2733,
+   "total": 3809
+  }
+ ],
+ "causes": {
+  "annee": 2024,
+  "total": 4172,
+  "lignes": [
+   {
+    "libelle": "Augmentation du volume de vente",
+    "nombre": 1150
+   },
+   {
+    "libelle": "Capacité de production insuffisante",
+    "nombre": 1110
+   },
+   {
+    "libelle": "Autre",
+    "nombre": 1063
+   },
+   {
+    "libelle": "Défaut d'approvisionnement en matière première",
+    "nombre": 232
+   },
+   {
+    "libelle": "Problème qualité : analyse non conforme",
+    "nombre": 173
+   },
+   {
+    "libelle": "Transfert de site",
+    "nombre": 95
+   },
+   {
+    "libelle": "Autres",
+    "nombre": 349
+   }
+  ]
+ },
+ "classes": {
+  "annee": 2024,
+  "total": 3794,
+  "lignes": [
+   {
+    "libelle": "Système cardiovasculaire",
+    "nombre": 922
+   },
+   {
+    "libelle": "Systeme nerveux",
+    "nombre": 844
+   },
+   {
+    "libelle": "Anti-infectieux a usage systemique",
+    "nombre": 488
+   },
+   {
+    "libelle": "Voies digestives et métabolisme",
+    "nombre": 364
+   },
+   {
+    "libelle": "Antineoplasiques et immunomodulateurs",
+    "nombre": 342
+   },
+   {
+    "libelle": "Divers",
+    "nombre": 177
+   },
+   {
+    "libelle": "Sang et organes hematopoietiques",
+    "nombre": 149
+   },
+   {
+    "libelle": "Autres",
+    "nombre": 508
+   }
+  ]
+ },
+ "mesures": {
+  "annee": 2024,
+  "total": 2819,
+  "lignes": [
+   {
+    "libelle": "Contingentement quantitatif",
+    "nombre": 2133
+   },
+   {
+    "libelle": "Mise en place d'un stock de dépannage",
+    "nombre": 355
+   },
+   {
+    "libelle": "Importation",
+    "nombre": 114
+   },
+   {
+    "libelle": "Flexibilité réglementaire",
+    "nombre": 84
+   },
+   {
+    "libelle": "Contingentement qualitatif",
+    "nombre": 64
+   },
+   {
+    "libelle": "Autres",
+    "nombre": 69
+   }
+  ]
+ },
+ "recurrents": {
+  "periode": "2021 à 2024",
+  "nombre_declarations": 12465,
+  "nombre_medicaments": 5377,
+  "lignes": [
+   {
+    "nom": "Chlorure de sodium 0,9 % lavoisier, solution pour perfusion",
+    "declarations": 19,
+    "derniere": "12/2024",
+    "cause": "Augmentation du volume de vente"
+   },
+   {
+    "nom": "Visipaque 320 mg d'i/ml, solution injectable",
+    "declarations": 16,
+    "derniere": "12/2024",
+    "cause": "Autre"
+   },
+   {
+    "nom": "Ultravist 300 (300 mg d'iode/ml), solution injectable",
+    "declarations": 16,
+    "derniere": "11/2024",
+    "cause": "Capacité de production insuffisante"
+   },
+   {
+    "nom": "Ezetimibe sandoz 10 mg, comprimé",
+    "declarations": 16,
+    "derniere": "10/2024",
+    "cause": "Autre"
+   },
+   {
+    "nom": "Omnipaque 300 mg d'i/ml, solution injectable",
+    "declarations": 15,
+    "derniere": "12/2024",
+    "cause": "Autre"
+   },
+   {
+    "nom": "Atorvastatine sandoz 40 mg, comprimé pelliculé quadrisécable",
+    "declarations": 15,
+    "derniere": "12/2024",
+    "cause": "Autre"
+   },
+   {
+    "nom": "Ezetimibe teva 10 mg, comprimé",
+    "declarations": 15,
+    "derniere": "11/2024",
+    "cause": "Augmentation du volume de vente"
+   },
+   {
+    "nom": "Hyqvia 100 mg/ml, soution pour perfusion par voie sous-cutanée",
+    "declarations": 15,
+    "derniere": "04/2024",
+    "cause": "Augmentation du volume de vente"
+   },
+   {
+    "nom": "Visipaque 270 mg d'i/ml, solution injectable",
+    "declarations": 14,
+    "derniere": "12/2024",
+    "cause": "Autre"
+   },
+   {
+    "nom": "Fluvastatine sandoz lp 80 mg, comprimé pelliculé à libération prolongée",
+    "declarations": 13,
+    "derniere": "12/2024",
+    "cause": "Autre"
+   }
+  ]
+ }
+}

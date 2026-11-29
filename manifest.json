@@ -1,0 +1,15 @@
+{
+  "name": "Accès Santé IDF",
+  "short_name": "Accès Santé",
+  "description": "Médicaments en rupture et médecin traitant en Île-de-France, d'après les données officielles.",
+  "lang": "fr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f5f7fb",
+  "theme_color": "#0f3d91",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}

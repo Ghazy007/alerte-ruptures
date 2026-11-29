@@ -1,0 +1,31 @@
+name: Analyse historique ANSM
+
+# L'ANSM publie son historique une fois par an : une analyse par semaine suffit.
+on:
+  schedule:
+    - cron: "43 5 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  analyse:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Installer les dépendances
+        run: pip install -r requirements.txt
+      - name: Analyser l'historique des ruptures
+        run: python analyse_historique.py
+      - name: Enregistrer le résultat
+        run: |
+          git config user.name "robot-ruptures"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add historique.json
+          git diff --cached --quiet || git commit -m "Analyse historique ANSM $(date -u +'%Y-%m-%d')"
+          git pull --rebase
+          git push

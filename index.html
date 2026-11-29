@@ -6,6 +6,9 @@
   <title>Accès Santé IDF — médicaments en rupture et médecin traitant</title>
   <meta name="description" content="Vérifiez si votre médicament est en rupture et trouvez une maison de santé, un centre de santé ou votre CPTS pour obtenir un médecin traitant en Île-de-France.">
   <meta name="theme-color" content="#0f3d91">
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="icon-192.png">
+  <link rel="apple-touch-icon" href="icon-192.png">
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
   <style>
     :root {
@@ -112,6 +115,42 @@
     th { color: var(--doux); font-weight: 600; font-size: .85rem; }
     td.oui { color: var(--vert); font-weight: 600; }
 
+    .kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 10px; margin-top: 12px; }
+    .kpi { background: var(--fond); border-radius: 12px; padding: 14px; }
+    .kpi strong { display: block; font-size: 1.6rem; color: var(--bleu); line-height: 1.15; }
+    .kpi span { color: var(--doux); font-size: .88rem; }
+    .graphe { position: relative; height: 300px; }
+    .graphe.grand { height: 340px; } .graphe.moyen { height: 240px; }
+    .deux { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+    .deux .bloc { margin-bottom: 18px; }
+    .petit { font-size: .88rem; margin-top: 0; }
+    .defile { overflow-x: auto; }
+    @media (max-width: 760px) { .deux { grid-template-columns: 1fr; } .graphe { height: 320px; } }
+    .comment { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; margin-bottom: 18px; }
+    .etape { background: var(--carte); border: 1px solid var(--bord); border-radius: var(--rayon); padding: 14px 16px; }
+    .etape b { display: block; margin-bottom: 2px; }
+    .etape .num { display: inline-grid; place-items: center; width: 24px; height: 24px; border-radius: 50%;
+                  background: var(--bleu-clair); color: var(--bleu); font-weight: 700; font-size: .85rem; margin-bottom: 6px; }
+    .que-faire { margin-top: 8px; font-size: .88rem; background: var(--fond); border-radius: 8px; padding: 8px 10px; }
+    .carte-haut { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+    .suivre { border: 1px solid var(--bord); background: #fff; border-radius: 999px; padding: 4px 10px;
+              font-size: .82rem; cursor: pointer; white-space: nowrap; }
+    .suivre[aria-pressed=true] { background: #fff8e1; border-color: #f0c040; }
+    .mes-suivis { border: 1px solid #f0c040; background: #fffdf3; }
+    .mes-suivis ul { margin: 8px 0 0; padding-left: 18px; }
+    .change { color: var(--rouge); font-weight: 600; }
+    .glossaire { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 10px; margin-top: 10px; }
+    .glossaire div { background: var(--fond); border-radius: 12px; padding: 12px 14px; font-size: .9rem; }
+    details.aide { margin-top: 12px; }
+    details.aide summary { cursor: pointer; font-weight: 600; color: var(--accent); }
+    .garde { border-left: 4px solid var(--rouge); }
+    .services { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; margin-top: 12px; }
+    .service { background: #fff; border: 1px solid var(--bord); border-radius: 12px; padding: 14px 16px; display: flex; flex-direction: column; gap: 6px; }
+    .etat { align-self: flex-start; font-size: .75rem; font-weight: 700; padding: 3px 9px; border-radius: 999px; }
+    .etat.ok { color: var(--vert); background: var(--vert-fond); }
+    .etat.prep { color: var(--orange); background: var(--orange-fond); }
+    .etat.part { color: var(--violet); background: var(--violet-fond); }
+    .service .besoin { font-size: .82rem; color: var(--doux); border-top: 1px dashed var(--bord); padding-top: 6px; margin-top: auto; }
     footer { color: var(--doux); font-size: .85rem; padding: 10px 0 40px; }
     .avertissement { background: var(--gris-fond); border-radius: 12px; padding: 14px 16px; margin-bottom: 12px; }
     .leaflet-popup-content { font-family: inherit; font-size: .9rem; }
@@ -127,6 +166,8 @@
       <nav>
         <a href="#medicaments" data-vers="medicaments">Médicaments</a>
         <a href="#medecin" data-vers="medecin">Médecin traitant</a>
+        <a href="#tableau" data-vers="tableau">Tableau de bord</a>
+        <a href="#services">Services</a>
         <a href="#pourquoi">Pourquoi ce site ?</a>
       </nav>
     </div>
@@ -149,10 +190,24 @@
       💊 Médicaments<small>Rupture, tension, retour</small></button>
     <button class="onglet" role="tab" id="t-medecin" aria-controls="medecin" aria-selected="false">
       🩺 Médecin traitant<small>Carte et démarches</small></button>
+    <button class="onglet" role="tab" id="t-tableau" aria-controls="tableau" aria-selected="false">
+      📊 Tableau de bord<small>10 ans de ruptures</small></button>
   </div>
 
   <!-- ===================== MÉDICAMENTS ===================== -->
   <section id="medicaments" class="panneau" role="tabpanel" aria-labelledby="t-medicaments">
+    <div class="comment" aria-label="Comment ça marche">
+      <div class="etape"><span class="num">1</span><b>Cherchez votre médicament</b><span class="doux">Tapez son nom ou sa molécule, comme sur la boîte.</span></div>
+      <div class="etape"><span class="num">2</span><b>Lisez son statut</b><span class="doux">Rouge : en rupture. Orange : quantité limitée. Vert : de retour.</span></div>
+      <div class="etape"><span class="num">3</span><b>Sachez quoi faire</b><span class="doux">Chaque fiche dit quoi faire, et ☆ Suivre vous prévient des changements.</span></div>
+    </div>
+
+    <div class="bloc mes-suivis" id="mes-suivis" hidden>
+      <h3>⭐ Mes médicaments suivis</h3>
+      <p class="doux petit" id="suivis-info">Enregistrés uniquement sur cet appareil, sans compte.</p>
+      <ul id="suivis-liste"></ul>
+    </div>
+
     <div class="bloc">
       <h2>Rechercher un médicament</h2>
       <p class="doux" id="maj-medicaments">Chargement des données de l'ANSM…</p>
@@ -161,6 +216,29 @@
       <div class="filtres" id="filtres" role="group" aria-label="Filtrer par statut"></div>
       <p class="infos" id="infos"></p>
       <ul class="grille" id="liste"></ul>
+    </div>
+
+    <div class="bloc">
+      <h2>Que veut dire chaque statut ?</h2>
+      <div class="glossaire">
+        <div><span class="badge b-rupture">Rupture de stock</span><p>Le médicament manque : la pharmacie ne peut pas en obtenir pour le moment.</p></div>
+        <div><span class="badge b-tension">Tension d'approvisionnement</span><p>Il est encore disponible, mais en quantité limitée. Des manques ponctuels sont possibles.</p></div>
+        <div><span class="badge b-remise">Remise à disposition</span><p>Il est de nouveau livré aux pharmacies. Le retour en rayon peut prendre quelques jours.</p></div>
+        <div><span class="badge b-arret">Arrêt de commercialisation</span><p>Il ne sera plus vendu. Votre médecin vous prescrira un autre traitement.</p></div>
+      </div>
+      <details class="aide">
+        <summary>Mon médicament est en rupture : que faire ?</summary>
+        <ol>
+          <li><b>N'arrêtez pas et ne changez pas</b> votre traitement de vous-même.</li>
+          <li><b>Parlez-en à votre pharmacien</b> : il peut chercher le médicament chez un confrère ou vous proposer un générique équivalent.</li>
+          <li><b>Ouvrez la fiche ANSM</b> du médicament : elle indique les alternatives officielles et la date de retour prévue quand elle est connue.</li>
+          <li><b>Consultez votre médecin</b> si aucune solution n'est trouvée : il peut prescrire une alternative adaptée.</li>
+        </ol>
+      </details>
+      <details class="aide">
+        <summary>Mon médicament n'apparaît pas, mais ma pharmacie ne l'a pas</summary>
+        <p>L'ANSM ne liste que les médicaments essentiels. Une rupture peut aussi être locale, chez un grossiste ou une pharmacie. Votre pharmacien peut vérifier auprès de ses confrères.</p>
+      </details>
     </div>
   </section>
 
@@ -182,6 +260,12 @@
       <div id="carte" role="region" aria-label="Carte des structures de santé"></div>
       <p class="infos" id="infos-carte">Chargement de la carte…</p>
       <ul class="proches" id="proches"></ul>
+    </div>
+
+    <div class="bloc garde">
+      <h2>Besoin d'un médecin ce soir ou ce week-end ?</h2>
+      <p>Après 20 h en semaine, le samedi après-midi, le dimanche et les jours fériés en Île-de-France : <b>appelez le 15 avant de vous déplacer</b>. Le médecin régulateur vous conseille, vous oriente vers une maison médicale de garde ou envoie un médecin à domicile si besoin.</p>
+      <p class="doux petit">Urgence vitale : 15 ou 112. Sourds et malentendants : 114 (SMS). Source : <a href="https://www.iledefrance.ars.sante.fr/besoin-de-soins" target="_blank" rel="noopener">ARS Île-de-France</a>.</p>
     </div>
 
     <div class="bloc">
@@ -208,6 +292,61 @@
     </div>
   </section>
 
+
+  <!-- ===================== TABLEAU DE BORD ===================== -->
+  <section id="tableau" class="panneau" role="tabpanel" aria-labelledby="t-tableau" hidden>
+    <div class="bloc">
+      <h2 id="tb-titre">Les ruptures de médicaments en France</h2>
+      <p class="doux" id="tb-source">Chargement de l'historique de l'ANSM…</p>
+      <div class="kpis" id="tb-kpis"></div>
+    </div>
+    <div class="bloc">
+      <h3 id="g1-titre">Déclarations de ruptures et de risques de rupture par an</h3>
+      <p class="doux petit">Un « risque de rupture » est signalé par le laboratoire avant que le stock ne manque ; une « rupture » est effective.</p>
+      <div class="graphe grand"><canvas id="g-annees" aria-label="Déclarations par année"></canvas></div>
+    </div>
+    <div class="deux">
+      <div class="bloc"><h3 id="g2-titre">Pourquoi les médicaments manquent</h3>
+        <div class="graphe"><canvas id="g-causes" aria-label="Causes des ruptures"></canvas></div></div>
+      <div class="bloc"><h3 id="g3-titre">Les classes de médicaments les plus touchées</h3>
+        <div class="graphe"><canvas id="g-classes" aria-label="Classes thérapeutiques"></canvas></div></div>
+    </div>
+    <div class="bloc"><h3 id="g4-titre">Ce que fait l'ANSM face aux ruptures</h3>
+      <div class="graphe moyen"><canvas id="g-mesures" aria-label="Mesures prises"></canvas></div></div>
+    <div class="bloc">
+      <h3 id="g5-titre">Les médicaments les plus souvent déclarés en rupture</h3>
+      <div class="defile"><table id="tb-recurrents">
+        <thead><tr><th>Médicament</th><th>Déclarations</th><th>Dernière</th><th>Cause principale</th></tr></thead>
+        <tbody></tbody></table></div>
+    </div>
+  </section>
+
+  <!-- ===================== SERVICES ===================== -->
+  <section id="services" class="bloc">
+    <h2>Nos services</h2>
+    <p class="doux">Ce qui est disponible aujourd'hui, et ce qui arrive. Les services en préparation demandent un partenariat ou une autorisation avant d'être lancés.</p>
+    <div class="services">
+      <div class="service"><span class="etat ok">Disponible</span><b>Statut des médicaments</b><span class="doux">Rupture, tension ou retour, mis à jour toutes les 3 heures.</span></div>
+      <div class="service"><span class="etat ok">Disponible</span><b>Mes médicaments suivis</b><span class="doux">☆ Suivre un médicament : le site vous signale tout changement à votre prochaine visite.</span></div>
+      <div class="service"><span class="etat ok">Disponible</span><b>Carte des maisons et centres de santé</b><span class="doux">762 structures et CPTS d'Île-de-France, avec téléphone et itinéraire.</span></div>
+      <div class="service"><span class="etat ok">Disponible</span><b>Tableau de bord des ruptures</b><span class="doux">Dix ans d'historique officiel de l'ANSM, analysés automatiquement.</span></div>
+      <div class="service"><span class="etat ok">Disponible</span><b>Application sur téléphone</b><span class="doux">Menu du navigateur → « Ajouter à l'écran d'accueil ». Fonctionne même hors connexion.</span></div>
+      <div class="service"><span class="etat prep">En préparation</span><b>Alerte sur votre téléphone</b><span class="doux">Une notification dès que votre médicament revient, même sans ouvrir le site.</span>
+        <span class="besoin">À mettre en place : un service d'envoi de notifications.</span></div>
+      <div class="service"><span class="etat prep">En préparation</span><b>« Ce médecin accepte de nouveaux patients »</b><span class="doux">Les patients signalent, sans donnée personnelle, les cabinets qui acceptent, pour éviter des dizaines d'appels.</span>
+        <span class="besoin">À mettre en place : modération des signalements et cadre RGPD.</span></div>
+      <div class="service"><span class="etat part">Partenariat nécessaire</span><b>Le médicament en stock près de chez vous</b><span class="doux">Savoir quelle pharmacie l'a en stock avant de vous déplacer.</span>
+        <span class="besoin">Nécessite : un accord avec des pharmacies ou un fournisseur de données de stock.</span></div>
+      <div class="service"><span class="etat part">Partenariat nécessaire</span><b>Espace CPTS</b><span class="doux">Un outil pour les CPTS : patients en attente, places déclarées par les médecins, indicateurs pour l'Assurance maladie.</span>
+        <span class="besoin">Nécessite : CPTS pilotes et hébergement certifié pour les données de santé (HDS).</span></div>
+      <div class="service"><span class="etat prep">En préparation</span><b>Toute la France</b><span class="doux">La carte étendue à toutes les régions, à partir du répertoire FINESS national.</span>
+        <span class="besoin">À mettre en place : intégration des données nationales.</span></div>
+      <div class="service"><span class="etat prep">En préparation</span><b>Version « facile à lire »</b><span class="doux">Des textes plus simples et une lecture à voix haute, pour les personnes âgées ou éloignées du numérique.</span>
+        <span class="besoin">À mettre en place : rédaction et tests avec des utilisateurs.</span></div>
+    </div>
+    <p class="doux petit" style="margin-top:12px">Vous êtes une CPTS, une pharmacie ou une association et ces services vous intéressent ? <a href="https://github.com/Ghazy007/alerte-ruptures/issues" target="_blank" rel="noopener">Contactez le projet</a>.</p>
+  </section>
+
   <!-- ===================== POURQUOI ===================== -->
   <section id="pourquoi" class="bloc">
     <h2>Pourquoi ce site plutôt que celui de l'ANSM ?</h2>
@@ -219,7 +358,10 @@
         <tr><td>Lecture des statuts</td><td>Texte dans un tableau</td><td class="oui">Couleurs et filtres en un clic</td></tr>
         <tr><td>Sur téléphone</td><td>Tableau large</td><td class="oui">Pensé pour le mobile</td></tr>
         <tr><td>Médecin traitant</td><td>Non couvert</td><td class="oui">Carte de 700+ structures et démarches</td></tr>
-        <tr><td>Alerte de retour d'un médicament</td><td>Non</td><td>Bientôt</td></tr>
+        <tr><td>Analyse de 10 ans de ruptures</td><td>Fichiers Excel bruts</td><td class="oui">Tableau de bord interactif</td></tr>
+        <tr><td>Suivre ses médicaments</td><td>Non</td><td class="oui">☆ Suivre, changements signalés à la visite suivante</td></tr>
+        <tr><td>Que faire en cas de rupture</td><td>Non</td><td class="oui">Explication simple pour chaque statut</td></tr>
+        <tr><td>Notification sur le téléphone</td><td>Non</td><td>En préparation</td></tr>
         <tr><td>Détails et alternatives officielles</td><td class="oui">Oui</td><td>Lien direct vers la fiche ANSM</td></tr>
       </tbody>
     </table>
@@ -231,11 +373,14 @@
     <strong>Ce site n'est pas un conseil médical.</strong> En cas de rupture, ne modifiez jamais votre traitement seul : parlez-en à votre médecin ou à votre pharmacien. En cas d'urgence, appelez le 15.
   </div>
   Sources : <a href="https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments" target="_blank" rel="noopener">ANSM, disponibilité des produits de santé</a> ·
-  <a href="https://data.iledefrance.fr/explore/dataset/finess/" target="_blank" rel="noopener">Répertoire FINESS, open data Île-de-France</a>.
+  <a href="https://data.iledefrance.fr/explore/dataset/finess/" target="_blank" rel="noopener">Répertoire FINESS, open data Île-de-France</a> ·
+  <a href="https://data.ansm.sante.fr/" target="_blank" rel="noopener">data.ansm (historique des ruptures)</a>.
+  Code source : <a href="https://github.com/Ghazy007/alerte-ruptures" target="_blank" rel="noopener">GitHub</a>.
   Projet étudiant indépendant, sans lien avec l'ANSM, l'ARS ou l'Assurance maladie.
 </footer>
 
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
 <script>
   /* ---------- Outils ---------- */
   const normaliser = t => (t || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
@@ -249,22 +394,73 @@
 
   /* ---------- Onglets ---------- */
   function ouvrir(id) {
-    for (const p of ["medicaments", "medecin"]) {
+    for (const p of ["medicaments", "medecin", "tableau"]) {
       document.getElementById(p).hidden = p !== id;
       document.getElementById("t-" + p).setAttribute("aria-selected", p === id);
     }
     if (id === "medecin") initCarte();
+    if (id === "tableau") initTableau();
   }
   document.getElementById("t-medicaments").onclick = () => { ouvrir("medicaments"); history.replaceState(null, "", "#medicaments"); };
   document.getElementById("t-medecin").onclick = () => { ouvrir("medecin"); history.replaceState(null, "", "#medecin"); };
+  document.getElementById("t-tableau").onclick = () => { ouvrir("tableau"); history.replaceState(null, "", "#tableau"); };
   document.querySelectorAll("[data-vers]").forEach(a => a.addEventListener("click", () => ouvrir(a.dataset.vers)));
-  if (location.hash === "#medecin") ouvrir("medecin");
 
   /* ---------- Médicaments ---------- */
   const STYLES = { "Rupture de stock": "rupture", "Tension d'approvisionnement": "tension",
                    "Remise à disposition": "remise", "Arrêt de commercialisation": "arret" };
   const ORDRE = Object.keys(STYLES);
   let medicaments = [], filtreActif = "Tous";
+  const QUE_FAIRE = {
+    "Rupture de stock": "Que faire : demandez à votre pharmacien s'il peut l'obtenir ailleurs ; sinon, votre médecin peut prescrire une alternative.",
+    "Tension d'approvisionnement": "Que faire : ne faites pas de stock et prévenez votre pharmacien quelques jours avant la fin de votre boîte.",
+    "Remise à disposition": "Bonne nouvelle : il est de nouveau livré. Le retour en pharmacie peut prendre quelques jours.",
+    "Arrêt de commercialisation": "Que faire : parlez-en à votre médecin, il vous prescrira un autre traitement.",
+  };
+
+  /* Suivi local : rien ne quitte l'appareil */
+  const CLE = "acces-sante-suivis";
+  const lireSuivis = () => { try { return JSON.parse(localStorage.getItem(CLE)) || {}; } catch { return {}; } };
+  const ecrireSuivis = s => { try { localStorage.setItem(CLE, JSON.stringify(s)); } catch {} };
+  let suivis = lireSuivis();
+
+  function basculerSuivi(m, bouton) {
+    if (suivis[m.id_ansm]) delete suivis[m.id_ansm];
+    else suivis[m.id_ansm] = { nom: m.nom, statut: m.statut };
+    ecrireSuivis(suivis);
+    bouton.setAttribute("aria-pressed", !!suivis[m.id_ansm]);
+    bouton.textContent = suivis[m.id_ansm] ? "★ Suivi" : "☆ Suivre";
+    afficherSuivis([]);
+  }
+
+  function afficherSuivis(changements) {
+    const ids = Object.keys(suivis), boite = document.getElementById("mes-suivis");
+    boite.hidden = ids.length === 0;
+    if (!ids.length) return;
+    const parId = Object.fromEntries(medicaments.map(m => [m.id_ansm, m]));
+    document.getElementById("suivis-info").textContent = changements.length
+      ? `${changements.length} changement(s) depuis votre dernière visite.`
+      : "Aucun changement depuis votre dernière visite. Enregistrés uniquement sur cet appareil, sans compte.";
+    document.getElementById("suivis-liste").replaceChildren(...ids.map(id => {
+      const s = suivis[id], actuel = parId[id], li = el("li");
+      const c = changements.find(x => x.id === id);
+      li.append(el("b", "", s.nom.split(",")[0] + " : "));
+      if (!actuel) li.append(el("span", "change", "n'est plus signalé par l'ANSM (situation normalisée ou fiche retirée)"));
+      else if (c) li.append(el("span", "change", `${c.avant} → ${actuel.statut}`));
+      else li.append(el("span", "", actuel.statut));
+      return li;
+    }));
+  }
+
+  function verifierChangements() {
+    const parId = Object.fromEntries(medicaments.map(m => [m.id_ansm, m])), changements = [];
+    for (const [id, s] of Object.entries(suivis)) {
+      const actuel = parId[id];
+      if (actuel && actuel.statut !== s.statut) { changements.push({ id, avant: s.statut }); s.statut = actuel.statut; }
+    }
+    afficherSuivis(changements);
+    ecrireSuivis(suivis);
+  }
   const champ = document.getElementById("champ"), liste = document.getElementById("liste"),
         infos = document.getElementById("infos"), filtres = document.getElementById("filtres");
 
@@ -284,7 +480,12 @@
     lien.href = m.lien; lien.target = "_blank"; lien.rel = "noopener";
     const details = el("div", "details");
     details.append(`${m.domaine || "Domaine non précisé"} · mis à jour le ${m.mise_a_jour} · `, lien);
-    li.append(el("span", "badge b-" + style, m.statut), el("div", "nom", m.nom), details);
+    const haut = el("div", "carte-haut"), bouton = el("button", "suivre", suivis[m.id_ansm] ? "★ Suivi" : "☆ Suivre");
+    bouton.setAttribute("aria-pressed", !!suivis[m.id_ansm]);
+    bouton.setAttribute("aria-label", "Suivre ce médicament");
+    bouton.onclick = () => basculerSuivi(m, bouton);
+    haut.append(el("span", "badge b-" + style, m.statut), bouton);
+    li.append(haut, el("div", "nom", m.nom), details, el("div", "que-faire", QUE_FAIRE[m.statut] || ""));
     return li;
   }
   function afficher() {
@@ -306,7 +507,7 @@
       `${medicaments.length} médicaments signalés par l'ANSM · mise à jour le ${dateFr(d.collecte_le)}`;
     document.getElementById("c-rupture").textContent = medicaments.filter(m => m.statut === "Rupture de stock").length;
     document.getElementById("c-tension").textContent = medicaments.filter(m => m.statut === "Tension d'approvisionnement").length;
-    creerFiltres(); afficher(); champ.addEventListener("input", afficher);
+    creerFiltres(); afficher(); verifierChangements(); champ.addEventListener("input", afficher);
   }).catch(() => { document.getElementById("maj-medicaments").textContent = "Données indisponibles pour le moment, réessayez dans quelques minutes."; });
 
   /* ---------- Médecin traitant : carte ---------- */
@@ -396,6 +597,87 @@
     const lon = trouvees.reduce((t, s) => t + s.lon, 0) / trouvees.length;
     allerA(lat, lon, 14);
   });
+
+  /* ---------- Tableau de bord ---------- */
+  let tableauPret = false;
+  const nf = n => n.toLocaleString("fr-FR");
+  const GRIS = "#9aa4b5", BLEU = "#1f5fd6", ROUGE = "rgba(198,40,40,.85)", ORANGE = "rgba(234,140,40,.75)";
+
+  function barresHorizontales(id, bloc, accent) {
+    const lignes = bloc.lignes;
+    new Chart(document.getElementById(id), {
+      type: "bar",
+      data: { labels: lignes.map(l => l.libelle),
+              datasets: [{ data: lignes.map(l => l.nombre),
+                           backgroundColor: lignes.map((l, i) => i === 0 && accent ? BLEU : GRIS), borderRadius: 4 }] },
+      options: { indexAxis: "y", maintainAspectRatio: false, plugins: { legend: { display: false },
+        tooltip: { callbacks: { label: c => `${nf(c.raw)} déclarations (${Math.round(100 * c.raw / bloc.total)} %)` } } },
+        scales: { x: { grid: { color: "#eef1f5" }, ticks: { callback: v => nf(v) } },
+                  y: { grid: { display: false }, ticks: { autoSkip: false, callback(v) {
+                    const t = this.getLabelForValue(v); return t.length > 34 ? t.slice(0, 33) + "…" : t; } } } } }
+    });
+  }
+
+  function initTableau() {
+    if (tableauPret) return;
+    tableauPret = true;
+    fetch("historique.json", { cache: "no-store" }).then(r => r.json()).then(d => {
+      const i = d.indicateurs, a = d.annees;
+      document.getElementById("tb-titre").textContent =
+        `Les déclarations de ruptures ont été multipliées par ${String(i.multiplication).replace(".", ",")} entre ${i.premiere_annee} et ${i.pic_annee}`;
+      document.getElementById("tb-source").textContent =
+        `Source : ${d.source}. Analyse recalculée automatiquement le ${dateFr(d.calcule_le)}.`;
+
+      const kpis = [
+        [nf(i.pic_total), `déclarations en ${i.pic_annee}, le pic (contre ${nf(i.premiere_total)} en ${i.premiere_annee})`],
+        [nf(i.derniere_total), `déclarations en ${i.derniere_annee}`],
+        [`${i.part_risques_derniere} %`, `de signalements anticipés (risques) en ${i.derniere_annee}`],
+        [nf(d.recurrents.nombre_declarations), `déclarations détaillées analysées (${d.recurrents.periode})`],
+      ];
+      document.getElementById("tb-kpis").replaceChildren(...kpis.map(([v, t]) => {
+        const k = el("div", "kpi"); k.append(el("strong", "", v), el("span", "", t)); return k; }));
+
+      document.getElementById("g1-titre").textContent =
+        `Pic de ${nf(i.pic_total)} déclarations en ${i.pic_annee}, en baisse à ${nf(i.derniere_total)} en ${i.derniere_annee}`;
+      new Chart(document.getElementById("g-annees"), {
+        type: "bar",
+        data: { labels: a.map(x => x.annee), datasets: [
+          { label: "Ruptures", data: a.map(x => x.rupture), backgroundColor: ROUGE, borderRadius: 3 },
+          { label: "Risques de rupture", data: a.map(x => x.risque), backgroundColor: ORANGE, borderRadius: 3 } ] },
+        options: { maintainAspectRatio: false, plugins: { legend: { position: "bottom" },
+          tooltip: { callbacks: { footer: it => `Total : ${nf(it.reduce((s, x) => s + x.raw, 0))}` } } },
+          scales: { x: { stacked: true, grid: { display: false } },
+                    y: { stacked: true, grid: { color: "#eef1f5" }, ticks: { callback: v => nf(v) } } } }
+      });
+
+      const c = d.causes.lignes[0];
+      document.getElementById("g2-titre").textContent =
+        `En ${d.causes.annee}, 1re cause : ${c.libelle.toLowerCase()} (${Math.round(100 * c.nombre / d.causes.total)} %)`;
+      barresHorizontales("g-causes", d.causes, true);
+      const k = d.classes.lignes[0];
+      document.getElementById("g3-titre").textContent =
+        `En ${d.classes.annee}, les médicaments du ${k.libelle.toLowerCase()} en tête`;
+      barresHorizontales("g-classes", d.classes, true);
+      const m = d.mesures.lignes[0];
+      document.getElementById("g4-titre").textContent =
+        `En ${d.mesures.annee}, ${Math.round(100 * m.nombre / d.mesures.total)} % des mesures prises : ${m.libelle.toLowerCase()}`;
+      barresHorizontales("g-mesures", d.mesures, true);
+
+      document.querySelector("#tb-recurrents tbody").replaceChildren(...d.recurrents.lignes.map(r => {
+        const tr = el("tr");
+        for (const v of [r.nom, r.declarations, r.derniere, r.cause]) tr.append(el("td", "", String(v)));
+        return tr; }));
+      document.getElementById("g5-titre").textContent =
+        `Les médicaments les plus souvent déclarés (${d.recurrents.periode})`;
+    }).catch(() => { document.getElementById("tb-source").textContent = "Historique indisponible pour le moment."; });
+  }
+
+  /* Application installable : mise en cache pour le hors connexion */
+  if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => {});
+
+  /* Ouverture directe d'un onglet depuis l'adresse (#medecin, #tableau), une fois tout déclaré */
+  if (location.hash === "#medecin") ouvrir("medecin");
+  if (location.hash === "#tableau") ouvrir("tableau");
 </script>
 </body>
 </html>

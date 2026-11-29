@@ -22,7 +22,7 @@ jobs:
           python-version: "3.12"
 
       - name: Installer les bibliothèques
-        run: pip install requests beautifulsoup4
+        run: pip install -r requirements.txt
 
       - name: Lancer le robot
         env:
@@ -30,10 +30,14 @@ jobs:
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
         run: python alerte_ruptures.py
 
+      - name: Mettre à jour la carte des structures de santé
+        run: python structures.py || echo "Structures non mises à jour, on garde la version précédente"
+
       - name: Enregistrer les données dans le dépôt
         run: |
           git config user.name "robot-ruptures"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add ruptures.db ruptures.json medicaments_suivis.txt
+          git add ruptures.db ruptures.json medicaments_suivis.txt structures.json
           git diff --cached --quiet || git commit -m "Collecte ANSM $(date -u +'%Y-%m-%d %H:%M') UTC"
+          git pull --rebase
           git push
