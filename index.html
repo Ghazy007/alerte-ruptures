@@ -3,168 +3,399 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Alerte Ruptures — disponibilité des médicaments</title>
-  <meta name="description" content="Cherchez un médicament et voyez s'il est en rupture de stock, en tension ou remis à disposition, d'après les données publiques de l'ANSM.">
+  <title>Accès Santé IDF — médicaments en rupture et médecin traitant</title>
+  <meta name="description" content="Vérifiez si votre médicament est en rupture et trouvez une maison de santé, un centre de santé ou votre CPTS pour obtenir un médecin traitant en Île-de-France.">
+  <meta name="theme-color" content="#0f3d91">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
   <style>
     :root {
-      --fond: #f6f7f9; --carte: #fff; --texte: #1c2330; --doux: #5b6576;
-      --bord: #e2e6ec; --accent: #1f5fd6;
+      --bleu: #0f3d91; --bleu-clair: #e8eefb; --accent: #1f5fd6;
+      --fond: #f5f7fb; --carte: #ffffff; --texte: #18202e; --doux: #5a6478; --bord: #e1e6ef;
       --rouge: #c62828; --rouge-fond: #fdecea;
-      --orange: #b45309; --orange-fond: #fff4e5;
-      --vert: #1b7a3d; --vert-fond: #e8f5ec;
-      --gris: #555; --gris-fond: #eef0f3;
+      --orange: #b45309; --orange-fond: #fff3e0;
+      --vert: #1b7a3d; --vert-fond: #e7f5ec;
+      --gris: #5a6478; --gris-fond: #eef1f5;
+      --violet: #6a3fb5; --violet-fond: #f0eafa;
+      --rayon: 14px; --ombre: 0 1px 2px rgba(16,24,40,.05), 0 4px 16px rgba(16,24,40,.06);
     }
     * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
     body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-           background: var(--fond); color: var(--texte); line-height: 1.5; }
-    main { max-width: 760px; margin: 0 auto; padding: 24px 16px 48px; }
-    h1 { font-size: 1.6rem; margin: 0 0 4px; }
-    .sous-titre { color: var(--doux); margin: 0 0 20px; }
-    .recherche { position: sticky; top: 0; background: var(--fond); padding: 8px 0 12px; z-index: 1; }
-    input[type=search] { width: 100%; font-size: 1.05rem; padding: 14px 16px; border: 1px solid var(--bord);
-                         border-radius: 12px; background: var(--carte); outline: none; }
-    input[type=search]:focus { border-color: var(--accent); box-shadow: 0 0 0 3px rgba(31,95,214,.15); }
-    .filtres { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
-    .filtres button { border: 1px solid var(--bord); background: var(--carte); color: var(--texte);
-                      padding: 6px 12px; border-radius: 999px; font-size: .9rem; cursor: pointer; }
+           background: var(--fond); color: var(--texte); line-height: 1.55; }
+    a { color: var(--accent); }
+    .conteneur { max-width: 1040px; margin: 0 auto; padding: 0 18px; }
+
+    /* En-tête */
+    header { background: linear-gradient(135deg, #0f3d91 0%, #1f5fd6 100%); color: #fff; }
+    .barre { display: flex; align-items: center; justify-content: space-between; padding: 14px 0; }
+    .logo { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 1.1rem; color: #fff; text-decoration: none; }
+    .logo span.pastille { width: 30px; height: 30px; border-radius: 9px; background: #fff; color: var(--bleu);
+                          display: grid; place-items: center; font-weight: 800; }
+    .barre nav a { color: #dfe8ff; text-decoration: none; margin-left: 18px; font-size: .95rem; }
+    .barre nav a:hover { color: #fff; }
+    .hero { padding: 26px 0 30px; }
+    .hero h1 { font-size: clamp(1.6rem, 4vw, 2.4rem); line-height: 1.2; margin: 0 0 10px; max-width: 760px; }
+    .hero p { color: #dfe8ff; margin: 0 0 22px; max-width: 680px; font-size: 1.05rem; }
+    .chiffres { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; }
+    .chiffre { background: rgba(255,255,255,.12); border: 1px solid rgba(255,255,255,.2);
+               border-radius: var(--rayon); padding: 14px 16px; }
+    .chiffre strong { display: block; font-size: 1.7rem; line-height: 1.1; }
+    .chiffre span { color: #dfe8ff; font-size: .88rem; }
+
+    /* Onglets */
+    .onglets { display: flex; gap: 8px; margin: -22px 0 18px; position: relative; z-index: 2; }
+    .onglet { flex: 1; border: 0; background: var(--carte); color: var(--texte); padding: 14px 16px;
+              border-radius: var(--rayon); box-shadow: var(--ombre); font-size: 1rem; font-weight: 600;
+              cursor: pointer; text-align: left; }
+    .onglet small { display: block; color: var(--doux); font-weight: 400; font-size: .85rem; }
+    .onglet[aria-selected=true] { outline: 2px solid var(--accent); }
+    .panneau[hidden] { display: none; }
+
+    .bloc { background: var(--carte); border: 1px solid var(--bord); border-radius: var(--rayon);
+            box-shadow: var(--ombre); padding: 18px; margin-bottom: 18px; }
+    h2 { font-size: 1.35rem; margin: 0 0 6px; }
+    h3 { font-size: 1.05rem; margin: 0 0 6px; }
+    .doux { color: var(--doux); }
+
+    /* Recherche médicaments */
+    input[type=search], input[type=text] { width: 100%; font-size: 1.05rem; padding: 14px 16px; border: 1px solid var(--bord);
+           border-radius: 12px; background: #fff; outline: none; }
+    input:focus { border-color: var(--accent); box-shadow: 0 0 0 3px rgba(31,95,214,.15); }
+    .filtres { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+    .filtres button { border: 1px solid var(--bord); background: #fff; color: var(--texte);
+                      padding: 6px 12px; border-radius: 999px; font-size: .88rem; cursor: pointer; }
     .filtres button[aria-pressed=true] { background: var(--texte); color: #fff; border-color: var(--texte); }
-    .infos { color: var(--doux); font-size: .9rem; margin: 8px 0 12px; }
-    ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; }
-    li { background: var(--carte); border: 1px solid var(--bord); border-radius: 12px; padding: 14px 16px; }
-    .nom { font-weight: 600; margin: 6px 0 4px; }
-    .details { color: var(--doux); font-size: .9rem; }
-    .details a { color: var(--accent); }
-    .badge { display: inline-block; font-size: .8rem; font-weight: 600; padding: 3px 10px; border-radius: 999px; }
-    .rupture { color: var(--rouge); background: var(--rouge-fond); }
-    .tension { color: var(--orange); background: var(--orange-fond); }
-    .remise { color: var(--vert); background: var(--vert-fond); }
-    .arret { color: var(--gris); background: var(--gris-fond); }
-    .vide { text-align: center; color: var(--doux); padding: 32px 0; }
-    .avertissement { margin-top: 32px; padding: 14px 16px; border-radius: 12px; background: var(--gris-fond);
-                     color: var(--doux); font-size: .85rem; }
-    footer { margin-top: 16px; color: var(--doux); font-size: .8rem; text-align: center; }
+    .infos { color: var(--doux); font-size: .9rem; margin: 14px 0 10px; }
+    .grille { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px;
+              grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); }
+    .grille li { background: #fff; border: 1px solid var(--bord); border-radius: 12px; padding: 14px 16px;
+                 border-left: 4px solid var(--gris); }
+    .grille li.rupture { border-left-color: var(--rouge); }
+    .grille li.tension { border-left-color: var(--orange); }
+    .grille li.remise { border-left-color: var(--vert); }
+    .nom { font-weight: 600; margin: 8px 0 4px; }
+    .details { color: var(--doux); font-size: .88rem; }
+    .badge { display: inline-block; font-size: .78rem; font-weight: 600; padding: 3px 10px; border-radius: 999px; }
+    .b-rupture { color: var(--rouge); background: var(--rouge-fond); }
+    .b-tension { color: var(--orange); background: var(--orange-fond); }
+    .b-remise { color: var(--vert); background: var(--vert-fond); }
+    .b-arret { color: var(--gris); background: var(--gris-fond); }
+    .b-msp { color: var(--vert); background: var(--vert-fond); }
+    .b-cs { color: var(--accent); background: var(--bleu-clair); }
+    .b-cpts { color: var(--violet); background: var(--violet-fond); }
+    .vide { grid-column: 1 / -1; text-align: center; color: var(--doux); border-left-color: var(--bord) !important; }
+
+    /* Médecin traitant */
+    .alerte-info { background: var(--bleu-clair); border-radius: 12px; padding: 12px 14px; font-size: .95rem; }
+    .outils { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin: 14px 0 10px; }
+    .outils input { flex: 1 1 240px; }
+    .bouton { border: 0; background: var(--accent); color: #fff; padding: 12px 16px; border-radius: 12px;
+              font-size: .95rem; font-weight: 600; cursor: pointer; }
+    .bouton.secondaire { background: #fff; color: var(--texte); border: 1px solid var(--bord); }
+    .legende { display: flex; flex-wrap: wrap; gap: 14px; font-size: .9rem; margin-bottom: 10px; }
+    .legende label { display: flex; align-items: center; gap: 6px; cursor: pointer; }
+    .point { width: 12px; height: 12px; border-radius: 50%; display: inline-block; }
+    #carte { height: 440px; border-radius: 12px; border: 1px solid var(--bord); z-index: 0; }
+    .proches { list-style: none; padding: 0; margin: 12px 0 0; display: grid; gap: 8px; }
+    .proches li { border: 1px solid var(--bord); border-radius: 12px; padding: 12px 14px; background: #fff; }
+    .proches .ligne { display: flex; justify-content: space-between; gap: 10px; align-items: baseline; }
+    .etapes { counter-reset: e; list-style: none; padding: 0; margin: 12px 0 0; display: grid; gap: 10px;
+              grid-template-columns: repeat(auto-fit, minmax(175px, 1fr)); }
+    .etapes li { counter-increment: e; background: #fff; border: 1px solid var(--bord); border-radius: 12px; padding: 14px; }
+    .etapes li::before { content: counter(e); display: inline-grid; place-items: center; width: 26px; height: 26px;
+                         border-radius: 50%; background: var(--accent); color: #fff; font-weight: 700; font-size: .9rem; margin-bottom: 6px; }
+    .bientot { border: 1px dashed var(--accent); background: #fafcff; }
+
+    /* Comparatif */
+    table { width: 100%; border-collapse: collapse; font-size: .94rem; }
+    th, td { text-align: left; padding: 10px 8px; border-bottom: 1px solid var(--bord); vertical-align: top; }
+    th { color: var(--doux); font-weight: 600; font-size: .85rem; }
+    td.oui { color: var(--vert); font-weight: 600; }
+
+    footer { color: var(--doux); font-size: .85rem; padding: 10px 0 40px; }
+    .avertissement { background: var(--gris-fond); border-radius: 12px; padding: 14px 16px; margin-bottom: 12px; }
+    .leaflet-popup-content { font-family: inherit; font-size: .9rem; }
+    @media (max-width: 640px) { .barre nav { display: none; } #carte { height: 360px; } .grille { grid-template-columns: 1fr; } }
   </style>
 </head>
 <body>
-<main>
-  <h1>Alerte Ruptures</h1>
-  <p class="sous-titre">Votre médicament est-il disponible ? Données officielles de l'ANSM, mises à jour automatiquement.</p>
 
-  <div class="recherche">
-    <input id="champ" type="search" placeholder="Nom du médicament ou de la molécule (ex. amoxicilline)"
-           aria-label="Rechercher un médicament" autocomplete="off">
-    <div class="filtres" id="filtres" role="group" aria-label="Filtrer par statut"></div>
+<header>
+  <div class="conteneur">
+    <div class="barre">
+      <a class="logo" href="#"><span class="pastille">+</span> Accès Santé IDF</a>
+      <nav>
+        <a href="#medicaments" data-vers="medicaments">Médicaments</a>
+        <a href="#medecin" data-vers="medecin">Médecin traitant</a>
+        <a href="#pourquoi">Pourquoi ce site ?</a>
+      </nav>
+    </div>
+    <div class="hero">
+      <h1>Votre médicament est-il disponible ? Où trouver un médecin traitant ?</h1>
+      <p>Les données officielles de l'ANSM et de l'ARS, rassemblées en un seul endroit, lisibles sur téléphone et mises à jour automatiquement.</p>
+      <div class="chiffres">
+        <div class="chiffre"><strong id="c-rupture">–</strong><span>médicaments en rupture</span></div>
+        <div class="chiffre"><strong id="c-tension">–</strong><span>en tension d'approvisionnement</span></div>
+        <div class="chiffre"><strong id="c-structures">–</strong><span>maisons et centres de santé en Île-de-France</span></div>
+        <div class="chiffre"><strong>6,3 M</strong><span>de Français sans médecin traitant (2025)</span></div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main class="conteneur">
+  <div class="onglets" role="tablist">
+    <button class="onglet" role="tab" id="t-medicaments" aria-controls="medicaments" aria-selected="true">
+      💊 Médicaments<small>Rupture, tension, retour</small></button>
+    <button class="onglet" role="tab" id="t-medecin" aria-controls="medecin" aria-selected="false">
+      🩺 Médecin traitant<small>Carte et démarches</small></button>
   </div>
 
-  <p class="infos" id="infos">Chargement des données…</p>
-  <ul id="liste"></ul>
+  <!-- ===================== MÉDICAMENTS ===================== -->
+  <section id="medicaments" class="panneau" role="tabpanel" aria-labelledby="t-medicaments">
+    <div class="bloc">
+      <h2>Rechercher un médicament</h2>
+      <p class="doux" id="maj-medicaments">Chargement des données de l'ANSM…</p>
+      <input id="champ" type="search" placeholder="Nom ou molécule : amoxicilline, Doliprane, insuline…"
+             aria-label="Rechercher un médicament" autocomplete="off">
+      <div class="filtres" id="filtres" role="group" aria-label="Filtrer par statut"></div>
+      <p class="infos" id="infos"></p>
+      <ul class="grille" id="liste"></ul>
+    </div>
+  </section>
 
-  <div class="avertissement">
-    Ce site n'est pas un conseil médical. En cas de rupture, ne modifiez jamais votre traitement seul :
-    parlez-en à votre médecin ou à votre pharmacien. Les alternatives officielles sont indiquées sur la fiche ANSM de chaque médicament.
-  </div>
-  <footer>
-    Source : <a href="https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments" target="_blank" rel="noopener">ANSM, disponibilité des produits de santé</a>.
-    Projet étudiant indépendant, sans lien avec l'ANSM.
-  </footer>
+  <!-- ===================== MÉDECIN TRAITANT ===================== -->
+  <section id="medecin" class="panneau" role="tabpanel" aria-labelledby="t-medecin" hidden>
+    <div class="bloc">
+      <h2>Trouver un médecin traitant près de chez vous</h2>
+      <p class="alerte-info">Les <strong>maisons et centres de santé</strong> réunissent plusieurs médecins et acceptent souvent plus facilement de nouveaux patients. Votre <strong>CPTS</strong> a pour mission officielle d'aider les habitants sans médecin traitant.</p>
+
+      <div class="outils">
+        <input id="lieu" type="text" placeholder="Ville ou code postal (ex. 75018, Montreuil)" aria-label="Ville ou code postal">
+        <button class="bouton" id="autour">📍 Autour de moi</button>
+      </div>
+      <div class="legende" id="legende">
+        <label><input type="checkbox" value="Maison de santé" checked><span class="point" style="background:#1b7a3d"></span>Maisons de santé</label>
+        <label><input type="checkbox" value="Centre de santé" checked><span class="point" style="background:#1f5fd6"></span>Centres de santé</label>
+        <label><input type="checkbox" value="CPTS" checked><span class="point" style="background:#6a3fb5"></span>CPTS</label>
+      </div>
+      <div id="carte" role="region" aria-label="Carte des structures de santé"></div>
+      <p class="infos" id="infos-carte">Chargement de la carte…</p>
+      <ul class="proches" id="proches"></ul>
+    </div>
+
+    <div class="bloc">
+      <h2>Les 5 démarches, dans l'ordre</h2>
+      <ol class="etapes">
+        <li><h3>L'annuaire de l'Assurance maladie</h3>
+          <span class="doux">Filtrez les médecins généralistes qui acceptent de nouveaux patients.</span><br>
+          <a href="https://annuairesante.ameli.fr/" target="_blank" rel="noopener">Ouvrir l'annuaire santé</a></li>
+        <li><h3>Les maisons et centres de santé</h3>
+          <span class="doux">Appelez les plus proches sur la carte ci-dessus : ils regroupent plusieurs médecins.</span></li>
+        <li><h3>Votre CPTS</h3>
+          <span class="doux">Elle recense les médecins qui peuvent accueillir des patients et oriente en priorité les personnes fragiles.</span></li>
+        <li><h3>Votre caisse d'Assurance maladie</h3>
+          <span class="doux">Toujours rien ? Contactez votre CPAM (compte ameli ou 3646) : elle peut vous orienter et saisir son conciliateur.</span></li>
+        <li><h3>Vos droits</h3>
+          <span class="doux">Un médecin peut refuser s'il est complet, jamais à cause de votre état de santé, de la CSS ou de l'AME. En cas de refus discriminatoire :</span>
+          <a href="https://www.defenseurdesdroits.fr/" target="_blank" rel="noopener">Défenseur des droits</a></li>
+      </ol>
+    </div>
+
+    <div class="bloc bientot">
+      <h3>Bientôt : « Ce médecin accepte de nouveaux patients »</h3>
+      <p class="doux" style="margin:0">Les patients pourront signaler, sans donnée personnelle, si un cabinet accepte de nouveaux patients, pour éviter à chacun d'appeler 50 cabinets.</p>
+    </div>
+  </section>
+
+  <!-- ===================== POURQUOI ===================== -->
+  <section id="pourquoi" class="bloc">
+    <h2>Pourquoi ce site plutôt que celui de l'ANSM ?</h2>
+    <p class="doux">Le site de l'ANSM reste la source officielle, et chaque fiche y renvoie. Accès Santé IDF le rend plus simple à utiliser au quotidien.</p>
+    <table>
+      <thead><tr><th></th><th>Site de l'ANSM</th><th>Accès Santé IDF</th></tr></thead>
+      <tbody>
+        <tr><td>Trouver un médicament</td><td>Tableau à parcourir</td><td class="oui">Recherche instantanée, même sans accents</td></tr>
+        <tr><td>Lecture des statuts</td><td>Texte dans un tableau</td><td class="oui">Couleurs et filtres en un clic</td></tr>
+        <tr><td>Sur téléphone</td><td>Tableau large</td><td class="oui">Pensé pour le mobile</td></tr>
+        <tr><td>Médecin traitant</td><td>Non couvert</td><td class="oui">Carte de 700+ structures et démarches</td></tr>
+        <tr><td>Alerte de retour d'un médicament</td><td>Non</td><td>Bientôt</td></tr>
+        <tr><td>Détails et alternatives officielles</td><td class="oui">Oui</td><td>Lien direct vers la fiche ANSM</td></tr>
+      </tbody>
+    </table>
+  </section>
 </main>
 
+<footer class="conteneur">
+  <div class="avertissement">
+    <strong>Ce site n'est pas un conseil médical.</strong> En cas de rupture, ne modifiez jamais votre traitement seul : parlez-en à votre médecin ou à votre pharmacien. En cas d'urgence, appelez le 15.
+  </div>
+  Sources : <a href="https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments" target="_blank" rel="noopener">ANSM, disponibilité des produits de santé</a> ·
+  <a href="https://data.iledefrance.fr/explore/dataset/finess/" target="_blank" rel="noopener">Répertoire FINESS, open data Île-de-France</a>.
+  Projet étudiant indépendant, sans lien avec l'ANSM, l'ARS ou l'Assurance maladie.
+</footer>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 <script>
-  // Statuts publiés par l'ANSM -> style du badge
-  const STYLES = {
-    "Rupture de stock": "rupture",
-    "Tension d'approvisionnement": "tension",
-    "Remise à disposition": "remise",
-    "Arrêt de commercialisation": "arret",
+  /* ---------- Outils ---------- */
+  const normaliser = t => (t || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
+  const el = (balise, classe, texte) => {
+    const e = document.createElement(balise);
+    if (classe) e.className = classe;
+    if (texte !== undefined) e.textContent = texte;
+    return e;
   };
-  const ORDRE = ["Rupture de stock", "Tension d'approvisionnement", "Remise à disposition", "Arrêt de commercialisation"];
+  const dateFr = iso => new Date(iso).toLocaleString("fr-FR", { dateStyle: "long", timeStyle: "short" });
 
-  const champ = document.getElementById("champ");
-  const liste = document.getElementById("liste");
-  const infos = document.getElementById("infos");
-  const filtres = document.getElementById("filtres");
+  /* ---------- Onglets ---------- */
+  function ouvrir(id) {
+    for (const p of ["medicaments", "medecin"]) {
+      document.getElementById(p).hidden = p !== id;
+      document.getElementById("t-" + p).setAttribute("aria-selected", p === id);
+    }
+    if (id === "medecin") initCarte();
+  }
+  document.getElementById("t-medicaments").onclick = () => { ouvrir("medicaments"); history.replaceState(null, "", "#medicaments"); };
+  document.getElementById("t-medecin").onclick = () => { ouvrir("medecin"); history.replaceState(null, "", "#medecin"); };
+  document.querySelectorAll("[data-vers]").forEach(a => a.addEventListener("click", () => ouvrir(a.dataset.vers)));
+  if (location.hash === "#medecin") ouvrir("medecin");
 
-  let medicaments = [];
-  let filtreActif = "Tous";
-
-  // Recherche sans accents ni majuscules : "oseltamivir" trouve "oséltamivir"
-  const normaliser = t => t.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
+  /* ---------- Médicaments ---------- */
+  const STYLES = { "Rupture de stock": "rupture", "Tension d'approvisionnement": "tension",
+                   "Remise à disposition": "remise", "Arrêt de commercialisation": "arret" };
+  const ORDRE = Object.keys(STYLES);
+  let medicaments = [], filtreActif = "Tous";
+  const champ = document.getElementById("champ"), liste = document.getElementById("liste"),
+        infos = document.getElementById("infos"), filtres = document.getElementById("filtres");
 
   function creerFiltres() {
-    const statuts = ["Tous", ...ORDRE.filter(s => medicaments.some(m => m.statut === s))];
-    for (const s of statuts) {
-      const bouton = document.createElement("button");
-      const nombre = s === "Tous" ? medicaments.length : medicaments.filter(m => m.statut === s).length;
-      bouton.textContent = `${s} (${nombre})`;
-      bouton.setAttribute("aria-pressed", s === filtreActif);
-      bouton.addEventListener("click", () => {
-        filtreActif = s;
-        filtres.querySelectorAll("button").forEach(b => b.setAttribute("aria-pressed", b === bouton));
-        afficher();
-      });
-      filtres.appendChild(bouton);
+    for (const s of ["Tous", ...ORDRE.filter(s => medicaments.some(m => m.statut === s))]) {
+      const n = s === "Tous" ? medicaments.length : medicaments.filter(m => m.statut === s).length;
+      const b = el("button", "", `${s} (${n})`);
+      b.setAttribute("aria-pressed", s === filtreActif);
+      b.onclick = () => { filtreActif = s; filtres.querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", x === b)); afficher(); };
+      filtres.appendChild(b);
     }
   }
-
-  function carte(m) {
-    const li = document.createElement("li");
-
-    const badge = document.createElement("span");
-    badge.className = "badge " + (STYLES[m.statut] || "arret");
-    badge.textContent = m.statut;
-
-    const nom = document.createElement("div");
-    nom.className = "nom";
-    nom.textContent = m.nom;
-
-    const details = document.createElement("div");
-    details.className = "details";
-    const lien = document.createElement("a");
-    lien.href = m.lien;
-    lien.target = "_blank";
-    lien.rel = "noopener";
-    lien.textContent = "Fiche ANSM et alternatives";
+  function carteMedicament(m) {
+    const style = STYLES[m.statut] || "arret";
+    const li = el("li", style);
+    const lien = el("a", "", "Fiche ANSM et alternatives");
+    lien.href = m.lien; lien.target = "_blank"; lien.rel = "noopener";
+    const details = el("div", "details");
     details.append(`${m.domaine || "Domaine non précisé"} · mis à jour le ${m.mise_a_jour} · `, lien);
-
-    li.append(badge, nom, details);
+    li.append(el("span", "badge b-" + style, m.statut), el("div", "nom", m.nom), details);
     return li;
   }
-
   function afficher() {
     const mots = normaliser(champ.value.trim()).split(/\s+/).filter(Boolean);
-    const resultats = medicaments.filter(m =>
-      (filtreActif === "Tous" || m.statut === filtreActif) &&
-      mots.every(mot => normaliser(m.nom + " " + (m.domaine || "")).includes(mot))
-    );
-
-    liste.replaceChildren(...resultats.slice(0, 100).map(carte));
-
-    if (resultats.length === 0) {
-      const vide = document.createElement("li");
-      vide.className = "vide";
-      vide.textContent = mots.length
-        ? "Aucun signalement de l'ANSM pour cette recherche. Si le médicament manque en pharmacie, parlez-en à votre pharmacien."
-        : "Aucun médicament pour ce filtre.";
-      liste.replaceChildren(vide);
+    const res = medicaments.filter(m => (filtreActif === "Tous" || m.statut === filtreActif) &&
+      mots.every(x => normaliser(m.nom + " " + m.domaine).includes(x)));
+    if (!res.length) {
+      liste.replaceChildren(el("li", "vide", mots.length
+        ? "Aucun signalement de l'ANSM pour cette recherche. Si le médicament manque en pharmacie, demandez à votre pharmacien : la rupture peut être locale."
+        : "Aucun médicament pour ce filtre."));
+    } else {
+      liste.replaceChildren(...res.slice(0, 60).map(carteMedicament));
     }
-    const plus = resultats.length > 100 ? " (100 premiers affichés, précisez la recherche)" : "";
-    infos.textContent = `${resultats.length} résultat(s)${plus}`;
+    infos.textContent = `${res.length} résultat(s)` + (res.length > 60 ? " — 60 premiers affichés, précisez la recherche" : "");
+  }
+  fetch("ruptures.json", { cache: "no-store" }).then(r => r.json()).then(d => {
+    medicaments = d.medicaments.sort((a, b) => ORDRE.indexOf(a.statut) - ORDRE.indexOf(b.statut));
+    document.getElementById("maj-medicaments").textContent =
+      `${medicaments.length} médicaments signalés par l'ANSM · mise à jour le ${dateFr(d.collecte_le)}`;
+    document.getElementById("c-rupture").textContent = medicaments.filter(m => m.statut === "Rupture de stock").length;
+    document.getElementById("c-tension").textContent = medicaments.filter(m => m.statut === "Tension d'approvisionnement").length;
+    creerFiltres(); afficher(); champ.addEventListener("input", afficher);
+  }).catch(() => { document.getElementById("maj-medicaments").textContent = "Données indisponibles pour le moment, réessayez dans quelques minutes."; });
+
+  /* ---------- Médecin traitant : carte ---------- */
+  const COULEURS = { "Maison de santé": "#1b7a3d", "Centre de santé": "#1f5fd6", "CPTS": "#6a3fb5" };
+  const BADGES = { "Maison de santé": "b-msp", "Centre de santé": "b-cs", "CPTS": "b-cpts" };
+  let structures = [], carte = null, calques = {}, position = null;
+  const chargementStructures = fetch("structures.json", { cache: "no-store" }).then(r => r.json()).then(d => {
+    structures = d.structures;
+    document.getElementById("c-structures").textContent = structures.filter(s => s.type !== "CPTS").length;
+    return d;
+  });
+
+  function contenuPopup(s) {
+    const div = el("div");
+    div.append(el("span", "badge " + BADGES[s.type], s.type), el("div", "nom", s.nom), el("div", "details", s.adresse));
+    if (s.tel) { const t = el("a", "", "📞 " + s.tel); t.href = "tel:" + s.tel.replace(/\s/g, ""); div.append(el("div"), t); }
+    const it = el("a", "", "Itinéraire");
+    it.href = `https://www.openstreetmap.org/directions?to=${s.lat},${s.lon}`; it.target = "_blank"; it.rel = "noopener";
+    div.append(el("div"), it);
+    return div;
   }
 
-  fetch("ruptures.json", { cache: "no-store" })
-    .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
-    .then(donnees => {
-      medicaments = donnees.medicaments.sort((a, b) => ORDRE.indexOf(a.statut) - ORDRE.indexOf(b.statut));
-      const date = new Date(donnees.collecte_le).toLocaleString("fr-FR", { dateStyle: "long", timeStyle: "short" });
-      document.querySelector(".sous-titre").textContent =
-        `Votre médicament est-il disponible ? Données officielles de l'ANSM, dernière mise à jour le ${date}.`;
-      creerFiltres();
-      afficher();
-      champ.addEventListener("input", afficher);
-    })
-    .catch(() => {
-      infos.textContent = "Impossible de charger les données pour le moment. Réessayez dans quelques minutes.";
-    });
+  function initCarte() {
+    if (carte) { setTimeout(() => carte.invalidateSize(), 50); return; }
+    carte = L.map("carte", { scrollWheelZoom: false }).setView([48.8566, 2.3522], 11);
+    L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
+      maxZoom: 18, attribution: "&copy; contributeurs OpenStreetMap"
+    }).addTo(carte);
+    chargementStructures.then(d => {
+      for (const type of Object.keys(COULEURS)) calques[type] = L.layerGroup().addTo(carte);
+      for (const s of structures) {
+        L.circleMarker([s.lat, s.lon], { radius: s.type === "CPTS" ? 7 : 6, color: "#fff", weight: 1.5,
+          fillColor: COULEURS[s.type], fillOpacity: .9 }).bindPopup(() => contenuPopup(s)).addTo(calques[s.type]);
+      }
+      document.getElementById("infos-carte").textContent =
+        `${structures.length} structures affichées · source FINESS, mise à jour le ${dateFr(d.collecte_le)}. Cliquez sur un point pour le téléphone et l'itinéraire.`;
+    }).catch(() => { document.getElementById("infos-carte").textContent = "Carte indisponible pour le moment."; });
+  }
+
+  document.querySelectorAll("#legende input").forEach(c => c.addEventListener("change", () => {
+    if (!carte) return;
+    c.checked ? calques[c.value].addTo(carte) : carte.removeLayer(calques[c.value]);
+    if (position) listerProches();
+  }));
+
+  const distance = (a, b) => {
+    const r = Math.PI / 180, dLat = (b.lat - a.lat) * r, dLon = (b.lon - a.lon) * r;
+    const h = Math.sin(dLat / 2) ** 2 + Math.cos(a.lat * r) * Math.cos(b.lat * r) * Math.sin(dLon / 2) ** 2;
+    return 12742 * Math.asin(Math.sqrt(h));
+  };
+  const typesActifs = () => [...document.querySelectorAll("#legende input:checked")].map(c => c.value);
+
+  function listerProches() {
+    const actifs = typesActifs();
+    const res = structures.filter(s => actifs.includes(s.type))
+      .map(s => ({ s, d: distance(position, s) })).sort((a, b) => a.d - b.d).slice(0, 8);
+    document.getElementById("proches").replaceChildren(...res.map(({ s, d }) => {
+      const li = el("li"), ligne = el("div", "ligne");
+      ligne.append(el("span", "badge " + BADGES[s.type], s.type), el("span", "doux", `${d.toFixed(1).replace(".", ",")} km`));
+      li.append(ligne, el("div", "nom", s.nom), el("div", "details", s.adresse));
+      if (s.tel) { const t = el("a", "", "📞 " + s.tel); t.href = "tel:" + s.tel.replace(/\s/g, ""); li.append(t); }
+      li.onclick = e => { if (e.target.tagName !== "A") carte.setView([s.lat, s.lon], 16); };
+      return li;
+    }));
+  }
+  function allerA(lat, lon, zoom) {
+    position = { lat, lon };
+    carte.setView([lat, lon], zoom);
+    listerProches();
+  }
+
+  document.getElementById("autour").onclick = () => {
+    initCarte();
+    if (!navigator.geolocation) { alert("La géolocalisation n'est pas disponible sur cet appareil."); return; }
+    navigator.geolocation.getCurrentPosition(
+      p => chargementStructures.then(() => allerA(p.coords.latitude, p.coords.longitude, 14)),
+      () => { document.getElementById("infos-carte").textContent = "Position refusée : tapez plutôt votre ville ou votre code postal."; }
+    );
+  };
+
+  document.getElementById("lieu").addEventListener("input", e => {
+    const q = normaliser(e.target.value.trim());
+    if (q.length < 3 || !carte) return;
+    const trouvees = structures.filter(s => normaliser(s.adresse).includes(q));
+    if (!trouvees.length) return;
+    const lat = trouvees.reduce((t, s) => t + s.lat, 0) / trouvees.length;
+    const lon = trouvees.reduce((t, s) => t + s.lon, 0) / trouvees.length;
+    allerA(lat, lon, 14);
+  });
 </script>
 </body>
 </html>
