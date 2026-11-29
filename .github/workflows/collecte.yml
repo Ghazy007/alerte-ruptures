@@ -1,0 +1,39 @@
+name: Collecte ANSM
+
+# Lance le robot toutes les 3 heures, et à la demande (bouton "Run workflow").
+on:
+  schedule:
+    - cron: "17 */3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  collecte:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Récupérer le code
+        uses: actions/checkout@v4
+
+      - name: Installer Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Installer les bibliothèques
+        run: pip install requests beautifulsoup4
+
+      - name: Lancer le robot
+        env:
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python alerte_ruptures.py
+
+      - name: Enregistrer les données dans le dépôt
+        run: |
+          git config user.name "robot-ruptures"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add ruptures.db ruptures.json medicaments_suivis.txt
+          git diff --cached --quiet || git commit -m "Collecte ANSM $(date -u +'%Y-%m-%d %H:%M') UTC"
+          git push
