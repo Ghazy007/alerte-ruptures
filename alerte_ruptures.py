@@ -26,7 +26,7 @@ import json
 import os
 import sqlite3
 import sys
-from datetime import datetime
+from datetime import datetime, timezone
 from pathlib import Path
 
 import requests
@@ -184,7 +184,7 @@ def exporter_json(medicaments: list[dict]) -> None:
     """Écrit ruptures.json : le fichier que le futur site lira."""
     donnees = {
         "source": URL_ANSM,
-        "collecte_le": datetime.now().isoformat(timespec="minutes"),
+        "collecte_le": datetime.now(timezone.utc).isoformat(timespec="minutes"),
         "nombre": len(medicaments),
         "medicaments": medicaments,
     }
