@@ -12,6 +12,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 import alerte_ruptures as ar          # noqa: E402
 import analyse_historique as ah       # noqa: E402
 import structures as st               # noqa: E402
+import pharmacies as ph               # noqa: E402
 
 PAGE_ANSM = """
 <table><tbody>
@@ -118,3 +119,12 @@ def test_indicateurs_historiques():
     assert i["pic_annee"] == 2023
     assert i["multiplication"] == 11.3
     assert i["part_risques_derniere"] == 72
+
+
+@pytest.mark.parametrize("brut, attendu", [
+    ("SELARL PHARMACIE DU GRAND PARC", "Pharmacie Du Grand Parc"),
+    ("SELEURL PHARMACIE HARCHOUCHE", "Pharmacie Harchouche"),
+    ("PHARMACIE CUSTINE", "Pharmacie Custine"),
+])
+def test_nom_pharmacie_sans_forme_juridique(brut, attendu):
+    assert ph.nom_pharmacie(brut) == attendu

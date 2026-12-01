@@ -55,7 +55,7 @@ def collecter() -> None:
         URL,
         params={
             "where": "categetab in (124,603,604)",
-            "select": "rs,categetab,address,ligneacheminement,telephone,coord",
+            "select": "nofinesset,rs,categetab,address,ligneacheminement,telephone,coord",
         },
         timeout=60,
     )
@@ -68,6 +68,7 @@ def collecter() -> None:
         if s["categetab"] == 124 and SPECIALISES.search(s["rs"] or ""):
             continue
         structures.append({
+            "id": s.get("nofinesset") or "",
             "nom": nom_lisible(s["rs"] or ""),
             "type": TYPES[s["categetab"]],
             "adresse": f"{(s.get('address') or '').title()}, {s.get('ligneacheminement') or ''}".strip(", "),

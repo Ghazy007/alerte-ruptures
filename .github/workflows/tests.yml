@@ -8,7 +8,8 @@ on:
   workflow_dispatch:
 
 jobs:
-  tests:
+  python:
+    name: Pipeline de données (pytest)
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -19,3 +20,24 @@ jobs:
         run: pip install -r requirements.txt pytest
       - name: Lancer les tests
         run: pytest -v
+
+  base:
+    name: Moteur des demandes (PostgreSQL)
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_PASSWORD: test
+        ports: ["5432:5432"]
+        options: >-
+          --health-cmd pg_isready --health-interval 5s --health-timeout 5s --health-retries 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Tester les règles anti-spam et le moteur
+        env:
+          PGPASSWORD: test
+        run: |
+          psql -h localhost -U postgres -c "create role anon nologin; create role authenticated nologin;"
+          psql -h localhost -U postgres -v ON_ERROR_STOP=1 -f supabase/schema.sql
+          psql -h localhost -U postgres -v ON_ERROR_STOP=1 -f tests/test_demandes.sql

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Affiche — Accès Santé IDF</title>
+  <style>
+    @page { size: A4; margin: 0; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background: #e9edf4; color: #18202e; }
+    .page { width: 210mm; min-height: 297mm; margin: 12px auto; background: #fff; display: flex; flex-direction: column; }
+    .haut { background: linear-gradient(135deg, #0f3d91, #1f5fd6); color: #fff; padding: 22mm 18mm 16mm; }
+    .haut h1 { font-size: 34pt; line-height: 1.1; margin: 0 0 6mm; }
+    .haut p { font-size: 15pt; margin: 0; color: #dfe8ff; }
+    .corps { padding: 12mm 18mm; flex: 1; display: grid; grid-template-columns: 1fr 70mm; gap: 10mm; align-items: center; }
+    .corps ul { list-style: none; padding: 0; margin: 0; font-size: 15pt; display: grid; gap: 7mm; }
+    .corps li b { display: block; font-size: 17pt; }
+    .qr { text-align: center; }
+    .qr img { width: 70mm; height: 70mm; }
+    .qr p { font-size: 12pt; margin: 3mm 0 0; }
+    .bas { padding: 8mm 18mm 14mm; font-size: 11pt; color: #5a6478; border-top: 1px solid #e1e6ef; }
+    .bas .url { font-size: 15pt; color: #0f3d91; font-weight: 700; }
+    .imprimer { display: block; margin: 16px auto; padding: 12px 20px; font-size: 1rem; border: 0; border-radius: 10px; background: #1f5fd6; color: #fff; cursor: pointer; }
+    @media print { body { background: #fff; } .page { margin: 0; } .imprimer { display: none; } }
+  </style>
+</head>
+<body>
+<button class="imprimer" onclick="window.print()">Imprimer l'affiche</button>
+<div class="page">
+  <div class="haut">
+    <h1>Pas de médecin traitant ?<br>Un médicament introuvable ?</h1>
+    <p>Un site gratuit pour vous aider, à partir des données officielles.</p>
+  </div>
+  <div class="corps">
+    <ul>
+      <li><b>💊 Votre médicament</b>Est-il en rupture ? Quand revient-il ? Que faire en attendant ?</li>
+      <li><b>🩺 Un médecin traitant</b>Les maisons et centres de santé près de chez vous, et la liste d'appels à passer.</li>
+      <li><b>👥 L'entraide entre patients</b>Après votre appel, signalez en un clic si la structure accepte de nouveaux patients.</li>
+    </ul>
+    <div class="qr">
+      <img src="qr-site.png" alt="QR code vers le site Accès Santé IDF">
+      <p>Scannez avec l'appareil photo<br>de votre téléphone</p>
+    </div>
+  </div>
+  <div class="bas">
+    <div class="url">ghazy007.github.io/alerte-ruptures</div>
+    Gratuit, sans compte, sans publicité. Ce site ne remplace pas l'avis d'un médecin ou d'un pharmacien. Urgence : 15 ou 112.
+  </div>
+</div>
+</body>
+</html>

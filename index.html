@@ -29,21 +29,59 @@
     .conteneur { max-width: 1040px; margin: 0 auto; padding: 0 18px; }
 
     /* En-tête */
-    header { background: linear-gradient(135deg, #0f3d91 0%, #1f5fd6 100%); color: #fff; }
-    .barre { display: flex; align-items: center; justify-content: space-between; padding: 14px 0; }
+    header { position: relative; overflow: hidden; color: #fff;
+             background: radial-gradient(1200px 500px at 85% -10%, rgba(90,140,255,.45), transparent 60%),
+                         radial-gradient(800px 400px at -10% 110%, rgba(40,190,160,.25), transparent 60%),
+                         linear-gradient(160deg, #081a44 0%, #0f3d91 55%, #1a54c4 100%); }
+    header::after { content: ""; position: absolute; inset: 0; pointer-events: none; opacity: .35;
+                    background-image: radial-gradient(rgba(255,255,255,.18) 1px, transparent 1px); background-size: 22px 22px;
+                    mask-image: linear-gradient(to bottom, #000 20%, transparent 90%); }
+    header .conteneur { position: relative; z-index: 1; }
+    .barre { display: flex; align-items: center; justify-content: space-between; padding: 16px 0; }
     .logo { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 1.1rem; color: #fff; text-decoration: none; }
-    .logo span.pastille { width: 30px; height: 30px; border-radius: 9px; background: #fff; color: var(--bleu);
-                          display: grid; place-items: center; font-weight: 800; }
-    .barre nav a { color: #dfe8ff; text-decoration: none; margin-left: 18px; font-size: .95rem; }
+    .logo span.pastille { width: 32px; height: 32px; border-radius: 10px; background: #fff; color: var(--bleu);
+                          display: grid; place-items: center; font-weight: 800; box-shadow: 0 6px 18px rgba(0,0,0,.25); }
+    .barre nav a { color: #cfdcff; text-decoration: none; margin-left: 18px; font-size: .95rem; }
     .barre nav a:hover { color: #fff; }
-    .hero { padding: 26px 0 30px; }
-    .hero h1 { font-size: clamp(1.6rem, 4vw, 2.4rem); line-height: 1.2; margin: 0 0 10px; max-width: 760px; }
-    .hero p { color: #dfe8ff; margin: 0 0 22px; max-width: 680px; font-size: 1.05rem; }
-    .chiffres { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; }
-    .chiffre { background: rgba(255,255,255,.12); border: 1px solid rgba(255,255,255,.2);
-               border-radius: var(--rayon); padding: 14px 16px; }
-    .chiffre strong { display: block; font-size: 1.7rem; line-height: 1.1; }
-    .chiffre span { color: #dfe8ff; font-size: .88rem; }
+    .hero { display: grid; grid-template-columns: 1.15fr .85fr; gap: 28px; align-items: center; padding: 26px 0 18px; }
+    .surtitre { display: inline-block; font-size: .85rem; color: #cfe0ff; background: rgba(255,255,255,.1);
+                border: 1px solid rgba(255,255,255,.18); border-radius: 999px; padding: 4px 12px; margin: 0 0 14px; }
+    .hero h1 { font-size: clamp(2rem, 5vw, 3.3rem); line-height: 1.08; letter-spacing: -.02em; margin: 0 0 16px; }
+    .degrade { background: linear-gradient(90deg, #9fd3ff, #7ef0c9); -webkit-background-clip: text; background-clip: text; color: transparent; }
+    .promesse { color: #d9e4ff; font-size: 1.12rem; margin: 0 0 22px; max-width: 600px; }
+    .promesse b { color: #fff; }
+    .portes { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+    .porte { display: flex; flex-direction: column; gap: 4px; text-decoration: none; color: var(--texte); background: #fff;
+             border-radius: 16px; padding: 16px; box-shadow: 0 10px 30px rgba(3,12,40,.35);
+             transition: transform .25s ease, box-shadow .25s ease; transform-style: preserve-3d; }
+    .porte:hover { box-shadow: 0 18px 40px rgba(3,12,40,.45); }
+    .porte .douleur { font-size: .85rem; color: var(--rouge); font-style: italic; }
+    .porte b { font-size: 1.05rem; }
+    .porte .solution { font-size: .88rem; color: var(--doux); }
+    .porte .fleche { margin-top: 6px; font-weight: 700; color: var(--accent); }
+    .scene { perspective: 1100px; height: 360px; display: grid; place-items: center; }
+    .pile { position: relative; width: 300px; height: 320px; transform-style: preserve-3d;
+            transform: rotateX(14deg) rotateY(-18deg); animation: flotte 7s ease-in-out infinite; }
+    .verre { position: absolute; left: 0; width: 290px; padding: 14px 16px; border-radius: 16px; color: var(--texte);
+             background: rgba(255,255,255,.92); border: 1px solid rgba(255,255,255,.7);
+             box-shadow: 0 24px 50px rgba(2,10,40,.45); display: flex; flex-direction: column; gap: 4px; }
+    .verre b { font-size: 1rem; } .verre small { color: var(--doux); }
+    .verre .badge { align-self: flex-start; }
+    .v1 { top: 0; transform: translateZ(60px); }
+    .v2 { top: 112px; left: 30px; transform: translateZ(20px); }
+    .v3 { top: 224px; left: 8px; transform: translateZ(90px); }
+    @keyframes flotte { 0%,100% { transform: rotateX(14deg) rotateY(-18deg) translateY(0); }
+                        50% { transform: rotateX(10deg) rotateY(-12deg) translateY(-10px); } }
+    .chiffres { display: grid; grid-template-columns: repeat(5, 1fr); gap: 10px; padding: 6px 0 40px; }
+    .chiffre { background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.16); border-radius: var(--rayon);
+               padding: 12px 14px; backdrop-filter: blur(6px); }
+    .chiffre strong { display: block; font-size: 1.5rem; line-height: 1.1; }
+    .chiffre span { color: #cfdcff; font-size: .82rem; }
+    .apparait { opacity: 0; transform: translateY(18px); transition: opacity .7s ease, transform .7s ease; }
+    .apparait.visible { opacity: 1; transform: none; }
+    @media (prefers-reduced-motion: reduce) { .pile { animation: none; } .apparait { opacity: 1; transform: none; transition: none; } .porte { transition: none; } }
+    @media (max-width: 900px) { .hero { grid-template-columns: 1fr; } .scene { display: none; } .chiffres { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 560px) { .portes { grid-template-columns: 1fr; } }
 
     /* Onglets */
     .onglets { display: flex; gap: 8px; margin: -22px 0 18px; position: relative; z-index: 2; }
@@ -151,6 +189,32 @@
     .etat.prep { color: var(--orange); background: var(--orange-fond); }
     .etat.part { color: var(--violet); background: var(--violet-fond); }
     .service .besoin { font-size: .82rem; color: var(--doux); border-top: 1px dashed var(--bord); padding-top: 6px; margin-top: auto; }
+    .procedure .entete-proc { display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; }
+    .progression { height: 8px; background: var(--gris-fond); border-radius: 999px; overflow: hidden; margin: 10px 0 4px; }
+    .progression span { display: block; height: 100%; background: var(--vert); width: 0; transition: width .3s; }
+    .appel { border: 1px solid var(--bord); border-radius: 12px; padding: 12px 14px; background: #fff; }
+    .appel.fait { background: #fafbfd; }
+    .appel .signal { font-size: .85rem; margin-top: 4px; }
+    .signal.vert { color: var(--vert); } .signal.gris { color: var(--doux); }
+    .resultats { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+    .resultats button, .conditions button { border: 1px solid var(--bord); background: #fff; border-radius: 999px;
+                        padding: 6px 10px; font-size: .85rem; cursor: pointer; }
+    .resultats button:hover, .conditions button:hover { border-color: var(--accent); }
+    .conditions { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; align-items: center; font-size: .85rem; }
+    .note { font-size: .88rem; font-weight: 600; margin-top: 8px; }
+    .mode { font-size: .8rem; padding: 4px 10px; border-radius: 999px; background: var(--gris-fond); color: var(--doux); }
+    .mode.actif { background: var(--vert-fond); color: var(--vert); }
+    .succes { background: var(--vert-fond); border-radius: 12px; padding: 12px 14px; margin-top: 10px; }
+    .script { background: var(--fond); border-radius: 12px; padding: 12px 14px; font-size: .92rem; }
+    .pro { border-top: 4px solid var(--violet); }
+    .ou { margin-top: 10px; border: 0; background: var(--bleu-clair); color: var(--bleu); font-weight: 600;
+          border-radius: 10px; padding: 8px 12px; cursor: pointer; font-size: .88rem; }
+    .panneau-ph { margin-top: 10px; border-top: 1px dashed var(--bord); padding-top: 10px; font-size: .9rem; }
+    .panneau-ph .ligne-ph { display: flex; gap: 8px; flex-wrap: wrap; }
+    .panneau-ph input { font-size: .95rem; padding: 8px 10px; flex: 1 1 140px; }
+    .panneau-ph ul { list-style: none; padding: 0; margin: 8px 0; display: grid; gap: 6px; }
+    .panneau-ph li { border: 1px solid var(--bord) !important; border-left-width: 1px !important; border-radius: 10px; padding: 8px 10px; }
+    .auto { background: var(--orange-fond); border-radius: 10px; padding: 10px 12px; margin-top: 8px; }
     footer { color: var(--doux); font-size: .85rem; padding: 10px 0 40px; }
     .avertissement { background: var(--gris-fond); border-radius: 12px; padding: 14px 16px; margin-bottom: 12px; }
     .leaflet-popup-content { font-family: inherit; font-size: .9rem; }
@@ -172,14 +236,39 @@
       </nav>
     </div>
     <div class="hero">
-      <h1>Votre médicament est-il disponible ? Où trouver un médecin traitant ?</h1>
-      <p>Les données officielles de l'ANSM et de l'ARS, rassemblées en un seul endroit, lisibles sur téléphone et mises à jour automatiquement.</p>
-      <div class="chiffres">
-        <div class="chiffre"><strong id="c-rupture">–</strong><span>médicaments en rupture</span></div>
-        <div class="chiffre"><strong id="c-tension">–</strong><span>en tension d'approvisionnement</span></div>
-        <div class="chiffre"><strong id="c-structures">–</strong><span>maisons et centres de santé en Île-de-France</span></div>
-        <div class="chiffre"><strong>6,3 M</strong><span>de Français sans médecin traitant (2025)</span></div>
+      <div class="hero-texte apparait">
+        <p class="surtitre">Île-de-France · gratuit · sans publicité</p>
+        <h1>Médecin traitant introuvable&nbsp;?<br><span class="degrade">Médicament en rupture&nbsp;?</span></h1>
+        <p class="promesse">Fini les 50 appels dans le vide et le tour de toutes les pharmacies. On vous dit <b>où chercher</b>, <b>quoi dire</b> et <b>ce que les autres patients ont déjà trouvé</b>.</p>
+        <div class="portes">
+          <a class="porte" href="#medicaments" data-vers="medicaments">
+            <span class="douleur">« Aucune pharmacie ne l'a… »</span>
+            <b>💊 Je cherche un médicament</b>
+            <span class="solution">Statut officiel, date de retour, pharmacies autour de moi</span>
+            <span class="fleche">Chercher →</span>
+          </a>
+          <a class="porte" href="#medecin" data-vers="medecin">
+            <span class="douleur">« Personne ne prend de nouveaux patients… »</span>
+            <b>🩺 Je cherche un médecin traitant</b>
+            <span class="solution">Ma liste d'appels, du plus prometteur au moins prometteur</span>
+            <span class="fleche">Trouver →</span>
+          </a>
+        </div>
       </div>
+      <div class="scene" aria-hidden="true">
+        <div class="pile">
+          <div class="verre v1"><span class="badge b-remise">Remise à disposition</span><b>Amoxicilline 500 mg</b><small>De retour en pharmacie</small></div>
+          <div class="verre v2"><span class="badge b-msp">Maison de santé</span><b>Accepte de nouveaux patients</b><small>👥 Signalé par 3 patients</small></div>
+          <div class="verre v3"><span class="badge b-tension">Pharmacie · 350 m</span><b>« Disponible demain 14 h »</b><small>Réponse à votre demande</small></div>
+        </div>
+      </div>
+    </div>
+    <div class="chiffres apparait">
+      <div class="chiffre"><strong>1 sur 4</strong><span>Français a déjà essuyé un refus de consultation</span></div>
+      <div class="chiffre"><strong>6,3 M</strong><span>de Français sans médecin traitant (2025)</span></div>
+      <div class="chiffre"><strong id="c-rupture">–</strong><span>médicaments en rupture aujourd'hui</span></div>
+      <div class="chiffre"><strong id="c-tension">–</strong><span>en tension d'approvisionnement</span></div>
+      <div class="chiffre"><strong id="c-structures">–</strong><span>maisons et centres de santé sur la carte</span></div>
     </div>
   </div>
 </header>
@@ -259,7 +348,29 @@
       </div>
       <div id="carte" role="region" aria-label="Carte des structures de santé"></div>
       <p class="infos" id="infos-carte">Chargement de la carte…</p>
-      <ul class="proches" id="proches"></ul>
+      <p class="doux petit">◉ Cercle épais vert : des patients ont signalé que la structure acceptait de nouveaux patients ces 60 derniers jours.</p>
+    </div>
+
+    <div class="bloc procedure" id="procedure">
+      <div class="entete-proc">
+        <h2>Ma recherche de médecin traitant</h2>
+        <span class="mode" id="mode-collab">Mode local</span>
+      </div>
+      <p class="doux" id="proc-intro">Indiquez votre ville ou touchez « Autour de moi » : le site prépare votre liste d'appels, en commençant par les structures signalées comme acceptant de nouveaux patients.</p>
+      <div id="proc-contenu" hidden>
+        <div class="progression"><span id="proc-barre"></span></div>
+        <p class="doux petit" id="proc-compteur"></p>
+        <details class="aide">
+          <summary>Quoi dire au téléphone ?</summary>
+          <div class="script">
+            <p>« Bonjour, je cherche un médecin traitant. Un médecin de votre structure accepte-t-il de nouveaux patients comme médecin traitant ? Sinon, avez-vous une liste d'attente ? »</p>
+            <p class="doux">Ayez votre carte Vitale et vos ordonnances en cours sous la main. Si on vous pose une condition (habiter le secteur, âge), notez-la : elle aidera les autres patients.</p>
+          </div>
+        </details>
+        <ol class="proches" id="appels"></ol>
+        <div id="proc-suite"></div>
+      </div>
+      <p class="doux petit" style="margin-top:12px">🔒 Aucune donnée personnelle : seuls le résultat de l'appel, la date et un identifiant aléatoire de votre appareil sont enregistrés. <a href="confidentialite.html">En savoir plus</a>.</p>
     </div>
 
     <div class="bloc garde">
@@ -286,9 +397,12 @@
       </ol>
     </div>
 
-    <div class="bloc bientot">
-      <h3>Bientôt : « Ce médecin accepte de nouveaux patients »</h3>
-      <p class="doux" style="margin:0">Les patients pourront signaler, sans donnée personnelle, si un cabinet accepte de nouveaux patients, pour éviter à chacun d'appeler 50 cabinets.</p>
+    <div class="bloc pro">
+      <span class="etat prep">En préparation</span>
+      <h2 style="margin-top:8px">Vous êtes une structure de santé, un médecin ou une CPTS ?</h2>
+      <p>Bientôt, vous pourrez déclarer vous-même vos places disponibles (« nous acceptons 5 nouveaux patients ce mois-ci »). Votre déclaration passera avant les signalements des patients.</p>
+      <p class="doux petit">À mettre en place : vérification de l'identité des professionnels (Pro Santé Connect) et partenariat avec des CPTS pilotes.</p>
+      <p class="doux petit">Un signalement vous concernant est inexact ? <a href="mentions-legales.html#correction">Demandez sa correction</a>.</p>
     </div>
   </section>
 
@@ -333,10 +447,16 @@
       <div class="service"><span class="etat ok">Disponible</span><b>Application sur téléphone</b><span class="doux">Menu du navigateur → « Ajouter à l'écran d'accueil ». Fonctionne même hors connexion.</span></div>
       <div class="service"><span class="etat prep">En préparation</span><b>Alerte sur votre téléphone</b><span class="doux">Une notification dès que votre médicament revient, même sans ouvrir le site.</span>
         <span class="besoin">À mettre en place : un service d'envoi de notifications.</span></div>
-      <div class="service"><span class="etat prep">En préparation</span><b>« Ce médecin accepte de nouveaux patients »</b><span class="doux">Les patients signalent, sans donnée personnelle, les cabinets qui acceptent, pour éviter des dizaines d'appels.</span>
-        <span class="besoin">À mettre en place : modération des signalements et cadre RGPD.</span></div>
-      <div class="service"><span class="etat part">Partenariat nécessaire</span><b>Le médicament en stock près de chez vous</b><span class="doux">Savoir quelle pharmacie l'a en stock avant de vous déplacer.</span>
-        <span class="besoin">Nécessite : un accord avec des pharmacies ou un fournisseur de données de stock.</span></div>
+      <div class="service"><span class="etat ok">Disponible</span><b>Ma recherche de médecin traitant</b><span class="doux">Une liste d'appels préparée pour vous, quoi dire au téléphone, et le suivi de vos appels.</span></div>
+      <div class="service"><span class="etat prep">En cours d'activation</span><b>Signalements partagés entre patients</b><span class="doux">Chaque résultat d'appel (accepte, liste d'attente, refuse) aide les patients suivants. Données anonymes, effacées de l'affichage après 60 jours.</span>
+        <span class="besoin">À mettre en place : mise en ligne de la base collaborative.</span></div>
+      <div class="service"><span class="etat prep">En préparation</span><b>Espace professionnels</b><span class="doux">Les structures et médecins déclarent eux-mêmes leurs places disponibles.</span>
+        <span class="besoin">À mettre en place : vérification d'identité (Pro Santé Connect).</span></div>
+      <div class="service"><span class="etat ok">Disponible</span><b>Où trouver mon médicament ?</b><span class="doux">Pour un médicament en rupture ou en tension : les 5 pharmacies les plus proches parmi 3 380, et quoi leur demander.</span></div>
+      <div class="service"><span class="etat part">Pharmacies partenaires nécessaires</span><b>Une demande, plusieurs réponses</b><span class="doux">Vous envoyez une seule demande ; les pharmacies proches répondent en un clic : disponible, commandable pour telle date, ou non. Règles anti-spam intégrées.</span>
+        <span class="besoin">À mettre en place : inscription des pharmacies, envoi des messages, hébergement certifié HDS.</span></div>
+      <div class="service"><span class="etat part">CPTS partenaires nécessaires</span><b>File d'attente pour un médecin traitant</b><span class="doux">Vous déposez votre demande une fois ; quand une structure ouvre des places, les premiers de la file sont prévenus, dans un ordre transparent.</span>
+        <span class="besoin">À mettre en place : CPTS pilotes, vérification des structures (Pro Santé Connect).</span></div>
       <div class="service"><span class="etat part">Partenariat nécessaire</span><b>Espace CPTS</b><span class="doux">Un outil pour les CPTS : patients en attente, places déclarées par les médecins, indicateurs pour l'Assurance maladie.</span>
         <span class="besoin">Nécessite : CPTS pilotes et hébergement certifié pour les données de santé (HDS).</span></div>
       <div class="service"><span class="etat prep">En préparation</span><b>Toute la France</b><span class="doux">La carte étendue à toutes les régions, à partir du répertoire FINESS national.</span>
@@ -344,7 +464,16 @@
       <div class="service"><span class="etat prep">En préparation</span><b>Version « facile à lire »</b><span class="doux">Des textes plus simples et une lecture à voix haute, pour les personnes âgées ou éloignées du numérique.</span>
         <span class="besoin">À mettre en place : rédaction et tests avec des utilisateurs.</span></div>
     </div>
-    <p class="doux petit" style="margin-top:12px">Vous êtes une CPTS, une pharmacie ou une association et ces services vous intéressent ? <a href="https://github.com/Ghazy007/alerte-ruptures/issues" target="_blank" rel="noopener">Contactez le projet</a>.</p>
+    <h3 style="margin-top:18px">Collaborations</h3>
+    <div class="services">
+      <div class="service"><span class="etat ok">Prête</span><b>Affiche pour pharmacies et maisons de santé</b><span class="doux">Une affiche avec QR code à imprimer et à déposer en salle d'attente ou au comptoir.</span>
+        <a href="affiche.html" target="_blank">Ouvrir l'affiche à imprimer</a></div>
+      <div class="service"><span class="etat prep">En préparation</span><b>CPTS pilotes</b><span class="doux">Tester avec 2 ou 3 CPTS d'Île-de-France l'orientation des patients sans médecin traitant.</span>
+        <span class="besoin">Prochaine étape : premiers échanges avec des coordinateurs de CPTS.</span></div>
+      <div class="service"><span class="etat prep">En préparation</span><b>Associations de patients</b><span class="doux">Faire connaître le site aux personnes qui en ont le plus besoin : malades chroniques, personnes âgées.</span>
+        <span class="besoin">Prochaine étape : présenter le projet à des associations locales.</span></div>
+    </div>
+    <p class="doux petit" style="margin-top:12px">Vous êtes une CPTS, une pharmacie ou une association ? <a href="https://github.com/Ghazy007/alerte-ruptures/issues" target="_blank" rel="noopener">Contactez le projet</a>.</p>
   </section>
 
   <!-- ===================== POURQUOI ===================== -->
@@ -377,6 +506,7 @@
   <a href="https://data.ansm.sante.fr/" target="_blank" rel="noopener">data.ansm (historique des ruptures)</a>.
   Code source : <a href="https://github.com/Ghazy007/alerte-ruptures" target="_blank" rel="noopener">GitHub</a>.
   Projet étudiant indépendant, sans lien avec l'ANSM, l'ARS ou l'Assurance maladie.
+  <br><a href="mentions-legales.html">Mentions légales</a> · <a href="confidentialite.html">Confidentialité</a> · <a href="affiche.html">Affiche à imprimer</a>
 </footer>
 
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
@@ -486,6 +616,11 @@
     bouton.onclick = () => basculerSuivi(m, bouton);
     haut.append(el("span", "badge b-" + style, m.statut), bouton);
     li.append(haut, el("div", "nom", m.nom), details, el("div", "que-faire", QUE_FAIRE[m.statut] || ""));
+    if (style === "rupture" || style === "tension") {
+      const ou = el("button", "ou", "📍 Où le trouver près de chez moi ?");
+      ou.onclick = () => ouvrirPharmacies(li, m, ou);
+      li.append(ou);
+    }
     return li;
   }
   function afficher() {
@@ -510,10 +645,122 @@
     creerFiltres(); afficher(); verifierChangements(); champ.addEventListener("input", afficher);
   }).catch(() => { document.getElementById("maj-medicaments").textContent = "Données indisponibles pour le moment, réessayez dans quelques minutes."; });
 
+  /* ---------- Médicaments : pharmacies proches ---------- */
+  let pharmacies = null;
+  const chargerPharmacies = () => pharmacies ? Promise.resolve(pharmacies) :
+    fetch("pharmacies.json").then(r => r.json()).then(d => (pharmacies = d.pharmacies.map(
+      ([id, nom, adresse, tel, lat, lon]) => ({ id, nom, adresse, tel, lat, lon }))));
+  const nomCourt = nom => nom.split(/,| \d/)[0].trim();
+
+  function ouvrirPharmacies(li, m, bouton) {
+    bouton.remove();
+    const zone = el("div", "panneau-ph");
+    li.append(zone);
+    const afficher = pos => chargerPharmacies().then(liste => {
+      const proches = liste.filter(p => p.tel).map(p => ({ p, d: distance(pos, p) })).sort((a, b) => a.d - b.d).slice(0, 5);
+      const ul = el("ul");
+      for (const { p, d } of proches) {
+        const ligne = el("li"), tel = el("a", "", "📞 " + p.tel);
+        tel.href = "tel:" + p.tel.replace(/\s/g, "");
+        ligne.append(el("b", "", p.nom), el("div", "details", `${p.adresse} · ${d.toFixed(1).replace(".", ",")} km`), tel);
+        ul.append(ligne);
+      }
+      const script = el("p", "doux", `À demander : « Avez-vous ${nomCourt(m.nom)} en stock ? Sinon, pouvez-vous le commander, et pour quand ? »`);
+      const auto = el("div", "auto");
+      auto.append(el("b", "", "Bientôt : la demande automatique. "),
+        el("span", "", "Vous envoyez une seule demande, les pharmacies partenaires proches reçoivent un message et répondent en un clic : disponible maintenant, commandable pour telle date, ou non. Vous recevez les réponses sans passer un seul appel."));
+      zone.replaceChildren(el("b", "", "Les 5 pharmacies les plus proches"), ul, script, auto);
+    });
+    if (typeof position !== "undefined" && position) { afficher(position); return; }
+    const ligne = el("div", "ligne-ph"), cp = el("input");
+    cp.type = "text"; cp.placeholder = "Code postal ou ville"; cp.setAttribute("aria-label", "Code postal ou ville");
+    const ok = el("button", "bouton secondaire", "OK"), geo = el("button", "bouton", "📍 Autour de moi");
+    ok.onclick = () => chargerPharmacies().then(liste => {
+      const q = normaliser(cp.value.trim()); if (q.length < 3) return;
+      const t = liste.filter(p => normaliser(p.adresse).includes(q));
+      if (!t.length) { zone.querySelector(".doux")?.remove(); zone.append(el("p", "doux", "Aucune pharmacie trouvée pour cette recherche.")); return; }
+      afficher({ lat: t.reduce((s, p) => s + p.lat, 0) / t.length, lon: t.reduce((s, p) => s + p.lon, 0) / t.length });
+    });
+    cp.addEventListener("keydown", e => { if (e.key === "Enter") ok.click(); });
+    geo.onclick = () => navigator.geolocation && navigator.geolocation.getCurrentPosition(
+      p => afficher({ lat: p.coords.latitude, lon: p.coords.longitude }),
+      () => zone.append(el("p", "doux", "Position refusée : tapez votre code postal.")));
+    ligne.append(cp, ok, geo);
+    zone.append(el("b", "", "Où êtes-vous ?"), ligne);
+  }
+
   /* ---------- Médecin traitant : carte ---------- */
   const COULEURS = { "Maison de santé": "#1b7a3d", "Centre de santé": "#1f5fd6", "CPTS": "#6a3fb5" };
   const BADGES = { "Maison de santé": "b-msp", "Centre de santé": "b-cs", "CPTS": "b-cpts" };
-  let structures = [], carte = null, calques = {}, position = null;
+  let structures = [], carte = null, calques = {}, position = null, marqueurs = {};
+
+  /* ---------- Base collaborative (Supabase) ----------
+     Laisser vide = mode local : les résultats restent sur l'appareil.
+     Renseigner l'URL du projet et la clé publique « anon » pour activer le partage. */
+  const COLLAB = { url: "", cle: "" };
+  const collabActif = () => Boolean(COLLAB.url && COLLAB.cle);
+  const enTetesCollab = () => ({ apikey: COLLAB.cle, Authorization: "Bearer " + COLLAB.cle, "Content-Type": "application/json" });
+
+  const lireLocal = (cle, defaut) => { try { return JSON.parse(localStorage.getItem(cle)) ?? defaut; } catch { return defaut; } };
+  const ecrireLocal = (cle, v) => { try { localStorage.setItem(cle, JSON.stringify(v)); } catch {} };
+  let appareil = lireLocal("acces-sante-appareil", null);
+  if (!appareil) { appareil = crypto.randomUUID ? crypto.randomUUID() : "00000000-0000-4000-8000-" + String(Date.now()).padStart(12, "0").slice(-12); ecrireLocal("acces-sante-appareil", appareil); }
+  let mesAppels = lireLocal("acces-sante-appels", {});      // { id: { resultat, condition, jour } }
+  let signaux = {};                                          // { id: { accepte, liste_attente, refuse, dernier_accepte } }
+  const aujourdhui = () => new Date().toISOString().slice(0, 10);
+  const jours = iso => Math.max(0, Math.floor((Date.parse(aujourdhui()) - Date.parse(iso)) / 864e5));
+  const RESULTATS = {
+    accepte: "✅ Accepte de nouveaux patients", liste_attente: "⏳ Liste d'attente",
+    refuse: "❌ N'accepte pas", sans_reponse: "📵 Pas de réponse" };
+  const CONDITIONS = { aucune: "Sans condition", secteur: "Habitants du secteur", enfants: "Enfants seulement",
+                       adultes: "Adultes seulement", autre: "Autre condition" };
+
+  function chargerSignaux() {
+    const badge = document.getElementById("mode-collab");
+    if (!collabActif()) { badge.textContent = "Mode local : vos résultats restent sur cet appareil"; return Promise.resolve(); }
+    return fetch(`${COLLAB.url}/rest/v1/signalements_resume?select=*`, { headers: enTetesCollab() })
+      .then(r => r.ok ? r.json() : [])
+      .then(lignes => {
+        signaux = Object.fromEntries(lignes.map(l => [l.structure_id, l]));
+        badge.textContent = "Partage entre patients : actif"; badge.classList.add("actif");
+      }).catch(() => { badge.textContent = "Partage indisponible pour le moment"; });
+  }
+
+  // Signal affiché : celui des autres patients, complété par le vôtre.
+  function signal(id) {
+    const s = { ...(signaux[id] || {}) }, moi = mesAppels[id];
+    if (moi && moi.resultat === "accepte" && jours(moi.jour) <= 60) {
+      s.accepte = (s.accepte || 0) + (collabActif() ? 0 : 1);
+      s.dernier_accepte = s.dernier_accepte && s.dernier_accepte > moi.jour ? s.dernier_accepte : moi.jour;
+    }
+    return s;
+  }
+  function texteSignal(id) {
+    const s = signal(id);
+    if (s.accepte && s.dernier_accepte) {
+      const j = jours(s.dernier_accepte);
+      return { classe: "vert", texte: `👥 Signalé comme acceptant de nouveaux patients ${j === 0 ? "aujourd'hui" : `il y a ${j} jour${j > 1 ? "s" : ""}`} (${s.accepte} signalement${s.accepte > 1 ? "s" : ""})` };
+    }
+    if (s.liste_attente) return { classe: "gris", texte: `👥 Liste d'attente signalée (${s.liste_attente})` };
+    if (s.refuse) return { classe: "gris", texte: `👥 Signalé comme complet récemment (${s.refuse})` };
+    return null;
+  }
+  function styleMarqueur(st) {
+    const s = signal(st.id), accepte = s.accepte && s.dernier_accepte;
+    return { radius: accepte ? 9 : (st.type === "CPTS" ? 7 : 6), color: accepte ? "#1b7a3d" : "#fff",
+             weight: accepte ? 3 : 1.5, fillColor: COULEURS[st.type], fillOpacity: .9 };
+  }
+
+  function envoyerSignalement(st, resultat, condition) {
+    mesAppels[st.id] = { resultat, condition, jour: aujourdhui() };
+    ecrireLocal("acces-sante-appels", mesAppels);
+    if (marqueurs[st.id]) marqueurs[st.id].setStyle(styleMarqueur(st));
+    if (!collabActif()) return Promise.resolve("local");
+    return fetch(`${COLLAB.url}/rest/v1/signalements`, {
+      method: "POST", headers: { ...enTetesCollab(), Prefer: "return=minimal" },
+      body: JSON.stringify({ structure_id: st.id, resultat, condition: condition || null, appareil })
+    }).then(r => r.ok || r.status === 409 ? "partage" : "local").catch(() => "local");
+  }
   const chargementStructures = fetch("structures.json", { cache: "no-store" }).then(r => r.json()).then(d => {
     structures = d.structures;
     document.getElementById("c-structures").textContent = structures.filter(s => s.type !== "CPTS").length;
@@ -523,6 +770,8 @@
   function contenuPopup(s) {
     const div = el("div");
     div.append(el("span", "badge " + BADGES[s.type], s.type), el("div", "nom", s.nom), el("div", "details", s.adresse));
+    const sig = texteSignal(s.id);
+    if (sig) div.append(el("div", "signal " + sig.classe, sig.texte));
     if (s.tel) { const t = el("a", "", "📞 " + s.tel); t.href = "tel:" + s.tel.replace(/\s/g, ""); div.append(el("div"), t); }
     const it = el("a", "", "Itinéraire");
     it.href = `https://www.openstreetmap.org/directions?to=${s.lat},${s.lon}`; it.target = "_blank"; it.rel = "noopener";
@@ -536,11 +785,11 @@
     L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
       maxZoom: 18, attribution: "&copy; contributeurs OpenStreetMap"
     }).addTo(carte);
-    chargementStructures.then(d => {
+    Promise.all([chargementStructures, chargerSignaux()]).then(([d]) => {
       for (const type of Object.keys(COULEURS)) calques[type] = L.layerGroup().addTo(carte);
       for (const s of structures) {
-        L.circleMarker([s.lat, s.lon], { radius: s.type === "CPTS" ? 7 : 6, color: "#fff", weight: 1.5,
-          fillColor: COULEURS[s.type], fillOpacity: .9 }).bindPopup(() => contenuPopup(s)).addTo(calques[s.type]);
+        marqueurs[s.id] = L.circleMarker([s.lat, s.lon], styleMarqueur(s))
+          .bindPopup(() => contenuPopup(s)).addTo(calques[s.type]);
       }
       document.getElementById("infos-carte").textContent =
         `${structures.length} structures affichées · source FINESS, mise à jour le ${dateFr(d.collecte_le)}. Cliquez sur un point pour le téléphone et l'itinéraire.`;
@@ -550,7 +799,7 @@
   document.querySelectorAll("#legende input").forEach(c => c.addEventListener("change", () => {
     if (!carte) return;
     c.checked ? calques[c.value].addTo(carte) : carte.removeLayer(calques[c.value]);
-    if (position) listerProches();
+    if (position) afficherAppels();
   }));
 
   const distance = (a, b) => {
@@ -560,43 +809,130 @@
   };
   const typesActifs = () => [...document.querySelectorAll("#legende input:checked")].map(c => c.value);
 
-  function listerProches() {
-    const actifs = typesActifs();
-    const res = structures.filter(s => actifs.includes(s.type))
-      .map(s => ({ s, d: distance(position, s) })).sort((a, b) => a.d - b.d).slice(0, 8);
-    document.getElementById("proches").replaceChildren(...res.map(({ s, d }) => {
-      const li = el("li"), ligne = el("div", "ligne");
+  /* ---------- Procédure intelligente : la liste d'appels ---------- */
+  function priorite(st, d) {
+    const s = signal(st.id), moi = mesAppels[st.id];
+    let score = d;
+    if (s.accepte) score -= 3;                       // déjà signalée comme acceptant : en tête
+    if (s.liste_attente) score -= 1;
+    if (s.refuse && !s.accepte) score += 4;          // récemment complète : en fin de liste
+    return score;
+  }
+
+  function afficherAppels() {
+    document.getElementById("proc-intro").textContent =
+      "Votre liste d'appels, de la plus prometteuse à la moins prometteuse. Notez le résultat de chaque appel : il aidera les patients suivants.";
+    document.getElementById("proc-contenu").hidden = false;
+    const candidates = structures.filter(s => s.type !== "CPTS" && s.tel)
+      .map(s => ({ s, d: distance(position, s) })).filter(x => x.d <= 6)
+      .sort((a, b) => priorite(a.s, a.d) - priorite(b.s, b.d)).slice(0, 8)
+      // vos appels sans succès passent en fin de liste, sans disparaître
+      .sort((a, b) => ((["refuse", "sans_reponse"].includes(mesAppels[a.s.id]?.resultat)) - (["refuse", "sans_reponse"].includes(mesAppels[b.s.id]?.resultat))));
+
+    document.getElementById("appels").replaceChildren(...candidates.map(({ s, d }) => {
+      const li = el("li", "appel" + (mesAppels[s.id] ? " fait" : "")), ligne = el("div", "ligne");
       ligne.append(el("span", "badge " + BADGES[s.type], s.type), el("span", "doux", `${d.toFixed(1).replace(".", ",")} km`));
       li.append(ligne, el("div", "nom", s.nom), el("div", "details", s.adresse));
-      if (s.tel) { const t = el("a", "", "📞 " + s.tel); t.href = "tel:" + s.tel.replace(/\s/g, ""); li.append(t); }
-      li.onclick = e => { if (e.target.tagName !== "A") carte.setView([s.lat, s.lon], 16); };
+      const tel = el("a", "", "📞 Appeler le " + s.tel); tel.href = "tel:" + s.tel.replace(/\s/g, "");
+      li.append(tel);
+      const sig = texteSignal(s.id);
+      if (sig) li.append(el("div", "signal " + sig.classe, sig.texte));
+
+      const moi = mesAppels[s.id];
+      if (moi && moi.jour === aujourdhui()) {
+        li.append(el("div", "note", `Votre résultat : ${RESULTATS[moi.resultat]}${moi.condition && moi.condition !== "aucune" ? " (" + CONDITIONS[moi.condition].toLowerCase() + ")" : ""}`));
+        return li;
+      }
+      const choix = el("div", "resultats");
+      for (const [cle, libelle] of Object.entries(RESULTATS)) {
+        const b = el("button", "", libelle);
+        b.onclick = () => {
+          if (cle === "accepte" || cle === "liste_attente") demanderCondition(li, s, cle);
+          else noter(s, cle, null);
+        };
+        choix.append(b);
+      }
+      li.append(choix);
       return li;
     }));
+
+    if (!candidates.length) {
+      document.getElementById("appels").replaceChildren(el("li", "appel", "Aucune maison ou centre de santé avec un numéro de téléphone à moins de 6 km. Passez directement par votre CPTS ci-dessous."));
+    }
+    const faits = candidates.filter(x => mesAppels[x.s.id]).length;
+    document.getElementById("proc-barre").style.width = candidates.length ? `${100 * faits / candidates.length}%` : "0";
+    document.getElementById("proc-compteur").textContent = `${faits} appel${faits > 1 ? "s" : ""} noté${faits > 1 ? "s" : ""} sur ${candidates.length}`;
+    afficherSuite(candidates, faits);
   }
-  function allerA(lat, lon, zoom) {
+
+  function demanderCondition(li, s, resultat) {
+    li.querySelector(".resultats").replaceWith((() => {
+      const zone = el("div", "conditions");
+      zone.append(el("span", "doux", "Avec une condition ?"));
+      for (const [cle, libelle] of Object.entries(CONDITIONS)) {
+        const b = el("button", "", libelle); b.onclick = () => noter(s, resultat, cle); zone.append(b);
+      }
+      return zone;
+    })());
+  }
+
+  function noter(s, resultat, condition) {
+    envoyerSignalement(s, resultat, condition).then(mode => {
+      afficherAppels();
+      const info = document.getElementById("proc-compteur");
+      info.textContent += mode === "partage" ? " · merci, votre résultat aide les autres patients" : " · résultat enregistré sur cet appareil";
+    });
+  }
+
+  function afficherSuite(candidates, faits) {
+    const suite = document.getElementById("proc-suite");
+    const trouve = candidates.find(x => mesAppels[x.s.id] && mesAppels[x.s.id].resultat === "accepte");
+    if (trouve) {
+      const box = el("div", "succes");
+      box.append(el("b", "", `🎉 ${trouve.s.nom} accepte de nouveaux patients.`),
+        el("p", "", "Prenez rendez-vous, puis demandez au médecin, lors de la consultation, de vous déclarer comme son patient : il fait la déclaration en ligne à l'Assurance maladie."));
+      suite.replaceChildren(box); return;
+    }
+    if (candidates.length && faits < candidates.length) { suite.replaceChildren(); return; }
+    const cpts = structures.filter(s => s.type === "CPTS").map(s => ({ s, d: distance(position, s) })).sort((a, b) => a.d - b.d)[0];
+    const box = el("div", "script");
+    box.append(el("b", "", "Toujours rien ? Les deux recours suivants :"));
+    const ol = el("ol");
+    const li1 = el("li"); li1.append(`Votre CPTS : ${cpts ? cpts.s.nom + " (" + cpts.s.adresse + ")" : "voir la carte"}. Sa mission est d'aider les habitants sans médecin traitant.`);
+    const li2 = el("li"); li2.append("Votre caisse d'Assurance maladie (compte ameli ou 3646) : elle peut vous orienter et saisir son conciliateur.");
+    ol.append(li1, li2); box.append(ol); suite.replaceChildren(box);
+  }
+
+  function allerA(lat, lon, zoom, defiler) {
     position = { lat, lon };
     carte.setView([lat, lon], zoom);
-    listerProches();
+    afficherAppels();
+    if (defiler) document.getElementById("procedure").scrollIntoView({ behavior: "smooth", block: "start" });
   }
 
   document.getElementById("autour").onclick = () => {
     initCarte();
     if (!navigator.geolocation) { alert("La géolocalisation n'est pas disponible sur cet appareil."); return; }
     navigator.geolocation.getCurrentPosition(
-      p => chargementStructures.then(() => allerA(p.coords.latitude, p.coords.longitude, 14)),
+      p => chargementStructures.then(() => allerA(p.coords.latitude, p.coords.longitude, 14, true)),
       () => { document.getElementById("infos-carte").textContent = "Position refusée : tapez plutôt votre ville ou votre code postal."; }
     );
   };
 
+  let attenteLieu;
   document.getElementById("lieu").addEventListener("input", e => {
-    const q = normaliser(e.target.value.trim());
+    clearTimeout(attenteLieu);
+    attenteLieu = setTimeout(() => chercherLieu(e.target.value), 500);
+  });
+  function chercherLieu(valeur) {
+    const q = normaliser(valeur.trim());
     if (q.length < 3 || !carte) return;
     const trouvees = structures.filter(s => normaliser(s.adresse).includes(q));
     if (!trouvees.length) return;
     const lat = trouvees.reduce((t, s) => t + s.lat, 0) / trouvees.length;
     const lon = trouvees.reduce((t, s) => t + s.lon, 0) / trouvees.length;
-    allerA(lat, lon, 14);
-  });
+    allerA(lat, lon, 14, false);
+  }
 
   /* ---------- Tableau de bord ---------- */
   let tableauPret = false;
@@ -671,6 +1007,27 @@
         `Les médicaments les plus souvent déclarés (${d.recurrents.periode})`;
     }).catch(() => { document.getElementById("tb-source").textContent = "Historique indisponible pour le moment."; });
   }
+
+  /* Animations : apparition au défilement et inclinaison 3D légère */
+  const reduit = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  document.querySelectorAll(".bloc, .etape, .service").forEach(e => e.classList.add("apparait"));
+  const observateur = "IntersectionObserver" in window && !reduit
+    ? new IntersectionObserver(es => es.forEach(x => { if (x.isIntersecting) { x.target.classList.add("visible"); observateur.unobserve(x.target); } }), { threshold: .08 })
+    : null;
+  document.querySelectorAll(".apparait").forEach(e => observateur ? observateur.observe(e) : e.classList.add("visible"));
+  if (!reduit && matchMedia("(pointer: fine)").matches) {
+    document.querySelectorAll(".porte").forEach(c => {
+      c.addEventListener("mousemove", e => {
+        const r = c.getBoundingClientRect(), x = (e.clientX - r.left) / r.width - .5, y = (e.clientY - r.top) / r.height - .5;
+        c.style.transform = `perspective(700px) rotateY(${x * 8}deg) rotateX(${-y * 8}deg) translateY(-3px)`;
+      });
+      c.addEventListener("mouseleave", () => { c.style.transform = ""; });
+    });
+  }
+  document.querySelectorAll(".porte").forEach(a => a.addEventListener("click", e => {
+    e.preventDefault(); ouvrir(a.dataset.vers); history.replaceState(null, "", "#" + a.dataset.vers);
+    document.querySelector(".onglets").scrollIntoView({ behavior: reduit ? "auto" : "smooth" });
+  }));
 
   /* Application installable : mise en cache pour le hors connexion */
   if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => {});

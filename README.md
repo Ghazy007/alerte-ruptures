@@ -25,6 +25,9 @@ Les données existent, mais elles sont dispersées : un tableau de 300 lignes su
 ## Fonctionnalités
 
 - **Médicaments** : recherche tolérante (accents, majuscules, molécule), filtres par statut, lien vers la fiche ANSM et ses alternatives officielles.
+- **Ma recherche de médecin traitant** : le site prépare une liste d'appels priorisée (structures signalées comme acceptant de nouveaux patients d'abord, puis par distance), donne quoi dire au téléphone, enregistre le résultat de chaque appel et oriente vers la CPTS puis la CPAM si rien n'aboutit.
+- **Signalements collaboratifs** : chaque résultat d'appel (accepte, liste d'attente, n'accepte pas) peut être partagé anonymement et apparaît sur la carte pendant 60 jours. Base Supabase (PostgreSQL) avec sécurité au niveau des lignes : le public peut ajouter, jamais lire la table brute ; le site lit une vue agrégée. Sans configuration, le site fonctionne en mode local.
+- **Où trouver mon médicament ?** : pour un médicament en rupture ou en tension, les 5 pharmacies les plus proches parmi les 3 380 d'Île-de-France, avec appel direct et la question à poser.
 - **Médecin traitant** : carte de 762 structures (maisons de santé, centres de santé hors dentaire et ophtalmologie, CPTS), recherche par ville ou code postal, géolocalisation, structures les plus proches avec téléphone et itinéraire, guide des démarches.
 - **Tableau de bord** : évolution annuelle des déclarations, causes, classes thérapeutiques, mesures prises par l'ANSM, médicaments les plus souvent déclarés.
 - **Compréhensible par tous** : « comment ça marche » en 3 étapes, explication de chaque statut, « que faire » sur chaque fiche, guide en cas de rupture, conduite à tenir le soir et le week-end.
@@ -37,7 +40,10 @@ Les données existent, mais elles sont dispersées : un tableau de 300 lignes su
 | Service | Ce qui manque pour le lancer |
 | --- | --- |
 | Notification de retour d'un médicament | Un service d'envoi de notifications web |
-| « Ce médecin accepte de nouveaux patients » | Modération des signalements et cadre RGPD |
+| Demande de disponibilité aux pharmacies (moteur anti-spam testé, `supabase/demandes.sql`) | Pharmacies inscrites, service d'envoi, hébergement HDS — voir [docs/demandes-pharmacies.md](docs/demandes-pharmacies.md) |
+| File d'attente territoriale pour le médecin traitant | CPTS pilotes — voir [docs/medecin-traitant.md](docs/medecin-traitant.md) |
+| Partage des signalements entre patients | Créer le projet Supabase (voir `supabase/GUIDE.md`) |
+| Espace professionnels (déclaration des places) | Vérification d'identité des professionnels (Pro Santé Connect) |
 | Stock en pharmacie près de chez soi | Accord avec des pharmacies ou un fournisseur de données |
 | Espace CPTS | CPTS pilotes et hébergement certifié HDS |
 | Toute la France | Intégration du répertoire FINESS national |
@@ -91,6 +97,19 @@ Tests :
 pip install pytest
 pytest -v
 ```
+
+## Cadre juridique et données
+
+- Les signalements portent sur des **structures** (numéro FINESS), jamais sur un médecin nommé : pas de nom, pas de note, pas de texte libre.
+- Aucune donnée personnelle du patient : résultat, condition éventuelle, date, identifiant aléatoire de l'appareil (anti-doublon).
+- Affichage limité à 60 jours, conservation 12 mois, modération possible, procédure de correction pour les structures.
+- Pages [mentions légales](mentions-legales.html) et [confidentialité](confidentialite.html).
+- À faire valider par un juriste avant une ouverture large au public.
+
+## Collaborations
+
+- **Affiche à imprimer** avec QR code pour pharmacies et maisons de santé (`affiche.html`).
+- En préparation : CPTS pilotes, associations de patients.
 
 ## Limites connues
 
