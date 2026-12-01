@@ -1012,9 +1012,12 @@
   const reduit = matchMedia("(prefers-reduced-motion: reduce)").matches;
   document.querySelectorAll(".bloc, .etape, .service").forEach(e => e.classList.add("apparait"));
   const observateur = "IntersectionObserver" in window && !reduit
-    ? new IntersectionObserver(es => es.forEach(x => { if (x.isIntersecting) { x.target.classList.add("visible"); observateur.unobserve(x.target); } }), { threshold: .08 })
+    ? new IntersectionObserver(es => es.forEach(x => { if (x.isIntersecting) { x.target.classList.add("visible"); observateur.unobserve(x.target); } }),
+                               { threshold: 0, rootMargin: "0px 0px -40px 0px" })
     : null;
   document.querySelectorAll(".apparait").forEach(e => observateur ? observateur.observe(e) : e.classList.add("visible"));
+  // Filet de sécurité : rien ne doit jamais rester invisible.
+  setTimeout(() => document.querySelectorAll(".apparait:not(.visible)").forEach(e => e.classList.add("visible")), 2500);
   if (!reduit && matchMedia("(pointer: fine)").matches) {
     document.querySelectorAll(".porte").forEach(c => {
       c.addEventListener("mousemove", e => {
