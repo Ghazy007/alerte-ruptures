@@ -1,8 +1,53 @@
 {
  "source": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments",
- "collecte_le": "2026-12-01T05:47+00:00",
- "nombre": 302,
+ "collecte_le": "2026-12-02T02:31+00:00",
+ "nombre": 304,
  "medicaments": [
+  {
+   "id_ansm": "1658",
+   "statut": "Tension d'approvisionnement",
+   "mise_a_jour": "01/12/2026",
+   "nom": "Mysoline 250 mg, comprimé sécable – [primidone]",
+   "remise_dispo": "",
+   "domaine": "Neurologie",
+   "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/mysoline-250-mg-comprime-secable-primidone"
+  },
+  {
+   "id_ansm": "1657",
+   "statut": "Tension d'approvisionnement",
+   "mise_a_jour": "01/12/2026",
+   "nom": "Plaquenil 200 mg, comprimé pelliculé – [hydroxychloroquine (sulfate d')]",
+   "remise_dispo": "",
+   "domaine": "Immunologie",
+   "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/plaquenil-200-mg-comprime-pellicule-hydroxychloroquine-sulfate-d"
+  },
+  {
+   "id_ansm": "1415",
+   "statut": "Tension d'approvisionnement",
+   "mise_a_jour": "01/12/2026",
+   "nom": "Pipéracilline Panpharma 4 g, poudre pour solution injectable (I.M., I.V.) – [pipéracilline sodique] [MAJ]",
+   "remise_dispo": "",
+   "domaine": "Infectiologie",
+   "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/piperacilline-panpharma-4-g-poudre-pour-solution-injectable-i-m-i-v-piperacilline-sodique"
+  },
+  {
+   "id_ansm": "1435",
+   "statut": "Tension d'approvisionnement",
+   "mise_a_jour": "01/12/2026",
+   "nom": "Tarka LP 180 mg/2 mg, comprimé pelliculé à libération prolongée, boite de 30 comprimés et de 90 comprimés – [trandolapril/vérapamil (chlorhydrate de)] [MAJ]",
+   "remise_dispo": "",
+   "domaine": "Cardiologie",
+   "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/tarka-lp-180-mg-2-mg-comprime-pellicule-a-liberation-prolongee-boite-de-30-comprimes-et-de-90-comprimes-trandolapril-verapamil-chlorhydrate-de"
+  },
+  {
+   "id_ansm": "1438",
+   "statut": "Remise à disposition",
+   "mise_a_jour": "01/12/2026",
+   "nom": "Tarka LP 240 mg/4 mg, comprimé pelliculé à libération prolongée, boite de 90 comprimés – [trandolapril/vérapamil (chlorhydrate de)] [MAJ]",
+   "remise_dispo": "27/11/2026",
+   "domaine": "Cardiologie",
+   "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/tarka-lp-240-mg-4-mg-comprime-pellicule-a-liberation-prolongee-boite-de-90-comprimes-trandolapril-verapamil-chlorhydrate-de"
+  },
   {
    "id_ansm": "1656",
    "statut": "Tension d'approvisionnement",
@@ -83,15 +128,6 @@
    "remise_dispo": "",
    "domaine": "Oncologie/Radiothérapie, Rhumatologie",
    "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/endoxan-50-mg-comprime-enrobe-cyclophosphamide"
-  },
-  {
-   "id_ansm": "1415",
-   "statut": "Tension d'approvisionnement",
-   "mise_a_jour": "27/11/2026",
-   "nom": "Pipéracilline Panpharma 4 g, poudre pour solution injectable (I.M., I.V.) – [pipéracilline sodique] [MAJ]",
-   "remise_dispo": "",
-   "domaine": "Infectiologie",
-   "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/piperacilline-panpharma-4-g-poudre-pour-solution-injectable-i-m-i-v-piperacilline-sodique"
   },
   {
    "id_ansm": "1578",
@@ -1165,15 +1201,6 @@
    "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/ancotil-1-pour-cent-solution-pour-perfusion-flucytosine"
   },
   {
-   "id_ansm": "1435",
-   "statut": "Rupture de stock",
-   "mise_a_jour": "22/09/2026",
-   "nom": "Tarka LP 180 mg/2 mg, comprimé pelliculé à libération prolongée, boite de 30 comprimés et de 90 comprimés – [trandolapril/vérapamil (chlorhydrate de)]",
-   "remise_dispo": "",
-   "domaine": "Cardiologie",
-   "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/tarka-lp-180-mg-2-mg-comprime-pellicule-a-liberation-prolongee-boite-de-30-comprimes-et-de-90-comprimes-trandolapril-verapamil-chlorhydrate-de"
-  },
-  {
    "id_ansm": "1439",
    "statut": "Remise à disposition",
    "mise_a_jour": "22/09/2026",
@@ -2108,15 +2135,6 @@
    "remise_dispo": "08/06/2026",
    "domaine": "Infectiologie",
    "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/rovamycine-1-5-millions-ui-lyophilisat-pour-usage-parenteral-spiramycine"
-  },
-  {
-   "id_ansm": "1438",
-   "statut": "Tension d'approvisionnement",
-   "mise_a_jour": "04/06/2026",
-   "nom": "Tarka LP 240 mg/4 mg, comprimé pelliculé à libération prolongée, boite de 90 comprimés – [trandolapril/vérapamil (chlorhydrate de)]",
-   "remise_dispo": "",
-   "domaine": "Cardiologie",
-   "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/tarka-lp-240-mg-4-mg-comprime-pellicule-a-liberation-prolongee-boite-de-90-comprimes-trandolapril-verapamil-chlorhydrate-de"
   },
   {
    "id_ansm": "1472",
