@@ -1,8 +1,53 @@
 {
  "source": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments",
- "collecte_le": "2026-12-02T02:31+00:00",
- "nombre": 304,
+ "collecte_le": "2026-12-03T02:17+00:00",
+ "nombre": 305,
  "medicaments": [
+  {
+   "id_ansm": "1659",
+   "statut": "Tension d'approvisionnement",
+   "mise_a_jour": "02/12/2026",
+   "nom": "Diamox 500 mg, poudre et solvant pour préparation injectable – [acétazolamide]",
+   "remise_dispo": "",
+   "domaine": "Ophtalmologie, Pneumologie",
+   "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/diamox-500-mg-poudre-et-solvant-pour-preparation-injectable-acetazolamide"
+  },
+  {
+   "id_ansm": "1130",
+   "statut": "Rupture de stock",
+   "mise_a_jour": "02/12/2026",
+   "nom": "Trandolapril 2 mg, gélules  – [trandolapril] [MAJ]",
+   "remise_dispo": "",
+   "domaine": "Cardiologie",
+   "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/trandolapril-2-mg-gelules-trandolapril-maj"
+  },
+  {
+   "id_ansm": "1415",
+   "statut": "Tension d'approvisionnement",
+   "mise_a_jour": "02/12/2026",
+   "nom": "Pipéracilline Panpharma 4 g, poudre pour solution injectable (I.M., I.V.) – [pipéracilline sodique] [MAJ]",
+   "remise_dispo": "",
+   "domaine": "Infectiologie",
+   "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/piperacilline-panpharma-4-g-poudre-pour-solution-injectable-i-m-i-v-piperacilline-sodique"
+  },
+  {
+   "id_ansm": "1543",
+   "statut": "Tension d'approvisionnement",
+   "mise_a_jour": "02/12/2026",
+   "nom": "Fluorouracile Pfizer 50 mg/ml, solution à diluer pour perfusion - flacon de 100 ml – [fluorouracile] [MAJ]",
+   "remise_dispo": "",
+   "domaine": "Oncologie/Radiothérapie",
+   "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/fluorouracile-pfizer-50-mg-ml-solution-a-diluer-pour-perfusion-flacon-de-100-ml-fluorouracile"
+  },
+  {
+   "id_ansm": "1599",
+   "statut": "Remise à disposition",
+   "mise_a_jour": "02/12/2026",
+   "nom": "Duloxétine 30 mg et 60 mg, gélules gastro-résistantes – [duloxétine (chlorhydrate de)] [MAJ]",
+   "remise_dispo": "13/11/2026",
+   "domaine": "Psychiatrie",
+   "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/duloxetine-30-mg-et-60-mg-gelules-gastro-resistantes-duloxetine-chlorhydrate-de"
+  },
   {
    "id_ansm": "1658",
    "statut": "Tension d'approvisionnement",
@@ -20,15 +65,6 @@
    "remise_dispo": "",
    "domaine": "Immunologie",
    "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/plaquenil-200-mg-comprime-pellicule-hydroxychloroquine-sulfate-d"
-  },
-  {
-   "id_ansm": "1415",
-   "statut": "Tension d'approvisionnement",
-   "mise_a_jour": "01/12/2026",
-   "nom": "Pipéracilline Panpharma 4 g, poudre pour solution injectable (I.M., I.V.) – [pipéracilline sodique] [MAJ]",
-   "remise_dispo": "",
-   "domaine": "Infectiologie",
-   "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/piperacilline-panpharma-4-g-poudre-pour-solution-injectable-i-m-i-v-piperacilline-sodique"
   },
   {
    "id_ansm": "1435",
@@ -218,15 +254,6 @@
    "remise_dispo": "",
    "domaine": "Gynécologie",
    "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/clomid-50-mg-comprime-clomifene-citrate-de"
-  },
-  {
-   "id_ansm": "1543",
-   "statut": "Rupture de stock",
-   "mise_a_jour": "25/11/2026",
-   "nom": "Fluorouracile Pfizer 50 mg/ml, solution à diluer pour perfusion - flacon de 100 ml – [fluorouracile] [MAJ]",
-   "remise_dispo": "",
-   "domaine": "Oncologie/Radiothérapie",
-   "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/fluorouracile-pfizer-50-mg-ml-solution-a-diluer-pour-perfusion-flacon-de-100-ml-fluorouracile"
   },
   {
    "id_ansm": "1545",
@@ -461,15 +488,6 @@
    "remise_dispo": "12/11/2026",
    "domaine": "Infectiologie",
    "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/virophta-preparation-pour-collyre-lyophilisat-et-solvant-trifluridine"
-  },
-  {
-   "id_ansm": "1599",
-   "statut": "Remise à disposition",
-   "mise_a_jour": "13/11/2026",
-   "nom": "Duloxétine 30 mg et 60 mg, gélules gastro-résistantes – [duloxétine (chlorhydrate de)] [MAJ]",
-   "remise_dispo": "13/11/2026",
-   "domaine": "Psychiatrie",
-   "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/duloxetine-30-mg-et-60-mg-gelules-gastro-resistantes-duloxetine-chlorhydrate-de"
   },
   {
    "id_ansm": "1605",
@@ -2009,15 +2027,6 @@
    "remise_dispo": "18/06/2026",
    "domaine": "Oncologie/Radiothérapie",
    "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/cardioxane-500-mg-poudre-pour-solution-pour-perfusion-dexrazoxane-chlorhydrate-de"
-  },
-  {
-   "id_ansm": "1130",
-   "statut": "Tension d'approvisionnement",
-   "mise_a_jour": "18/06/2026",
-   "nom": "Trandolapril 2 mg et 4 mg – [trandolapril]",
-   "remise_dispo": "",
-   "domaine": "Cardiologie",
-   "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/trandolapril-2-mg-et-4-mg-trandolapril"
   },
   {
    "id_ansm": "3",
