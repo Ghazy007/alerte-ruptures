@@ -1,8 +1,35 @@
 {
  "source": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments",
- "collecte_le": "2026-12-03T02:17+00:00",
- "nombre": 305,
+ "collecte_le": "2026-12-04T04:17+00:00",
+ "nombre": 306,
  "medicaments": [
+  {
+   "id_ansm": "1660",
+   "statut": "Tension d'approvisionnement",
+   "mise_a_jour": "03/12/2026",
+   "nom": "Apidra solostar 100 unités/ml, solution injectable en stylo prérempli – [insuline glulisine ((bactérie/escherichia coli))]",
+   "remise_dispo": "",
+   "domaine": "Endocrinologie",
+   "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/apidra-solostar-100-unites-ml-solution-injectable-en-stylo-prerempli-insuline-glulisine-bacterie-escherichia-coli"
+  },
+  {
+   "id_ansm": "807",
+   "statut": "Rupture de stock",
+   "mise_a_jour": "03/12/2026",
+   "nom": "Tranxène 20 mg/2 ml, lyophilisat et solution pour usage parentéral – [clorazépate dipotassique] [MAJ]",
+   "remise_dispo": "",
+   "domaine": "Psychiatrie",
+   "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/tranxene-20-mg-2-ml-lyophilisat-et-solution-pour-usage-parenteral-clorazepate-dipotassique-maj"
+  },
+  {
+   "id_ansm": "1219",
+   "statut": "Remise à disposition",
+   "mise_a_jour": "03/12/2026",
+   "nom": "Celsior, solution pour conservation d’organes - [acide glutamique, calcium (chlorure de) dihydraté, glutathion, histidine, lactobionique (acide), magnésium (chlorure de) hexahydraté, mannitol, potassium (chlorure de), sodium (hydroxyde de)] [MAJ]",
+   "remise_dispo": "01/12/2026",
+   "domaine": "Néphrologie, Pneumologie, Cardiologie",
+   "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/celsior-solution-pour-conservation-dorganes-acide-glutamique-calcium-chlorure-de-dihydrate-glutathion-histidine-lactobionique-acide-magnesium-chlorure-de-hexahydrate-mannitol-potassium-chlorure-de-sodium-hydroxyde-de"
+  },
   {
    "id_ansm": "1659",
    "statut": "Tension d'approvisionnement",
@@ -146,15 +173,6 @@
    "remise_dispo": "",
    "domaine": "Infectiologie",
    "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/tamiflu-6-mg-ml-poudre-pour-suspension-buvable-oseltamivir-phosphate-d"
-  },
-  {
-   "id_ansm": "807",
-   "statut": "Rupture de stock",
-   "mise_a_jour": "27/11/2026",
-   "nom": "Tranxène 20 mg/2 ml, lyophilisat et solution pour usage parentéral – [clorazépate dipotassique] [MAJ]",
-   "remise_dispo": "",
-   "domaine": "Psychiatrie",
-   "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/tranxene-20-mg-2-ml-lyophilisat-et-solution-pour-usage-parenteral-clorazepate-dipotassique-maj"
   },
   {
    "id_ansm": "1177",
@@ -2540,15 +2558,6 @@
    "remise_dispo": "",
    "domaine": "Endocrinologie",
    "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/baqsimi-3-mg-poudre-nasale-en-recipient-unidose-glucagon"
-  },
-  {
-   "id_ansm": "1219",
-   "statut": "Rupture de stock",
-   "mise_a_jour": "13/03/2025",
-   "nom": "Celsior, solution pour conservation d’organes - [acide glutamique, calcium (chlorure de) dihydraté, glutathion, histidine, lactobionique (acide), magnésium (chlorure de) hexahydraté, mannitol, potassium (chlorure de), sodium (hydroxyde de)]",
-   "remise_dispo": "",
-   "domaine": "Néphrologie, Pneumologie, Cardiologie",
-   "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/celsior-solution-pour-conservation-dorganes-acide-glutamique-calcium-chlorure-de-dihydrate-glutathion-histidine-lactobionique-acide-magnesium-chlorure-de-hexahydrate-mannitol-potassium-chlorure-de-sodium-hydroxyde-de"
   },
   {
    "id_ansm": "1027",
