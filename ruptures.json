@@ -1,6 +1,6 @@
 {
  "source": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments",
- "collecte_le": "2026-12-04T14:51+00:00",
+ "collecte_le": "2026-12-04T22:30+00:00",
  "nombre": 306,
  "medicaments": [
   {
@@ -11,6 +11,15 @@
    "remise_dispo": "04/12/2026",
    "domaine": "Neurologie",
    "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/ropinirole-teva-0-25-mg-0-50-mg-1-mg-et-2-mg-comprimes-pellicules-ropinirole"
+  },
+  {
+   "id_ansm": "916",
+   "statut": "Rupture de stock",
+   "mise_a_jour": "04/12/2026",
+   "nom": "Malocide 50 mg comprimé pelliculé – [pyriméthamine] [MAJ]",
+   "remise_dispo": "",
+   "domaine": "Infectiologie",
+   "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/malocide-50-mg-comprime-pellicule-pyrimethamine"
   },
   {
    "id_ansm": "977",
@@ -38,6 +47,33 @@
    "remise_dispo": "",
    "domaine": "Ophtalmologie",
    "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/chlorhydrate-doxybuprocaine-thea-1-6-mg-0-4-ml-collyre-en-recipient-unidose-boites-de-20-unidoses-et-boites-de-100-unidoses-chlorhydrate-doxybuprocaine"
+  },
+  {
+   "id_ansm": "1491",
+   "statut": "Tension d'approvisionnement",
+   "mise_a_jour": "04/12/2026",
+   "nom": "Diprostene, suspension injectable en seringue pré-remplie – [bétaméthasone (dipropionate de), bétaméthasone (phosphate sodique de)] [MAJ]",
+   "remise_dispo": "",
+   "domaine": "Dermatologie, ORL, Rhumatologie",
+   "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/diprostene-suspension-injectable-en-seringue-pre-remplie-betamethasone-dipropionate-de-betamethasone-phosphate-sodique-de"
+  },
+  {
+   "id_ansm": "1562",
+   "statut": "Tension d'approvisionnement",
+   "mise_a_jour": "04/12/2026",
+   "nom": "Lévofolinate de calcium Zentiva 10 mg/ml et 25 mg/2,5 ml, solution injectable (IM/IV) – [calcium (lévofolinate de) hydraté] [MAJ]",
+   "remise_dispo": "",
+   "domaine": "Oncologie/Radiothérapie",
+   "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/levofolinate-de-calcium-zentiva-10-mg-ml-et-25-mg-2-5-ml-solution-injectable-im-iv-calcium-levofolinate-de-hydrate"
+  },
+  {
+   "id_ansm": "1624",
+   "statut": "Remise à disposition",
+   "mise_a_jour": "04/12/2026",
+   "nom": "Nifédipine Viatris L.P. 30 mg, comprimé pelliculé à libération prolongée – [nifédipine] [MAJ]",
+   "remise_dispo": "01/12/2026",
+   "domaine": "Cardiologie",
+   "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/nifedipine-viatris-l-p-30-mg-comprime-pellicule-a-liberation-prolongee-nifedipine"
   },
   {
    "id_ansm": "1660",
@@ -859,15 +895,6 @@
    "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/brevibloc-100-mg-10-ml-solution-injectable-en-flacon-esmolol-chlorhydrate-d"
   },
   {
-   "id_ansm": "1624",
-   "statut": "Tension d'approvisionnement",
-   "mise_a_jour": "26/10/2026",
-   "nom": "Nifédipine Viatris L.P. 30 mg, comprimé pelliculé à libération prolongée – [nifédipine]",
-   "remise_dispo": "",
-   "domaine": "Cardiologie",
-   "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/nifedipine-viatris-l-p-30-mg-comprime-pellicule-a-liberation-prolongee-nifedipine"
-  },
-  {
    "id_ansm": "1622",
    "statut": "Tension d'approvisionnement",
    "mise_a_jour": "23/10/2026",
@@ -1228,15 +1255,6 @@
    "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/metoprolol-sandoz-50-mg-comprime-metoprolol-tartrate-de"
   },
   {
-   "id_ansm": "916",
-   "statut": "Rupture de stock",
-   "mise_a_jour": "25/09/2026",
-   "nom": "Malocide 50 mg comprimé pelliculé – [pyriméthamine]",
-   "remise_dispo": "",
-   "domaine": "Infectiologie",
-   "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/malocide-50-mg-comprime-pellicule-pyrimethamine"
-  },
-  {
    "id_ansm": "1535",
    "statut": "Remise à disposition",
    "mise_a_jour": "25/09/2026",
@@ -1343,15 +1361,6 @@
    "remise_dispo": "18/09/2026",
    "domaine": "Infectiologie",
    "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/levmentin-1-g-200-mg-poudre-pour-solution-injectable-pour-perfusion-iv-amoxicilline-sodique-potassium-clavulanate-de"
-  },
-  {
-   "id_ansm": "1491",
-   "statut": "Tension d'approvisionnement",
-   "mise_a_jour": "18/09/2026",
-   "nom": "Diprostene, suspension injectable en seringue pré-remplie – [bétaméthasone (dipropionate de), bétaméthasone (phosphate sodique de)]",
-   "remise_dispo": "",
-   "domaine": "Dermatologie, ORL, Rhumatologie",
-   "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/diprostene-suspension-injectable-en-seringue-pre-remplie-betamethasone-dipropionate-de-betamethasone-phosphate-sodique-de"
   },
   {
    "id_ansm": "1598",
@@ -1712,15 +1721,6 @@
    "remise_dispo": "",
    "domaine": "Cardiologie",
    "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/nitrendipine-viatris-10-mg-comprime-et-nitrendipine-viatris-20-mg-comprime-secable-nitrendipine"
-  },
-  {
-   "id_ansm": "1562",
-   "statut": "Tension d'approvisionnement",
-   "mise_a_jour": "13/08/2026",
-   "nom": "Lévofolinate de calcium Zentiva 10 mg/ml et 25 mg/2,5 ml, solution injectable (IM/IV) – [calcium (lévofolinate de) hydraté]",
-   "remise_dispo": "",
-   "domaine": "Oncologie/Radiothérapie",
-   "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/levofolinate-de-calcium-zentiva-10-mg-ml-et-25-mg-2-5-ml-solution-injectable-im-iv-calcium-levofolinate-de-hydrate"
   },
   {
    "id_ansm": "1021",
