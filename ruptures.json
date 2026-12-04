@@ -1,8 +1,44 @@
 {
  "source": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments",
- "collecte_le": "2026-12-04T04:17+00:00",
+ "collecte_le": "2026-12-04T14:51+00:00",
  "nombre": 306,
  "medicaments": [
+  {
+   "id_ansm": "860",
+   "statut": "Remise à disposition",
+   "mise_a_jour": "04/12/2026",
+   "nom": "Ropinirole Teva 0,25 mg, 0,50 mg 1 mg et 2 mg, comprimés pelliculés – [ropinirole] [MAJ]",
+   "remise_dispo": "04/12/2026",
+   "domaine": "Neurologie",
+   "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/ropinirole-teva-0-25-mg-0-50-mg-1-mg-et-2-mg-comprimes-pellicules-ropinirole"
+  },
+  {
+   "id_ansm": "977",
+   "statut": "Rupture de stock",
+   "mise_a_jour": "04/12/2026",
+   "nom": "Azactam 1 g, poudre et solution pour usage parentéral – [aztréonam] [MAJ]",
+   "remise_dispo": "",
+   "domaine": "Infectiologie",
+   "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/azactam-1-g-poudre-et-solution-pour-usage-parenteral-aztreonam"
+  },
+  {
+   "id_ansm": "1180",
+   "statut": "Tension d'approvisionnement",
+   "mise_a_jour": "04/12/2026",
+   "nom": "Lutrelef 3,2 mg, poudre et solvant pour solution injectable – [gonadoréline (acétate de)] [MAJ]",
+   "remise_dispo": "",
+   "domaine": "Gynécologie",
+   "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/lutrelef-3-2-mg-poudre-et-solvant-pour-solution-injectable-gonadoreline-acetate-de"
+  },
+  {
+   "id_ansm": "1422",
+   "statut": "Tension d'approvisionnement",
+   "mise_a_jour": "04/12/2026",
+   "nom": "Chlorhydrate d'oxybuprocaïne Thea 1,6 mg/0,4 ml, collyre en récipient unidose – Boites de 20 unidoses et boites de 100 unidoses – [chlorhydrate d'oxybuprocaïne] [MAJ/ACTION REQUISE]",
+   "remise_dispo": "",
+   "domaine": "Ophtalmologie",
+   "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/chlorhydrate-doxybuprocaine-thea-1-6-mg-0-4-ml-collyre-en-recipient-unidose-boites-de-20-unidoses-et-boites-de-100-unidoses-chlorhydrate-doxybuprocaine"
+  },
   {
    "id_ansm": "1660",
    "statut": "Tension d'approvisionnement",
@@ -1435,15 +1471,6 @@
    "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/atropine-1-faure-collyre-en-solution-en-recipient-unidose-atropine-sulfate-d"
   },
   {
-   "id_ansm": "1422",
-   "statut": "Tension d'approvisionnement",
-   "mise_a_jour": "07/09/2026",
-   "nom": "Chlorhydrate d'oxybuprocaïne Thea 1,6 mg/0,4 ml, collyre en récipient unidose – Boites de 20 unidoses et boites de 100 unidoses – [chlorhydrate d'oxybuprocaïne]",
-   "remise_dispo": "",
-   "domaine": "Ophtalmologie",
-   "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/chlorhydrate-doxybuprocaine-thea-1-6-mg-0-4-ml-collyre-en-recipient-unidose-boites-de-20-unidoses-et-boites-de-100-unidoses-chlorhydrate-doxybuprocaine"
-  },
-  {
    "id_ansm": "1588",
    "statut": "Tension d'approvisionnement",
    "mise_a_jour": "07/09/2026",
@@ -1786,15 +1813,6 @@
    "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/befizal-l-p-400-mg-comprime-enrobe-a-liberation-prolongee-bezafibrate"
   },
   {
-   "id_ansm": "977",
-   "statut": "Rupture de stock",
-   "mise_a_jour": "30/07/2026",
-   "nom": "Azactam 1 g, poudre et solution pour usage parentéral – [aztréonam]",
-   "remise_dispo": "",
-   "domaine": "Infectiologie",
-   "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/azactam-1-g-poudre-et-solution-pour-usage-parenteral-aztreonam"
-  },
-  {
    "id_ansm": "1162",
    "statut": "Remise à disposition",
    "mise_a_jour": "29/07/2026",
@@ -1802,15 +1820,6 @@
    "remise_dispo": "29/07/2026",
    "domaine": "Infectiologie",
    "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/recarbrio-500-mg-500-mg-250-mg-poudre-pour-solution-pour-perfusion-cilastatine-sodique-imipenem-monohydrate-relebactam-monohydrate"
-  },
-  {
-   "id_ansm": "860",
-   "statut": "Tension d'approvisionnement",
-   "mise_a_jour": "28/07/2026",
-   "nom": "Ropinirole Teva 0,25 mg, 0,50 mg 1 mg et 2 mg, comprimés pelliculés – [ropinirole]",
-   "remise_dispo": "",
-   "domaine": "Neurologie",
-   "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/ropinirole-0-25-mg-0-5-mg-1-mg-2-mg-et-5mg-comprime-pellicule-ropinirole"
   },
   {
    "id_ansm": "1559",
@@ -2585,15 +2594,6 @@
    "remise_dispo": "",
    "domaine": "Oncologie/Radiothérapie",
    "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/pomalidomide-viatris-1-2-3-et-4-mg-gelule-pomalidomide"
-  },
-  {
-   "id_ansm": "1180",
-   "statut": "Tension d'approvisionnement",
-   "mise_a_jour": "18/12/2024",
-   "nom": "Lutrelef 3,2 mg, poudre et solvant pour solution injectable – [gonadoréline (acétate de)]",
-   "remise_dispo": "",
-   "domaine": "Gynécologie",
-   "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/lutrelef-3-2-mg-poudre-et-solvant-pour-solution-injectable-gonadoreline-acetate-de"
   },
   {
    "id_ansm": "891",
