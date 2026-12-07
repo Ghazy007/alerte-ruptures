@@ -1,8 +1,53 @@
 {
  "source": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments",
- "collecte_le": "2026-12-07T08:22+00:00",
- "nombre": 306,
+ "collecte_le": "2026-12-07T22:53+00:00",
+ "nombre": 307,
  "medicaments": [
+  {
+   "id_ansm": "1661",
+   "statut": "Tension d'approvisionnement",
+   "mise_a_jour": "07/12/2026",
+   "nom": "Spécialités à base de témozolomide – [témozolomide]",
+   "remise_dispo": "",
+   "domaine": "",
+   "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/specialites-a-base-de-temozolomide-temozolomide"
+  },
+  {
+   "id_ansm": "1548",
+   "statut": "Tension d'approvisionnement",
+   "mise_a_jour": "07/12/2026",
+   "nom": "Nexviadyme 100 mg, poudre pour solution à diluer pour perfusion – [avalglucosidase alfa] [MAJ]",
+   "remise_dispo": "",
+   "domaine": "Hépato-gastroentérologie",
+   "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/nexviadyme-100-mg-poudre-pour-solution-a-diluer-pour-perfusion-avalglucosidase-alfa"
+  },
+  {
+   "id_ansm": "1601",
+   "statut": "Tension d'approvisionnement",
+   "mise_a_jour": "07/12/2026",
+   "nom": "Spécialités à base de furosémide 20 mg et 40 mg en comprimés – [furosémide] [MAJ]",
+   "remise_dispo": "",
+   "domaine": "Cardiologie",
+   "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/specialites-a-base-de-furosemide-20-mg-et-40-mg-en-comprimes-furosemide"
+  },
+  {
+   "id_ansm": "1627",
+   "statut": "Tension d'approvisionnement",
+   "mise_a_jour": "07/12/2026",
+   "nom": "Diazépam Teva 5 mg, comprimé – [diazépam] [MAJ]",
+   "remise_dispo": "",
+   "domaine": "Psychiatrie",
+   "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/diazepam-teva-5-mg-comprime-diazepam"
+  },
+  {
+   "id_ansm": "1648",
+   "statut": "Tension d'approvisionnement",
+   "mise_a_jour": "07/12/2026",
+   "nom": "Nozinan 25 mg, comprimé pelliculé sécable – [lévomépromazine (maléate de)] [MAJ / ACTION REQUISE]",
+   "remise_dispo": "",
+   "domaine": "Psychiatrie",
+   "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/nozinan-25-mg-comprime-pellicule-secable-levomepromazine-maleate-de"
+  },
   {
    "id_ansm": "860",
    "statut": "Remise à disposition",
@@ -265,15 +310,6 @@
    "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/yellox-0-9-mg-ml-collyre-en-solution-bromfenac-sodique-sesquihydrate"
   },
   {
-   "id_ansm": "1601",
-   "statut": "Tension d'approvisionnement",
-   "mise_a_jour": "27/11/2026",
-   "nom": "Spécialités à base de furosémide 20 mg et 40 mg en comprimés – [furosémide] [MAJ]",
-   "remise_dispo": "",
-   "domaine": "Cardiologie",
-   "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/specialites-a-base-de-furosemide-20-mg-et-40-mg-en-comprimes-furosemide"
-  },
-  {
    "id_ansm": "1626",
    "statut": "Remise à disposition",
    "mise_a_jour": "27/11/2026",
@@ -371,15 +407,6 @@
    "remise_dispo": "",
    "domaine": "Oncologie/Radiothérapie",
    "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/depo-prodasone-500-mg-suspension-injectable-medroxyprogesterone"
-  },
-  {
-   "id_ansm": "1648",
-   "statut": "Tension d'approvisionnement",
-   "mise_a_jour": "23/11/2026",
-   "nom": "Nozinan 25 mg, comprimé pelliculé sécable – [lévomépromazine (maléate de)]",
-   "remise_dispo": "",
-   "domaine": "Psychiatrie",
-   "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/nozinan-25-mg-comprime-pellicule-secable-levomepromazine-maleate-de"
   },
   {
    "id_ansm": "1528",
@@ -767,15 +794,6 @@
    "remise_dispo": "04/11/2026",
    "domaine": "Oncologie/Radiothérapie",
    "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/kytril-3-mg-3-ml-solution-injectable-1-ampoule-s-en-verre-de-3-ml-granisetron-chlorhydrate-de"
-  },
-  {
-   "id_ansm": "1627",
-   "statut": "Tension d'approvisionnement",
-   "mise_a_jour": "03/11/2026",
-   "nom": "Diazépam Teva 5 mg, comprimé – [diazépam]",
-   "remise_dispo": "",
-   "domaine": "Psychiatrie",
-   "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/diazepam-teva-5-mg-comprime-diazepam"
   },
   {
    "id_ansm": "1494",
@@ -1532,15 +1550,6 @@
    "remise_dispo": "",
    "domaine": "Oncologie/Radiothérapie",
    "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/velbe-10-mg-poudre-pour-solution-injectable-i-v-vinblastine-sulfate-de"
-  },
-  {
-   "id_ansm": "1548",
-   "statut": "Rupture de stock",
-   "mise_a_jour": "01/09/2026",
-   "nom": "Nexviadyme 100 mg, poudre pour solution à diluer pour perfusion – [avalglucosidase alfa]",
-   "remise_dispo": "",
-   "domaine": "Hépato-gastroentérologie",
-   "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/nexviadyme-100-mg-poudre-pour-solution-a-diluer-pour-perfusion-avalglucosidase-alfa"
   },
   {
    "id_ansm": "1565",
