@@ -1,8 +1,17 @@
 {
  "source": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments",
- "collecte_le": "2026-12-08T10:56+00:00",
+ "collecte_le": "2026-12-08T23:34+00:00",
  "nombre": 306,
  "medicaments": [
+  {
+   "id_ansm": "1602",
+   "statut": "Remise à disposition",
+   "mise_a_jour": "08/12/2026",
+   "nom": "Mytélase 10 mg, comprimé – [chlorure d'ambénonium] [MAJ]",
+   "remise_dispo": "08/12/2026",
+   "domaine": "Neurologie",
+   "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/mytelase-10-mg-comprime-chlorure-dambenonium"
+  },
   {
    "id_ansm": "1661",
    "statut": "Tension d'approvisionnement",
@@ -1253,15 +1262,6 @@
    "remise_dispo": "01/10/2026",
    "domaine": "Ophtalmologie",
    "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/indocollyre-0-1-collyre-en-solution-indometacine"
-  },
-  {
-   "id_ansm": "1602",
-   "statut": "Tension d'approvisionnement",
-   "mise_a_jour": "30/09/2026",
-   "nom": "Mytélase 10 mg, comprimé – [Chlorure d'ambénonium]",
-   "remise_dispo": "",
-   "domaine": "Neurologie",
-   "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/mytelase-10-mg-comprime-chlorure-dambenonium"
   },
   {
    "id_ansm": "1542",
