@@ -1,8 +1,26 @@
 {
  "source": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments",
- "collecte_le": "2026-12-08T23:34+00:00",
- "nombre": 306,
+ "collecte_le": "2026-12-09T11:23+00:00",
+ "nombre": 307,
  "medicaments": [
+  {
+   "id_ansm": "1662",
+   "statut": "Tension d'approvisionnement",
+   "mise_a_jour": "09/12/2026",
+   "nom": "Clomipramine 75 mg, comprimé pelliculé sécable – [clomipramine (chlorhydrate de)]",
+   "remise_dispo": "",
+   "domaine": "Psychiatrie",
+   "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/clomipramine-75-mg-comprime-pellicule-secable-clomipramine-chlorhydrate-de"
+  },
+  {
+   "id_ansm": "1316",
+   "statut": "Tension d'approvisionnement",
+   "mise_a_jour": "09/12/2026",
+   "nom": "Clomipramine 25 mg, comprimé pelliculé – [clomipramine (chlorhydrate de)] [MAJ]",
+   "remise_dispo": "",
+   "domaine": "Psychiatrie",
+   "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/https-ansm-sante-fr-disponibilites-des-produits-de-sante-medicaments-clomipramine-viatris-25-mg-comprime-pellicule-clomipramine-chlorhydrate-de"
+  },
   {
    "id_ansm": "1602",
    "statut": "Remise à disposition",
@@ -18,7 +36,7 @@
    "mise_a_jour": "07/12/2026",
    "nom": "Spécialités à base de témozolomide – [témozolomide]",
    "remise_dispo": "",
-   "domaine": "",
+   "domaine": "Oncologie/Radiothérapie",
    "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/specialites-a-base-de-temozolomide-temozolomide"
   },
   {
@@ -666,7 +684,7 @@
    "mise_a_jour": "10/11/2026",
    "nom": "Methergin 0,20 mg/1 ml, solution injectable, ampoule (boite de 3 ampoules) - [méthylergométrine (maléate de)]",
    "remise_dispo": "",
-   "domaine": "",
+   "domaine": "Gynécologie, Cardiologie",
    "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/methergin-0-20-mg-1-ml-solution-injectable-ampoule-boite-de-3-ampoules-methylergometrine-maleate-de"
   },
   {
@@ -1883,15 +1901,6 @@
    "remise_dispo": "",
    "domaine": "Néphrologie, Rhumatologie, Cardiologie",
    "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/colchimax-comprime-pellicule-secable-colchicine-opium-poudre-d-tiemonium-metilsulfate-de"
-  },
-  {
-   "id_ansm": "1316",
-   "statut": "Tension d'approvisionnement",
-   "mise_a_jour": "20/07/2026",
-   "nom": "Clomipramine Viatris 25 mg, comprimé pelliculé – [clomipramine (chlorhydrate de)]",
-   "remise_dispo": "",
-   "domaine": "Psychiatrie",
-   "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/clomipramine-viatris-25-mg-comprime-pellicule-clomipramine-chlorhydrate-de"
   },
   {
    "id_ansm": "1465",
