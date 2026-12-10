@@ -1,8 +1,26 @@
 {
  "source": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments",
- "collecte_le": "2026-12-09T11:23+00:00",
- "nombre": 307,
+ "collecte_le": "2026-12-10T03:02+00:00",
+ "nombre": 309,
  "medicaments": [
+  {
+   "id_ansm": "1665",
+   "statut": "Tension d'approvisionnement",
+   "mise_a_jour": "09/12/2026",
+   "nom": "Isentress 400 mg, comprimé pelliculé – [raltégravir potassique]",
+   "remise_dispo": "",
+   "domaine": "Infectiologie",
+   "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/isentress-400-mg-comprime-pellicule-raltegravir-potassique"
+  },
+  {
+   "id_ansm": "1663",
+   "statut": "Tension d'approvisionnement",
+   "mise_a_jour": "09/12/2026",
+   "nom": "Valproate de sodium Aguettant 400 mg/4 ml, solution injectable – [sodium (valproate de)]",
+   "remise_dispo": "01/12/2026",
+   "domaine": "Neurologie",
+   "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/valproate-de-sodium-aguettant-400-mg-4-ml-solution-injectable-sodium-valproate-de"
+  },
   {
    "id_ansm": "1662",
    "statut": "Tension d'approvisionnement",
@@ -13,6 +31,15 @@
    "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/clomipramine-75-mg-comprime-pellicule-secable-clomipramine-chlorhydrate-de"
   },
   {
+   "id_ansm": "1086",
+   "statut": "Tension d'approvisionnement",
+   "mise_a_jour": "09/12/2026",
+   "nom": "Palipéridone Teva, suspension injectable à libération prolongée – [palipéridone] [MAJ]",
+   "remise_dispo": "",
+   "domaine": "Psychiatrie",
+   "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/paliperidone-teva-suspension-injectable-a-liberation-prolongee-paliperidone"
+  },
+  {
    "id_ansm": "1316",
    "statut": "Tension d'approvisionnement",
    "mise_a_jour": "09/12/2026",
@@ -20,6 +47,33 @@
    "remise_dispo": "",
    "domaine": "Psychiatrie",
    "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/https-ansm-sante-fr-disponibilites-des-produits-de-sante-medicaments-clomipramine-viatris-25-mg-comprime-pellicule-clomipramine-chlorhydrate-de"
+  },
+  {
+   "id_ansm": "1524",
+   "statut": "Tension d'approvisionnement",
+   "mise_a_jour": "09/12/2026",
+   "nom": "Chibroxine 0,3%, collyre en solution – [norfloxacine] [MAJ]",
+   "remise_dispo": "",
+   "domaine": "Ophtalmologie",
+   "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/chibroxine-0-3-collyre-en-solution-norfloxacine"
+  },
+  {
+   "id_ansm": "1607",
+   "statut": "Remise à disposition",
+   "mise_a_jour": "09/12/2026",
+   "nom": "Rapamune 1 mg/ml, solution buvable – [sirolimus] [MAJ]",
+   "remise_dispo": "08/12/2026",
+   "domaine": "Immunologie",
+   "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/rapamune-1-mg-ml-solution-buvable-sirolimus"
+  },
+  {
+   "id_ansm": "1610",
+   "statut": "Tension d'approvisionnement",
+   "mise_a_jour": "09/12/2026",
+   "nom": "Winrevair 60mg, poudre et solvant pour solution injectable – [sotatercept] [MAJ]",
+   "remise_dispo": "",
+   "domaine": "Cardiologie",
+   "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/winrevair-45mg-et-60mg-poudre-et-solvant-pour-solution-injectable-sotatercept"
   },
   {
    "id_ansm": "1602",
@@ -416,15 +470,6 @@
    "remise_dispo": "09/11/2026",
    "domaine": "Neurologie",
    "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/micropakine-l-p-500-mg-granules-a-liberation-prolongee-en-sachet-dose-acide-valproique-sodium-valproate-de-maj"
-  },
-  {
-   "id_ansm": "1607",
-   "statut": "Tension d'approvisionnement",
-   "mise_a_jour": "25/11/2026",
-   "nom": "Rapamune 1 mg/ml, solution buvable – [sirolimus] [MAJ]",
-   "remise_dispo": "",
-   "domaine": "Immunologie",
-   "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/rapamune-1-mg-ml-solution-buvable-sirolimus"
   },
   {
    "id_ansm": "1337",
@@ -967,15 +1012,6 @@
    "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/plasmion-solution-pour-perfusion-gelatine-fluide-modifiee-partiellement-hydrolysee-et-succinylee"
   },
   {
-   "id_ansm": "1610",
-   "statut": "Tension d'approvisionnement",
-   "mise_a_jour": "23/10/2026",
-   "nom": "Winrevair 60mg, poudre et solvant pour solution injectable – [sotatercept]",
-   "remise_dispo": "",
-   "domaine": "Cardiologie",
-   "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/winrevair-45mg-et-60mg-poudre-et-solvant-pour-solution-injectable-sotatercept"
-  },
-  {
    "id_ansm": "1621",
    "statut": "Tension d'approvisionnement",
    "mise_a_jour": "22/10/2026",
@@ -1361,15 +1397,6 @@
    "remise_dispo": "",
    "domaine": "Psychiatrie",
    "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/paliperidone-biogaran-suspension-injectable-a-liberation-prolongee-en-seringue-preremplie-paliperidone"
-  },
-  {
-   "id_ansm": "1086",
-   "statut": "Tension d'approvisionnement",
-   "mise_a_jour": "18/09/2026",
-   "nom": "Palipéridone Teva, suspension injectable à libération prolongée – [palipéridone]",
-   "remise_dispo": "",
-   "domaine": "Psychiatrie",
-   "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/paliperidone-teva-suspension-injectable-a-liberation-prolongee-paliperidone"
   },
   {
    "id_ansm": "1151",
@@ -2108,15 +2135,6 @@
    "remise_dispo": "29/05/2026",
    "domaine": "Imagerie/Radiologie, Médecine nucléaire",
    "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/norcholesterol-iode-131i-cis-bio-international-7-5-a-15-mbq-ml-solution-injectable-reference-norchol-131-6-iodomethylnorcholesterol-131-i"
-  },
-  {
-   "id_ansm": "1524",
-   "statut": "Tension d'approvisionnement",
-   "mise_a_jour": "15/06/2026",
-   "nom": "Chibroxine 0,3%, collyre en solution – [norfloxacine]",
-   "remise_dispo": "",
-   "domaine": "Ophtalmologie",
-   "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/chibroxine-0-3-collyre-en-solution-norfloxacine"
   },
   {
    "id_ansm": "1468",
