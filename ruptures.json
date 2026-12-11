@@ -1,7 +1,7 @@
 {
  "source": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments",
- "collecte_le": "2026-12-10T18:12+00:00",
- "nombre": 309,
+ "collecte_le": "2026-12-11T09:15+00:00",
+ "nombre": 308,
  "medicaments": [
   {
    "id_ansm": "1413",
@@ -2153,15 +2153,6 @@
    "remise_dispo": "15/06/2026",
    "domaine": "Oncologie/Radiothérapie",
    "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/ogivri-420-mg-poudre-pour-solution-a-diluer-pour-perfusion-trastuzumab"
-  },
-  {
-   "id_ansm": "1473",
-   "statut": "Remise à disposition",
-   "mise_a_jour": "11/06/2026",
-   "nom": "Varivax, poudre et solvant pour suspension injectable en seringue préremplie. Vaccin varicelleux (vivant) – [virus de la varicelle souche Oka (vivant, atténué) ((mammifères/humain/cellules diploïdes MRC-5))]",
-   "remise_dispo": "09/06/2026",
-   "domaine": "Infectiologie",
-   "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/varivax-poudre-et-solvant-pour-suspension-injectable-en-seringue-preremplie-vaccin-varicelleux-vivant-virus-de-la-varicelle-souche-oka-vivant-attenue-mammiferes-humain-cellules-diploides-mrc-5"
   },
   {
    "id_ansm": "1334",
