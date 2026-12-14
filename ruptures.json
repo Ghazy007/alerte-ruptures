@@ -1,8 +1,71 @@
 {
  "source": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments",
- "collecte_le": "2026-12-14T00:55+00:00",
- "nombre": 308,
+ "collecte_le": "2026-12-14T19:17+00:00",
+ "nombre": 311,
  "medicaments": [
+  {
+   "id_ansm": "1668",
+   "statut": "Tension d'approvisionnement",
+   "mise_a_jour": "14/12/2026",
+   "nom": "Mitomycine Substipharm 20 mg, poudre pour solution injectable/perfusion ou voie intravésicale – [mitomycine]",
+   "remise_dispo": "",
+   "domaine": "Oncologie/Radiothérapie",
+   "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/mitomycine-substipharm-20-mg-poudre-pour-solution-injectable-perfusion-ou-voie-intravesicale-mitomycine"
+  },
+  {
+   "id_ansm": "1667",
+   "statut": "Tension d'approvisionnement",
+   "mise_a_jour": "14/12/2026",
+   "nom": "Foscarnet Kabi 24 mg/ml, solution pour perfusion – [foscarnet sodique hexahydraté]",
+   "remise_dispo": "",
+   "domaine": "Immunologie",
+   "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/foscarnet-kabi-24-mg-ml-solution-pour-perfusion-foscarnet-sodique-hexahydrate"
+  },
+  {
+   "id_ansm": "1666",
+   "statut": "Tension d'approvisionnement",
+   "mise_a_jour": "14/12/2026",
+   "nom": "Bétaméthasone Biogaran 0,05 %, crème – [bétaméthasone (dipropionate de)]",
+   "remise_dispo": "",
+   "domaine": "Dermatologie, ORL, Rhumatologie",
+   "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/betamethasone-biogaran-0-05-creme-betamethasone-dipropionate-de"
+  },
+  {
+   "id_ansm": "10",
+   "statut": "Arrêt de commercialisation",
+   "mise_a_jour": "14/12/2026",
+   "nom": "Digidot 80mg, poudre pour solution pour perfusion (Digifab importation) – [Fragment Fab d’immunoglobuline antidigitalique ovin] [MAJ]",
+   "remise_dispo": "",
+   "domaine": "Cardiologie",
+   "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/digidot-80mg-poudre-pour-solution-pour-perfusion-digifab-importation-fragment-fab-dimmunoglobuline-antidigitalique-ovin"
+  },
+  {
+   "id_ansm": "1112",
+   "statut": "Tension d'approvisionnement",
+   "mise_a_jour": "14/12/2026",
+   "nom": "Méthylprednisolone Viatris 40 mg, poudre pour solution injectable (IM-IV) – [méthylprednisolone (hydrogénosuccinate de)] [MAJ]",
+   "remise_dispo": "",
+   "domaine": "Allergologie, ORL, Rhumatologie, Infectiologie, Neurologie",
+   "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/methylprednisolone-viatris-40-mg-poudre-pour-solution-injectable-im-iv-methylprednisolone-hydrogenosuccinate-de"
+  },
+  {
+   "id_ansm": "1488",
+   "statut": "Arrêt de commercialisation",
+   "mise_a_jour": "14/12/2026",
+   "nom": "Cardiorythmine 50 mg/10 ml, solution injectable – Importation de Gilurytmal 50 mg/10 ml, solution injectable – [ajmaline] [MAJ]",
+   "remise_dispo": "",
+   "domaine": "Cardiologie",
+   "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/cardiorythmine-50-mg-10-ml-solution-injectable-ajmaline"
+  },
+  {
+   "id_ansm": "1618",
+   "statut": "Rupture de stock",
+   "mise_a_jour": "14/12/2026",
+   "nom": "Microval, comprimé enrobé – [lévonorgestrel] [MAJ]",
+   "remise_dispo": "",
+   "domaine": "Gynécologie",
+   "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/microval-comprime-enrobe-levonorgestrel"
+  },
   {
    "id_ansm": "1413",
    "statut": "Arrêt de commercialisation",
@@ -499,15 +562,6 @@
    "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/ambrisentan-volibris-tous-dosages-ambrisentan"
   },
   {
-   "id_ansm": "1618",
-   "statut": "Tension d'approvisionnement",
-   "mise_a_jour": "23/11/2026",
-   "nom": "Microval, comprimé enrobé – [lévonorgestrel] [MAJ]",
-   "remise_dispo": "",
-   "domaine": "Gynécologie",
-   "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/microval-comprime-enrobe-levonorgestrel"
-  },
-  {
    "id_ansm": "430",
    "statut": "Arrêt de commercialisation",
    "mise_a_jour": "20/11/2026",
@@ -893,15 +947,6 @@
    "remise_dispo": "",
    "domaine": "Ophtalmologie",
    "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/mydriaticum-0-5-pour-cent-collyre-flacons-de-10-ml-tropicamide"
-  },
-  {
-   "id_ansm": "1488",
-   "statut": "Arrêt de commercialisation",
-   "mise_a_jour": "02/11/2026",
-   "nom": "Cardiorythmine 50 mg/10 ml, solution injectable – Importation de Gilurytmal 50 mg/10 ml, solution injectable – [ajmaline]",
-   "remise_dispo": "",
-   "domaine": "Cardiologie",
-   "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/cardiorythmine-50-mg-10-ml-solution-injectable-ajmaline"
   },
   {
    "id_ansm": "1566",
@@ -2254,15 +2299,6 @@
    "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/biltricide-600-mg-comprime-pellicule-quadrisecable-praziquantel"
   },
   {
-   "id_ansm": "10",
-   "statut": "Arrêt de commercialisation",
-   "mise_a_jour": "28/04/2026",
-   "nom": "Digidot 80mg, poudre pour solution pour perfusion (Digifab importation) – [Fragment Fab d’immunoglobuline antidigitalique ovin]",
-   "remise_dispo": "",
-   "domaine": "Cardiologie",
-   "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/digidot-80mg-poudre-pour-solution-pour-perfusion-digifab-importation-fragment-fab-dimmunoglobuline-antidigitalique-ovin"
-  },
-  {
    "id_ansm": "1297",
    "statut": "Rupture de stock",
    "mise_a_jour": "24/04/2026",
@@ -2342,15 +2378,6 @@
    "remise_dispo": "",
    "domaine": "Cardiologie",
    "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/soludactone-100-mg-et-200-mg-lyophilisat-et-solution-pour-usage-parenteral-canrenoate-de-potassium-trometamol"
-  },
-  {
-   "id_ansm": "1112",
-   "statut": "Tension d'approvisionnement",
-   "mise_a_jour": "05/03/2026",
-   "nom": "Méthylprednisolone Viatris 40 mg, poudre pour solution injectable (IM-IV) – [méthylprednisolone (hydrogénosuccinate de)]",
-   "remise_dispo": "",
-   "domaine": "Allergologie, ORL, Rhumatologie, Infectiologie, Neurologie",
-   "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/methylprednisolone-viatris-40-mg-poudre-pour-solution-injectable-im-iv-methylprednisolone-hydrogenosuccinate-de"
   },
   {
    "id_ansm": "1335",
