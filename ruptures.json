@@ -1,7 +1,7 @@
 {
  "source": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments",
- "collecte_le": "2026-12-14T19:17+00:00",
- "nombre": 311,
+ "collecte_le": "2026-12-15T15:25+00:00",
+ "nombre": 310,
  "medicaments": [
   {
    "id_ansm": "1668",
@@ -2189,15 +2189,6 @@
    "remise_dispo": "29/05/2026",
    "domaine": "Imagerie/Radiologie, Médecine nucléaire",
    "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/norcholesterol-iode-131i-cis-bio-international-7-5-a-15-mbq-ml-solution-injectable-reference-norchol-131-6-iodomethylnorcholesterol-131-i"
-  },
-  {
-   "id_ansm": "1468",
-   "statut": "Remise à disposition",
-   "mise_a_jour": "15/06/2026",
-   "nom": "Ogivri 420 mg, poudre pour solution à diluer pour perfusion – [trastuzumab]",
-   "remise_dispo": "15/06/2026",
-   "domaine": "Oncologie/Radiothérapie",
-   "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/ogivri-420-mg-poudre-pour-solution-a-diluer-pour-perfusion-trastuzumab"
   },
   {
    "id_ansm": "1334",
