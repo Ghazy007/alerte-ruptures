@@ -1,8 +1,62 @@
 {
  "source": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments",
- "collecte_le": "2026-12-16T08:34+00:00",
- "nombre": 311,
+ "collecte_le": "2026-12-16T19:28+00:00",
+ "nombre": 312,
  "medicaments": [
+  {
+   "id_ansm": "1671",
+   "statut": "Tension d'approvisionnement",
+   "mise_a_jour": "16/12/2026",
+   "nom": "Capvaxive, solution injectable en seringue préremplie – [vaccin pneumococcique polyosidique conjugué (21-valent)]",
+   "remise_dispo": "",
+   "domaine": "Infectiologie",
+   "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/capvaxive-solution-injectable-en-seringue-preremplie-vaccin-pneumococcique-polyosidique-conjugue-21-valent"
+  },
+  {
+   "id_ansm": "941",
+   "statut": "Tension d'approvisionnement",
+   "mise_a_jour": "16/12/2026",
+   "nom": "Zophren 2 mg/ml, solution injectable en ampoule (IV)  – [ondansétron] [MAJ]",
+   "remise_dispo": "",
+   "domaine": "Hépato-gastroentérologie",
+   "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/zophren-2-mg-ml-solution-injectable-en-ampoule-iv-ondansetron"
+  },
+  {
+   "id_ansm": "1358",
+   "statut": "Tension d'approvisionnement",
+   "mise_a_jour": "16/12/2026",
+   "nom": "Rispéridone 0,5 mg, 1 mg, 2 mg et 4 mg, comprimé orodispersible – [rispéridone] [MAJ]",
+   "remise_dispo": "",
+   "domaine": "Psychiatrie",
+   "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/risperidone-0-5-mg-1-mg-2-mg-et-4-mg-comprime-orodispersible-risperidone"
+  },
+  {
+   "id_ansm": "1406",
+   "statut": "Tension d'approvisionnement",
+   "mise_a_jour": "16/12/2026",
+   "nom": "Izalgi 500 mg/25 mg, gélule – [opium (poudre d'), paracétamol] [MAJ]",
+   "remise_dispo": "",
+   "domaine": "Traitement de la douleur",
+   "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/izalgi-500-mg-25-mg-gelule-opium-poudre-d-paracetamol"
+  },
+  {
+   "id_ansm": "1470",
+   "statut": "Tension d'approvisionnement",
+   "mise_a_jour": "16/12/2026",
+   "nom": "Betneval 0,1 %, crème – [bétaméthasone (valérate de)] [MAJ]",
+   "remise_dispo": "",
+   "domaine": "Dermatologie",
+   "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/betneval-0-1-creme-betamethasone-valerate-de"
+  },
+  {
+   "id_ansm": "1580",
+   "statut": "Remise à disposition",
+   "mise_a_jour": "16/12/2026",
+   "nom": "Lamictal 2 mg, comprimé dispersible ou à croquer – [lamotrigine] [MAJ]",
+   "remise_dispo": "11/12/2026",
+   "domaine": "Psychiatrie, Neurologie",
+   "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/lamictal-2-mg-comprime-dispersible-ou-a-croquer-lamotrigine"
+  },
   {
    "id_ansm": "1598",
    "statut": "Tension d'approvisionnement",
@@ -11,6 +65,15 @@
    "remise_dispo": "",
    "domaine": "Allergologie, ORL, Infectiologie, Neurologie",
    "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/solumedrol-120-mg-2-ml-lyophilisat-et-solution-pour-usage-parenteral-methylprednisolone-hemisuccinate-de"
+  },
+  {
+   "id_ansm": "1651",
+   "statut": "Remise à disposition",
+   "mise_a_jour": "16/12/2026",
+   "nom": "Fluanxol 4 %, solution buvable – [flupentixol (dichlorhydrate de)] [MAJ]",
+   "remise_dispo": "16/12/2026",
+   "domaine": "Neurologie",
+   "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/fluanxol-4-solution-buvable-flupentixol-dichlorhydrate-de"
   },
   {
    "id_ansm": "1670",
@@ -508,15 +571,6 @@
    "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/clopidogrel-75-mg-comprime-pellicule-clopidogrel-hydrogenosulfate-de"
   },
   {
-   "id_ansm": "1651",
-   "statut": "Tension d'approvisionnement",
-   "mise_a_jour": "27/11/2026",
-   "nom": "Fluanxol 4 %, solution buvable – [flupentixol (dichlorhydrate de)]",
-   "remise_dispo": "",
-   "domaine": "Neurologie",
-   "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/fluanxol-4-solution-buvable-flupentixol-dichlorhydrate-de"
-  },
-  {
    "id_ansm": "1650",
    "statut": "Tension d'approvisionnement",
    "mise_a_jour": "27/11/2026",
@@ -695,15 +749,6 @@
    "remise_dispo": "",
    "domaine": "Oncologie/Radiothérapie",
    "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/endoxan-500-et-1000-mg-poudre-pour-solution-injectable-cyclophosphamide"
-  },
-  {
-   "id_ansm": "1470",
-   "statut": "Tension d'approvisionnement",
-   "mise_a_jour": "19/11/2026",
-   "nom": "Betneval 0,1 %, crème – [bétaméthasone (valérate de)] [MAJ]",
-   "remise_dispo": "",
-   "domaine": "Dermatologie",
-   "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/betneval-0-1-creme-betamethasone-valerate-de"
   },
   {
    "id_ansm": "1539",
@@ -958,15 +1003,6 @@
    "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/specialites-a-base-de-propranolol-40-mg-comprime-chlorhydrate-de-propranolol"
   },
   {
-   "id_ansm": "941",
-   "statut": "Tension d'approvisionnement",
-   "mise_a_jour": "06/11/2026",
-   "nom": "Zophren 2 mg/ml, solution injectable en ampoule (IV)  – [ondansétron]",
-   "remise_dispo": "",
-   "domaine": "Hépato-gastroentérologie",
-   "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/zophren-2-mg-ml-solution-injectable-en-ampoule-iv-ondansetron"
-  },
-  {
    "id_ansm": "1534",
    "statut": "Rupture de stock",
    "mise_a_jour": "05/11/2026",
@@ -1010,15 +1046,6 @@
    "remise_dispo": "",
    "domaine": "Infectiologie",
    "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/clindamycine-600-mg-4ml-solution-injectable-clindamycine-phosphate-de"
-  },
-  {
-   "id_ansm": "1580",
-   "statut": "Tension d'approvisionnement",
-   "mise_a_jour": "02/11/2026",
-   "nom": "Lamictal 2 mg, comprimé dispersible ou à croquer – [lamotrigine]",
-   "remise_dispo": "",
-   "domaine": "Psychiatrie, Neurologie",
-   "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/lamictal-2-mg-comprime-dispersible-ou-a-croquer-lamotrigine"
   },
   {
    "id_ansm": "1302",
@@ -2191,15 +2218,6 @@
    "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/methylphenidate-viatris-lp-comprime-a-liberation-prolongee-methylphenidate-chlorhydrate-de"
   },
   {
-   "id_ansm": "1358",
-   "statut": "Tension d'approvisionnement",
-   "mise_a_jour": "16/06/2026",
-   "nom": "Rispéridone 0,5 mg, 1 mg, 2 mg et 4 mg, comprimé orodispersible - [rispéridone]",
-   "remise_dispo": "",
-   "domaine": "Psychiatrie",
-   "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/risperidone-0-5-mg-1-mg-2-mg-et-4-mg-comprime-orodispersible-risperidone"
-  },
-  {
    "id_ansm": "1334",
    "statut": "Tension d'approvisionnement",
    "mise_a_jour": "09/06/2026",
@@ -2243,15 +2261,6 @@
    "remise_dispo": "26/05/2026",
    "domaine": "Hématologie, Oncologie/Radiothérapie",
    "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/etopophos-100-mg-lyophilisat-pour-usage-parenteral-etoposide"
-  },
-  {
-   "id_ansm": "1406",
-   "statut": "Tension d'approvisionnement",
-   "mise_a_jour": "22/05/2026",
-   "nom": "Izalgi 500 mg/25 mg, gélule – [opium (poudre d'), paracétamol]",
-   "remise_dispo": "",
-   "domaine": "Traitement de la douleur",
-   "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/izalgi-500-mg-25-mg-gelule-opium-poudre-d-paracetamol"
   },
   {
    "id_ansm": "1507",
