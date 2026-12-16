@@ -1,8 +1,80 @@
 {
  "source": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments",
- "collecte_le": "2026-12-15T15:25+00:00",
- "nombre": 310,
+ "collecte_le": "2026-12-16T08:34+00:00",
+ "nombre": 311,
  "medicaments": [
+  {
+   "id_ansm": "1598",
+   "statut": "Tension d'approvisionnement",
+   "mise_a_jour": "16/12/2026",
+   "nom": "Solumedrol 120 mg/2 mL, lyophilisat et solution pour usage parentéral – [méthylprednisolone (hémisuccinate de)] [MAJ]",
+   "remise_dispo": "",
+   "domaine": "Allergologie, ORL, Infectiologie, Neurologie",
+   "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/solumedrol-120-mg-2-ml-lyophilisat-et-solution-pour-usage-parenteral-methylprednisolone-hemisuccinate-de"
+  },
+  {
+   "id_ansm": "1670",
+   "statut": "Tension d'approvisionnement",
+   "mise_a_jour": "15/12/2026",
+   "nom": "Gentamicine Panpharma 80 mg, solution injectable – [gentamicine (sulfate de)]",
+   "remise_dispo": "",
+   "domaine": "Infectiologie",
+   "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/gentamicine-panpharma-80-mg-solution-injectable-gentamicine-sulfate-de"
+  },
+  {
+   "id_ansm": "1669",
+   "statut": "Remise à disposition",
+   "mise_a_jour": "15/12/2026",
+   "nom": "Trandolapril 4 mg, gélule – [trandolapril]",
+   "remise_dispo": "04/12/2026",
+   "domaine": "Cardiologie",
+   "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/trandolapril-4-mg-gelule-trandolapril"
+  },
+  {
+   "id_ansm": "1035",
+   "statut": "Tension d'approvisionnement",
+   "mise_a_jour": "15/12/2026",
+   "nom": "Amikacine Viatris 250 mg et 1 g, poudre pour solution injectable en flacon – [amikacine (sulfate d')] [MAJ]",
+   "remise_dispo": "",
+   "domaine": "Infectiologie",
+   "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/amikacine-viatris-250-mg-500-mg-et-1-g-poudre-pour-solution-injectable-en-flacon-amikacine-sulfate-d"
+  },
+  {
+   "id_ansm": "1130",
+   "statut": "Tension d'approvisionnement",
+   "mise_a_jour": "15/12/2026",
+   "nom": "Trandolapril 2 mg, gélules  – [trandolapril] [MAJ]",
+   "remise_dispo": "",
+   "domaine": "Cardiologie",
+   "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/trandolapril-2-mg-gelules-trandolapril-maj"
+  },
+  {
+   "id_ansm": "1600",
+   "statut": "Tension d'approvisionnement",
+   "mise_a_jour": "15/12/2026",
+   "nom": "Palipéridone BGR, suspension injectable à libération prolongée en seringue préremplie – [palipéridone] [MAJ]",
+   "remise_dispo": "",
+   "domaine": "Psychiatrie",
+   "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/paliperidone-bgr-suspension-injectable-a-liberation-prolongee-en-seringue-preremplie-paliperidone"
+  },
+  {
+   "id_ansm": "1620",
+   "statut": "Tension d'approvisionnement",
+   "mise_a_jour": "15/12/2026",
+   "nom": "Mydriaticum 0,5 pour cent, collyre - [tropicamide] [MAJ]",
+   "remise_dispo": "",
+   "domaine": "Ophtalmologie",
+   "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/mydriaticum-0-5-pour-cent-collyre-flacons-de-10-ml-tropicamide"
+  },
+  {
+   "id_ansm": "1621",
+   "statut": "Tension d'approvisionnement",
+   "mise_a_jour": "15/12/2026",
+   "nom": "Rifamycine Chibret 1 000 000 UI/100 g, pommade ophtalmique – [rifamycine sodique] [MAJ]",
+   "remise_dispo": "",
+   "domaine": "Ophtalmologie, Infectiologie",
+   "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/rifamycine-chibret-1-000-000-ui-100-g-pommade-ophtalmique-rifamycine-sodique"
+  },
   {
    "id_ansm": "1668",
    "statut": "Tension d'approvisionnement",
@@ -326,15 +398,6 @@
    "remise_dispo": "",
    "domaine": "Ophtalmologie, Pneumologie",
    "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/diamox-500-mg-poudre-et-solvant-pour-preparation-injectable-acetazolamide"
-  },
-  {
-   "id_ansm": "1130",
-   "statut": "Rupture de stock",
-   "mise_a_jour": "02/12/2026",
-   "nom": "Trandolapril 2 mg, gélules  – [trandolapril] [MAJ]",
-   "remise_dispo": "",
-   "domaine": "Cardiologie",
-   "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/trandolapril-2-mg-gelules-trandolapril-maj"
   },
   {
    "id_ansm": "1415",
@@ -940,15 +1003,6 @@
    "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/lonquex-6-mg-0-6-ml-solution-injectable-lipegfilgrastim-bacterie-escherichia-coli"
   },
   {
-   "id_ansm": "1620",
-   "statut": "Tension d'approvisionnement",
-   "mise_a_jour": "03/11/2026",
-   "nom": "Mydriaticum 0,5 pour cent, collyre - [tropicamide]",
-   "remise_dispo": "",
-   "domaine": "Ophtalmologie",
-   "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/mydriaticum-0-5-pour-cent-collyre-flacons-de-10-ml-tropicamide"
-  },
-  {
    "id_ansm": "1566",
    "statut": "Tension d'approvisionnement",
    "mise_a_jour": "02/11/2026",
@@ -965,15 +1019,6 @@
    "remise_dispo": "",
    "domaine": "Psychiatrie, Neurologie",
    "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/lamictal-2-mg-comprime-dispersible-ou-a-croquer-lamotrigine"
-  },
-  {
-   "id_ansm": "1035",
-   "statut": "Tension d'approvisionnement",
-   "mise_a_jour": "30/10/2026",
-   "nom": "Amikacine Viatris 250 mg, 500 mg et 1 g, poudre pour solution injectable en flacon – [amikacine (sulfate d')]",
-   "remise_dispo": "",
-   "domaine": "Infectiologie",
-   "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/amikacine-viatris-250-mg-500-mg-et-1-g-poudre-pour-solution-injectable-en-flacon-amikacine-sulfate-d"
   },
   {
    "id_ansm": "1302",
@@ -1064,15 +1109,6 @@
    "remise_dispo": "23/10/2026",
    "domaine": "Cardiologie",
    "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/plasmion-solution-pour-perfusion-gelatine-fluide-modifiee-partiellement-hydrolysee-et-succinylee"
-  },
-  {
-   "id_ansm": "1621",
-   "statut": "Tension d'approvisionnement",
-   "mise_a_jour": "22/10/2026",
-   "nom": "Rifamycine Chibret 1 000 000 UI/100 g, pommade ophtalmique – [rifamycine sodique]",
-   "remise_dispo": "",
-   "domaine": "Ophtalmologie, Infectiologie",
-   "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/rifamycine-chibret-1-000-000-ui-100-g-pommade-ophtalmique-rifamycine-sodique"
   },
   {
    "id_ansm": "1128",
@@ -1435,15 +1471,6 @@
    "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/natulan-50-mg-gelule-procarbazine-chlorhydrate-de"
   },
   {
-   "id_ansm": "1600",
-   "statut": "Tension d'approvisionnement",
-   "mise_a_jour": "18/09/2026",
-   "nom": "Palipéridone BGR, suspension injectable à libération prolongée en seringue préremplie – [palipéridone]",
-   "remise_dispo": "",
-   "domaine": "Psychiatrie",
-   "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/paliperidone-bgr-suspension-injectable-a-liberation-prolongee-en-seringue-preremplie-paliperidone"
-  },
-  {
    "id_ansm": "1067",
    "statut": "Arrêt de commercialisation",
    "mise_a_jour": "18/09/2026",
@@ -1478,15 +1505,6 @@
    "remise_dispo": "18/09/2026",
    "domaine": "Infectiologie",
    "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/levmentin-1-g-200-mg-poudre-pour-solution-injectable-pour-perfusion-iv-amoxicilline-sodique-potassium-clavulanate-de"
-  },
-  {
-   "id_ansm": "1598",
-   "statut": "Tension d'approvisionnement",
-   "mise_a_jour": "17/09/2026",
-   "nom": "Solumedrol 120 mg/2 mL, lyophilisat et solution pour usage parentéral – [méthylprednisolone (hémisuccinate de)]",
-   "remise_dispo": "",
-   "domaine": "Allergologie, ORL, Infectiologie, Neurologie",
-   "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/solumedrol-120-mg-2-ml-lyophilisat-et-solution-pour-usage-parenteral-methylprednisolone-hemisuccinate-de"
   },
   {
    "id_ansm": "1386",
@@ -2180,15 +2198,6 @@
    "remise_dispo": "",
    "domaine": "Psychiatrie",
    "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/risperidone-0-5-mg-1-mg-2-mg-et-4-mg-comprime-orodispersible-risperidone"
-  },
-  {
-   "id_ansm": "1424",
-   "statut": "Remise à disposition",
-   "mise_a_jour": "16/06/2026",
-   "nom": "Norcholesterol iodé [131I] CIS Bio International 7,5 à 15 MBq/mL solution injectable [Référence: Norchol-131] – [6-iodométhylnorcholestérol [131 I]]",
-   "remise_dispo": "29/05/2026",
-   "domaine": "Imagerie/Radiologie, Médecine nucléaire",
-   "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/norcholesterol-iode-131i-cis-bio-international-7-5-a-15-mbq-ml-solution-injectable-reference-norchol-131-6-iodomethylnorcholesterol-131-i"
   },
   {
    "id_ansm": "1334",
