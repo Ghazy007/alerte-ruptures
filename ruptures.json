@@ -1,8 +1,44 @@
 {
  "source": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments",
- "collecte_le": "2026-12-17T09:50+00:00",
+ "collecte_le": "2026-12-17T17:55+00:00",
  "nombre": 311,
  "medicaments": [
+  {
+   "id_ansm": "969",
+   "statut": "Tension d'approvisionnement",
+   "mise_a_jour": "17/12/2026",
+   "nom": "Fluorouracile Accord 50 mg/ml, solution à diluer pour perfusion, flacon de 100 ml – [fluorouracile] [MAJ]",
+   "remise_dispo": "",
+   "domaine": "Oncologie/Radiothérapie",
+   "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/fluorouracile-accord-50-mg-ml-solution-a-diluer-pour-perfusion-flacon-de-100-ml-fluorouracile"
+  },
+  {
+   "id_ansm": "1254",
+   "statut": "Tension d'approvisionnement",
+   "mise_a_jour": "17/12/2026",
+   "nom": "Spécialités à base de Venlafaxine LP 37,5 mg et LP 75 mg en gélule à libération prolongée – [venlafaxine] [MAJ]",
+   "remise_dispo": "",
+   "domaine": "Psychiatrie",
+   "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/specialites-a-base-de-venlafaxine-lp-37-5-mg-et-lp-75-mg-en-gelule-a-liberation-prolongee-venlafaxine"
+  },
+  {
+   "id_ansm": "1592",
+   "statut": "Tension d'approvisionnement",
+   "mise_a_jour": "17/12/2026",
+   "nom": "Kaleorid LP 600 mg et 1000 mg, comprimés à libération prolongée – [potassium (chlorure de)] [MAJ]",
+   "remise_dispo": "",
+   "domaine": "Hépato-gastroentérologie",
+   "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/kaleorid-lp-600-mg-et-1000-mg-comprimes-a-liberation-prolongee-potassium-chlorure-de"
+  },
+  {
+   "id_ansm": "1657",
+   "statut": "Remise à disposition",
+   "mise_a_jour": "17/12/2026",
+   "nom": "Plaquenil 200 mg, comprimé pelliculé – [hydroxychloroquine (sulfate d')] [MAJ]",
+   "remise_dispo": "17/12/2026",
+   "domaine": "Immunologie",
+   "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/plaquenil-200-mg-comprime-pellicule-hydroxychloroquine-sulfate-d"
+  },
   {
    "id_ansm": "1671",
    "statut": "Tension d'approvisionnement",
@@ -499,15 +535,6 @@
    "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/mysoline-250-mg-comprime-secable-primidone"
   },
   {
-   "id_ansm": "1657",
-   "statut": "Tension d'approvisionnement",
-   "mise_a_jour": "01/12/2026",
-   "nom": "Plaquenil 200 mg, comprimé pelliculé – [hydroxychloroquine (sulfate d')]",
-   "remise_dispo": "",
-   "domaine": "Immunologie",
-   "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/plaquenil-200-mg-comprime-pellicule-hydroxychloroquine-sulfate-d"
-  },
-  {
    "id_ansm": "1435",
    "statut": "Tension d'approvisionnement",
    "mise_a_jour": "01/12/2026",
@@ -605,15 +632,6 @@
    "remise_dispo": "27/11/2026",
    "domaine": "Neurologie",
    "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/likozam-1-mg-ml-suspension-buvable-clobazam"
-  },
-  {
-   "id_ansm": "969",
-   "statut": "Tension d'approvisionnement",
-   "mise_a_jour": "26/11/2026",
-   "nom": "Fluorouracile Accord 50 mg/ml, solution à diluer pour perfusion, flacon de 100 ml – [fluorouracile] (MAJ]",
-   "remise_dispo": "",
-   "domaine": "Oncologie/Radiothérapie",
-   "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/fluorouracile-accord-50-mg-ml-solution-a-diluer-pour-perfusion-flacon-de-100-ml-fluorouracile"
   },
   {
    "id_ansm": "1417",
@@ -1579,15 +1597,6 @@
    "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/emylif-50-mg-film-orodispersible-riluzole"
   },
   {
-   "id_ansm": "1592",
-   "statut": "Rupture de stock",
-   "mise_a_jour": "11/09/2026",
-   "nom": "Kaleorid LP 600 mg et 1000 mg, comprimés à libération prolongée – [potassium (chlorure de)]",
-   "remise_dispo": "",
-   "domaine": "Hépato-gastroentérologie",
-   "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/kaleorid-lp-600-mg-et-1000-mg-comprimes-a-liberation-prolongee-potassium-chlorure-de"
-  },
-  {
    "id_ansm": "486",
    "statut": "Tension d'approvisionnement",
    "mise_a_jour": "11/09/2026",
@@ -2315,15 +2324,6 @@
    "remise_dispo": "",
    "domaine": "Infectiologie",
    "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/claventin-3g-200-mg-et-5g-200-mg-poudre-pour-solution-injectable-i-v-ticarcilline-sodique-acide-clavulanique"
-  },
-  {
-   "id_ansm": "1254",
-   "statut": "Tension d'approvisionnement",
-   "mise_a_jour": "13/04/2026",
-   "nom": "Spécialités à base de Venlafaxine LP 37,5 mg et LP 75 mg en gélule à libération prolongée – [venlafaxine]",
-   "remise_dispo": "",
-   "domaine": "Psychiatrie",
-   "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/specialites-a-base-de-venlafaxine-lp-37-5-mg-et-lp-75-mg-en-gelule-a-liberation-prolongee-venlafaxine"
   },
   {
    "id_ansm": "1024",
