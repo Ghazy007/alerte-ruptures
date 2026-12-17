@@ -1,7 +1,7 @@
 {
  "source": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments",
- "collecte_le": "2026-12-17T01:47+00:00",
- "nombre": 312,
+ "collecte_le": "2026-12-17T09:50+00:00",
+ "nombre": 311,
  "medicaments": [
   {
    "id_ansm": "1671",
@@ -2207,15 +2207,6 @@
    "remise_dispo": "",
    "domaine": "Hématologie, Oncologie/Radiothérapie",
    "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/alkonatrem-150-mg-gelule-chlorhydrate-de-demeclocycline"
-  },
-  {
-   "id_ansm": "470",
-   "statut": "Remise à disposition",
-   "mise_a_jour": "17/06/2026",
-   "nom": "Méthylphénidate Viatris LP, comprimé à libération prolongée – [méthylphénidate (chlorhydrate de)]",
-   "remise_dispo": "16/06/2026",
-   "domaine": "Psychiatrie",
-   "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/methylphenidate-viatris-lp-comprime-a-liberation-prolongee-methylphenidate-chlorhydrate-de"
   },
   {
    "id_ansm": "1334",
