@@ -1,8 +1,26 @@
 {
  "source": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments",
- "collecte_le": "2026-12-18T12:45+00:00",
- "nombre": 311,
+ "collecte_le": "2026-12-18T19:45+00:00",
+ "nombre": 312,
  "medicaments": [
+  {
+   "id_ansm": "1672",
+   "statut": "Rupture de stock",
+   "mise_a_jour": "18/12/2026",
+   "nom": "Olanzapine 20 mg, comprimé orodispersible – [olanzapine]",
+   "remise_dispo": "",
+   "domaine": "Psychiatrie",
+   "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/olanzapine-20-mg-comprime-orodispersible-olanzapine"
+  },
+  {
+   "id_ansm": "1586",
+   "statut": "Tension d'approvisionnement",
+   "mise_a_jour": "18/12/2026",
+   "nom": "Xarelto 1 mg/mL, granulés pour supension buvable – flacon de 250 ml – [rivaroxaban] [MAJ]",
+   "remise_dispo": "",
+   "domaine": "Cardiologie",
+   "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/xarelto-1-mg-ml-granules-pour-supension-buvable-flacon-de-250-ml-rivaroxaban"
+  },
   {
    "id_ansm": "969",
    "statut": "Tension d'approvisionnement",
@@ -1280,15 +1298,6 @@
    "remise_dispo": "",
    "domaine": "Dermatologie, Rhumatologie",
    "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/kenacort-retard-40-mg-1-ml-suspension-injectable-triamcinolone-acetonide-de"
-  },
-  {
-   "id_ansm": "1586",
-   "statut": "Rupture de stock",
-   "mise_a_jour": "19/10/2026",
-   "nom": "Xarelto 1 mg/mL, granulés pour supension buvable, flacon de 250 ml – [rivaroxaban]",
-   "remise_dispo": "",
-   "domaine": "Cardiologie",
-   "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/xarelto-1-mg-ml-granules-pour-supension-buvable-flacon-de-250-ml-rivaroxaban"
   },
   {
    "id_ansm": "1614",
