@@ -1,8 +1,53 @@
 {
  "source": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments",
- "collecte_le": "2026-12-21T05:41+00:00",
- "nombre": 312,
+ "collecte_le": "2026-12-21T15:22+00:00",
+ "nombre": 311,
  "medicaments": [
+  {
+   "id_ansm": "1316",
+   "statut": "Tension d'approvisionnement",
+   "mise_a_jour": "21/12/2026",
+   "nom": "Clomipramine 25 mg, comprimé pelliculé – [clomipramine (chlorhydrate de)] [MAJ]",
+   "remise_dispo": "",
+   "domaine": "Psychiatrie",
+   "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/https-ansm-sante-fr-disponibilites-des-produits-de-sante-medicaments-clomipramine-viatris-25-mg-comprime-pellicule-clomipramine-chlorhydrate-de"
+  },
+  {
+   "id_ansm": "1636",
+   "statut": "Tension d'approvisionnement",
+   "mise_a_jour": "21/12/2026",
+   "nom": "Sectral 40 mg/ml, solution buvable en flacon – [acébutolol (chlorhydrate d')] [MAJ]",
+   "remise_dispo": "",
+   "domaine": "Cardiologie",
+   "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/sectral-40-mg-ml-solution-buvable-en-flacon-acebutolol-chlorhydrate-d"
+  },
+  {
+   "id_ansm": "1650",
+   "statut": "Tension d'approvisionnement",
+   "mise_a_jour": "21/12/2026",
+   "nom": "Tamiflu 6 mg/ml, poudre pour suspension buvable – [oseltamivir (phosphate d')] [MAJ] [ACTION REQUISE]",
+   "remise_dispo": "",
+   "domaine": "Infectiologie",
+   "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/tamiflu-6-mg-ml-poudre-pour-suspension-buvable-oseltamivir-phosphate-d-maj-action-requise"
+  },
+  {
+   "id_ansm": "1660",
+   "statut": "Remise à disposition",
+   "mise_a_jour": "21/12/2026",
+   "nom": "Apidra solostar 100 unités/ml, solution injectable en stylo prérempli – [insuline glulisine ((bactérie/escherichia coli))] [MAJ]",
+   "remise_dispo": "18/12/2026",
+   "domaine": "Endocrinologie",
+   "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/apidra-solostar-100-unites-ml-solution-injectable-en-stylo-prerempli-insuline-glulisine-bacterie-escherichia-coli"
+  },
+  {
+   "id_ansm": "1671",
+   "statut": "Tension d'approvisionnement",
+   "mise_a_jour": "21/12/2026",
+   "nom": "Capvaxive, solution injectable en seringue préremplie – [vaccin pneumococcique polyosidique conjugué (21-valent)] [MAJ]",
+   "remise_dispo": "",
+   "domaine": "Infectiologie",
+   "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/capvaxive-solution-injectable-en-seringue-preremplie-vaccin-pneumococcique-polyosidique-conjugue-21-valent"
+  },
   {
    "id_ansm": "1672",
    "statut": "Rupture de stock",
@@ -56,15 +101,6 @@
    "remise_dispo": "17/12/2026",
    "domaine": "Immunologie",
    "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/plaquenil-200-mg-comprime-pellicule-hydroxychloroquine-sulfate-d"
-  },
-  {
-   "id_ansm": "1671",
-   "statut": "Tension d'approvisionnement",
-   "mise_a_jour": "16/12/2026",
-   "nom": "Capvaxive, solution injectable en seringue préremplie – [vaccin pneumococcique polyosidique conjugué (21-valent)]",
-   "remise_dispo": "",
-   "domaine": "Infectiologie",
-   "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/capvaxive-solution-injectable-en-seringue-preremplie-vaccin-pneumococcique-polyosidique-conjugue-21-valent"
   },
   {
    "id_ansm": "941",
@@ -319,15 +355,6 @@
    "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/paliperidone-teva-suspension-injectable-a-liberation-prolongee-paliperidone"
   },
   {
-   "id_ansm": "1316",
-   "statut": "Tension d'approvisionnement",
-   "mise_a_jour": "09/12/2026",
-   "nom": "Clomipramine 25 mg, comprimé pelliculé – [clomipramine (chlorhydrate de)] [MAJ]",
-   "remise_dispo": "",
-   "domaine": "Psychiatrie",
-   "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/https-ansm-sante-fr-disponibilites-des-produits-de-sante-medicaments-clomipramine-viatris-25-mg-comprime-pellicule-clomipramine-chlorhydrate-de"
-  },
-  {
    "id_ansm": "1524",
    "statut": "Tension d'approvisionnement",
    "mise_a_jour": "09/12/2026",
@@ -481,15 +508,6 @@
    "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/nifedipine-viatris-l-p-30-mg-comprime-pellicule-a-liberation-prolongee-nifedipine"
   },
   {
-   "id_ansm": "1660",
-   "statut": "Tension d'approvisionnement",
-   "mise_a_jour": "03/12/2026",
-   "nom": "Apidra solostar 100 unités/ml, solution injectable en stylo prérempli – [insuline glulisine ((bactérie/escherichia coli))]",
-   "remise_dispo": "",
-   "domaine": "Endocrinologie",
-   "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/apidra-solostar-100-unites-ml-solution-injectable-en-stylo-prerempli-insuline-glulisine-bacterie-escherichia-coli"
-  },
-  {
    "id_ansm": "807",
    "statut": "Rupture de stock",
    "mise_a_jour": "03/12/2026",
@@ -614,15 +632,6 @@
    "remise_dispo": "07/09/2026",
    "domaine": "Cardiologie",
    "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/clopidogrel-75-mg-comprime-pellicule-clopidogrel-hydrogenosulfate-de"
-  },
-  {
-   "id_ansm": "1650",
-   "statut": "Tension d'approvisionnement",
-   "mise_a_jour": "27/11/2026",
-   "nom": "Tamiflu 6 mg/ml, poudre pour suspension buvable – [oséltamivir (phosphate d')] [ACTION REQUISE]",
-   "remise_dispo": "",
-   "domaine": "Infectiologie",
-   "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/tamiflu-6-mg-ml-poudre-pour-suspension-buvable-oseltamivir-phosphate-d"
   },
   {
    "id_ansm": "1177",
@@ -857,15 +866,6 @@
    "remise_dispo": "",
    "domaine": "Hépato-gastroentérologie",
    "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/toxicarb-suspension-buvable-charbon-active"
-  },
-  {
-   "id_ansm": "1636",
-   "statut": "Tension d'approvisionnement",
-   "mise_a_jour": "13/11/2026",
-   "nom": "Sectral 40 mg/ml, solution buvable en flacon – [acébutolol (chlorhydrate d')]",
-   "remise_dispo": "",
-   "domaine": "Cardiologie",
-   "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/sectral-40-mg-ml-solution-buvable-en-flacon-acebutolol-chlorhydrate-d"
   },
   {
    "id_ansm": "1635",
@@ -2207,15 +2207,6 @@
    "remise_dispo": "24/06/2026",
    "domaine": "Pneumologie",
    "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/zyvoxid-100-mg-5-ml-granules-pour-suspension-buvable-linezolide"
-  },
-  {
-   "id_ansm": "1474",
-   "statut": "Remise à disposition",
-   "mise_a_jour": "19/06/2026",
-   "nom": "Cardioxane 500 mg, poudre pour solution pour perfusion – [dexrazoxane (chlorhydrate de)]",
-   "remise_dispo": "18/06/2026",
-   "domaine": "Oncologie/Radiothérapie",
-   "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/cardioxane-500-mg-poudre-pour-solution-pour-perfusion-dexrazoxane-chlorhydrate-de"
   },
   {
    "id_ansm": "3",
