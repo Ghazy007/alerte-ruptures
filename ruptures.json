@@ -1,8 +1,26 @@
 {
  "source": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments",
- "collecte_le": "2026-12-22T10:14+00:00",
- "nombre": 311,
+ "collecte_le": "2026-12-22T19:20+00:00",
+ "nombre": 312,
  "medicaments": [
+  {
+   "id_ansm": "1675",
+   "statut": "Tension d'approvisionnement",
+   "mise_a_jour": "22/12/2026",
+   "nom": "Spécialités à base de bosentan monohydraté 62,5 mg – [bosentan monohydraté]",
+   "remise_dispo": "",
+   "domaine": "Cardiologie",
+   "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/specialites-a-base-de-bosentan-monohydrate-62-5-mg-bosentan-monohydrate"
+  },
+  {
+   "id_ansm": "1248",
+   "statut": "Tension d'approvisionnement",
+   "mise_a_jour": "22/12/2026",
+   "nom": "Téralithe LP 400 mg, comprimé sécable à libération prolongée – [lithium (carbonate de)] [MAJ]",
+   "remise_dispo": "",
+   "domaine": "Psychiatrie",
+   "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/teralithe-lp-400-mg-comprime-secable-a-liberation-prolongee-lithium-carbonate-de"
+  },
   {
    "id_ansm": "1587",
    "statut": "Remise à disposition",
@@ -11,6 +29,15 @@
    "remise_dispo": "22/12/2026",
    "domaine": "Psychiatrie",
    "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/specialites-a-base-de-fluoxetine-20-mg-en-gelule-et-en-comprime-dispersible-secable-fluoxetine"
+  },
+  {
+   "id_ansm": "1662",
+   "statut": "Tension d'approvisionnement",
+   "mise_a_jour": "22/12/2026",
+   "nom": "Clomipramine 75 mg, comprimé pelliculé sécable – [clomipramine (chlorhydrate de)] [MAJ]",
+   "remise_dispo": "",
+   "domaine": "Psychiatrie",
+   "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/clomipramine-75-mg-comprime-pellicule-secable-clomipramine-chlorhydrate-de"
   },
   {
    "id_ansm": "1316",
@@ -344,15 +371,6 @@
    "remise_dispo": "01/12/2026",
    "domaine": "Neurologie",
    "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/valproate-de-sodium-aguettant-400-mg-4-ml-solution-injectable-sodium-valproate-de"
-  },
-  {
-   "id_ansm": "1662",
-   "statut": "Tension d'approvisionnement",
-   "mise_a_jour": "09/12/2026",
-   "nom": "Clomipramine 75 mg, comprimé pelliculé sécable – [clomipramine (chlorhydrate de)]",
-   "remise_dispo": "",
-   "domaine": "Psychiatrie",
-   "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/clomipramine-75-mg-comprime-pellicule-secable-clomipramine-chlorhydrate-de"
   },
   {
    "id_ansm": "1086",
@@ -839,15 +857,6 @@
    "remise_dispo": "19/11/2026",
    "domaine": "Allergologie",
    "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/jext-300-microgrammes-solution-injectable-en-stylo-prerempli-adrenaline-tartrate-d"
-  },
-  {
-   "id_ansm": "1248",
-   "statut": "Tension d'approvisionnement",
-   "mise_a_jour": "18/11/2026",
-   "nom": "Téralithe LP 400 mg, comprimé sécable à libération prolongée – [lithium (carbonate de)] [MAJ]",
-   "remise_dispo": "",
-   "domaine": "Psychiatrie",
-   "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/teralithe-lp-400-mg-comprime-secable-a-liberation-prolongee-lithium-carbonate-de"
   },
   {
    "id_ansm": "1641",
