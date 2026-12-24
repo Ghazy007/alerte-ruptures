@@ -1,8 +1,26 @@
 {
  "source": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments",
- "collecte_le": "2026-12-24T10:24+00:00",
- "nombre": 312,
+ "collecte_le": "2026-12-24T18:44+00:00",
+ "nombre": 308,
  "medicaments": [
+  {
+   "id_ansm": "1681",
+   "statut": "Tension d'approvisionnement",
+   "mise_a_jour": "24/12/2026",
+   "nom": "Paxlovid 150 mg + 100 mg, comprimé pelliculé – [nirmatrelvir, ritonavir]",
+   "remise_dispo": "",
+   "domaine": "Infectiologie",
+   "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/paxlovid-150-mg-100-mg-comprime-pellicule-nirmatrelvir-ritonavir"
+  },
+  {
+   "id_ansm": "1680",
+   "statut": "Tension d'approvisionnement",
+   "mise_a_jour": "24/12/2026",
+   "nom": "Revatio 10 mg/ml, poudre pour suspension buvable – [sildénafil (citrate de)]",
+   "remise_dispo": "",
+   "domaine": "Cardiologie",
+   "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/revatio-10-mg-ml-poudre-pour-suspension-buvable-sildenafil-citrate-de"
+  },
   {
    "id_ansm": "1675",
    "statut": "Tension d'approvisionnement",
@@ -2200,24 +2218,6 @@
    "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/quasym-l-p-gelule-a-liberation-modifiee-methylphenidate-1"
   },
   {
-   "id_ansm": "1073",
-   "statut": "Remise à disposition",
-   "mise_a_jour": "24/06/2026",
-   "nom": "Zypadhera 300 mg, poudre et solvant pour suspension injectable à libération prolongée - [olanzapine (pamoate d') monohydraté]",
-   "remise_dispo": "24/06/2026",
-   "domaine": "Psychiatrie",
-   "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/zypadhera-300-mg-poudre-et-solvant-pour-suspension-injectable-a-liberation-prolongee-olanzapine-pamoate-d-monohydrate"
-  },
-  {
-   "id_ansm": "1513",
-   "statut": "Remise à disposition",
-   "mise_a_jour": "24/06/2026",
-   "nom": "Zyvoxid 100 mg/5 ml, granulés pour suspension buvable – [linézolide]",
-   "remise_dispo": "24/06/2026",
-   "domaine": "Pneumologie",
-   "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/zyvoxid-100-mg-5-ml-granules-pour-suspension-buvable-linezolide"
-  },
-  {
    "id_ansm": "3",
    "statut": "Rupture de stock",
    "mise_a_jour": "17/06/2026",
@@ -2263,15 +2263,6 @@
    "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/cynomel-0-025-mg-comprime-secable-liothyronine-sodique"
   },
   {
-   "id_ansm": "1472",
-   "statut": "Remise à disposition",
-   "mise_a_jour": "26/05/2026",
-   "nom": "Etopophos 100 mg, lyophilisat pour usage parentéral – [étoposide]",
-   "remise_dispo": "26/05/2026",
-   "domaine": "Hématologie, Oncologie/Radiothérapie",
-   "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/etopophos-100-mg-lyophilisat-pour-usage-parenteral-etoposide"
-  },
-  {
    "id_ansm": "1507",
    "statut": "Tension d'approvisionnement",
    "mise_a_jour": "21/05/2026",
@@ -2279,24 +2270,6 @@
    "remise_dispo": "",
    "domaine": "Cardiologie",
    "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/acide-acetylsalicylique-75-mg-comprime-gastro-resistant-acide-acetylsalicylique"
-  },
-  {
-   "id_ansm": "1253",
-   "statut": "Remise à disposition",
-   "mise_a_jour": "19/05/2026",
-   "nom": "Vancomycine Viatris 125 mg, poudre pour solution à diluer pour perfusion-vancomycine – [chlorhydrate de]",
-   "remise_dispo": "07/05/2026",
-   "domaine": "Infectiologie",
-   "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/vancomycine-viatris-125-mg-poudre-pour-solution-a-diluer-pour-perfusion-vancomycine-chlorhydrate-de"
-  },
-  {
-   "id_ansm": "1143",
-   "statut": "Remise à disposition",
-   "mise_a_jour": "12/05/2026",
-   "nom": "Cyanokit 5 g, poudre pour solution pour perfusion – [hydroxocobalamine]",
-   "remise_dispo": "12/05/2026",
-   "domaine": "Anesthésie/Réanimation/Soins intensifs",
-   "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/cyanokit-5-g-poudre-pour-solution-pour-perfusion-hydroxocobalamine"
   },
   {
    "id_ansm": "1283",
@@ -2540,15 +2513,6 @@
    "remise_dispo": "",
    "domaine": "Cardiologie",
    "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/lasilix-retard-60-mg-gelule-furosemide"
-  },
-  {
-   "id_ansm": "930",
-   "statut": "Remise à disposition",
-   "mise_a_jour": "06/10/2025",
-   "nom": "Pegasys 90 microgrammes, 135 microgrammes et 180 microgrammes solution injectable en seringue préremplie – [peginterféron alfa-2a]",
-   "remise_dispo": "06/10/2025",
-   "domaine": "Infectiologie",
-   "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/pegasys-90-microgrammes-135-microgrammes-et-180-microgrammes-solution-injectable-en-seringue-preremplie-peginterferon-alfa-2a"
   },
   {
    "id_ansm": "1071",
