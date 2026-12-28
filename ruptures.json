@@ -1,8 +1,17 @@
 {
  "source": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments",
- "collecte_le": "2026-12-28T11:30+00:00",
+ "collecte_le": "2026-12-28T22:28+00:00",
  "nombre": 308,
  "medicaments": [
+  {
+   "id_ansm": "1663",
+   "statut": "Remise à disposition",
+   "mise_a_jour": "28/12/2026",
+   "nom": "Valproate de sodium Aguettant 400 mg/4 ml, solution injectable – [sodium (valproate de)] [MAJ]",
+   "remise_dispo": "09/12/2026",
+   "domaine": "Neurologie",
+   "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/valproate-de-sodium-aguettant-400-mg-4-ml-solution-injectable-sodium-valproate-de"
+  },
   {
    "id_ansm": "1681",
    "statut": "Tension d'approvisionnement",
@@ -380,15 +389,6 @@
    "remise_dispo": "",
    "domaine": "Infectiologie",
    "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/isentress-400-mg-comprime-pellicule-raltegravir-potassique"
-  },
-  {
-   "id_ansm": "1663",
-   "statut": "Tension d'approvisionnement",
-   "mise_a_jour": "09/12/2026",
-   "nom": "Valproate de sodium Aguettant 400 mg/4 ml, solution injectable – [sodium (valproate de)]",
-   "remise_dispo": "01/12/2026",
-   "domaine": "Neurologie",
-   "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/valproate-de-sodium-aguettant-400-mg-4-ml-solution-injectable-sodium-valproate-de"
   },
   {
    "id_ansm": "1086",
