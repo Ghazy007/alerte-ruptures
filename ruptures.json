@@ -1,8 +1,62 @@
 {
  "source": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments",
- "collecte_le": "2026-12-29T07:08+00:00",
- "nombre": 308,
+ "collecte_le": "2026-12-29T17:16+00:00",
+ "nombre": 311,
  "medicaments": [
+  {
+   "id_ansm": "1685",
+   "statut": "Tension d'approvisionnement",
+   "mise_a_jour": "29/12/2026",
+   "nom": "Neuleptil 4 pour cent, solution buvable – [propériciazine]",
+   "remise_dispo": "",
+   "domaine": "Psychiatrie",
+   "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/neuleptil-4-pour-cent-solution-buvable-propericiazine"
+  },
+  {
+   "id_ansm": "1684",
+   "statut": "Rupture de stock",
+   "mise_a_jour": "29/12/2026",
+   "nom": "Phelinun 200 mg, poudre et solvant pour solution à diluer pour perfusion – [melphalan (chlorhydrate de)]",
+   "remise_dispo": "",
+   "domaine": "Oncologie/Radiothérapie",
+   "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/phelinun-200-mg-poudre-et-solvant-pour-solution-a-diluer-pour-perfusion-melphalan-chlorhydrate-de"
+  },
+  {
+   "id_ansm": "1683",
+   "statut": "Tension d'approvisionnement",
+   "mise_a_jour": "29/12/2026",
+   "nom": "Spécialités à base de céfixime enfants 100 mg/5 ml, poudre pour suspension buvable en flacon – [céfixime]",
+   "remise_dispo": "",
+   "domaine": "Infectiologie",
+   "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/specialites-a-base-de-cefixime-enfants-100-mg-5-ml-poudre-pour-suspension-buvable-en-flacon-cefixime"
+  },
+  {
+   "id_ansm": "1475",
+   "statut": "Tension d'approvisionnement",
+   "mise_a_jour": "29/12/2026",
+   "nom": "Bosentan 125 mg, comprimé pelliculé – [bosentan monohydraté] [MAJ]",
+   "remise_dispo": "",
+   "domaine": "Cardiologie",
+   "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/bosentan-125-mg-comprime-pellicule-bosentan-monohydrate"
+  },
+  {
+   "id_ansm": "1659",
+   "statut": "Tension d'approvisionnement",
+   "mise_a_jour": "29/12/2026",
+   "nom": "Diamox 500 mg, poudre et solvant pour préparation injectable – [acétazolamide] [MAJ]",
+   "remise_dispo": "",
+   "domaine": "Ophtalmologie, Pneumologie",
+   "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/diamox-500-mg-poudre-et-solvant-pour-preparation-injectable-acetazolamide"
+  },
+  {
+   "id_ansm": "1664",
+   "statut": "Tension d'approvisionnement",
+   "mise_a_jour": "29/12/2026",
+   "nom": "Xurta 20 mg et 40 mg, gélule – [lisdexamfétamine (dimésilate de)] [MAJ]",
+   "remise_dispo": "",
+   "domaine": "Psychiatrie, Neurologie",
+   "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/xurta-20-mg-et-40-mg-gelule-lisdexamfetamine-dimesilate-de"
+  },
   {
    "id_ansm": "1663",
    "statut": "Remise à disposition",
@@ -73,7 +127,7 @@
    "nom": "Clomipramine 25 mg, comprimé pelliculé – [clomipramine (chlorhydrate de)] [MAJ]",
    "remise_dispo": "",
    "domaine": "Psychiatrie",
-   "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/https-ansm-sante-fr-disponibilites-des-produits-de-sante-medicaments-clomipramine-viatris-25-mg-comprime-pellicule-clomipramine-chlorhydrate-de"
+   "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/clomipramine-viatris-25-mg-comprime-pellicule-clomipramine-chlorhydrate-de"
   },
   {
    "id_ansm": "1636",
@@ -373,15 +427,6 @@
    "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/yellox-0-9-mg-ml-collyre-en-solution-bromfenac-sodique-sesquihydrate"
   },
   {
-   "id_ansm": "1664",
-   "statut": "Tension d'approvisionnement",
-   "mise_a_jour": "10/12/2026",
-   "nom": "Xurta 20 mg et 40 mg, gélule – [lisdexamfétamine (dimésilate de)]",
-   "remise_dispo": "",
-   "domaine": "Psychiatrie, Neurologie",
-   "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/xurta-20-mg-et-40-mg-gelule-lisdexamfetamine-dimesilate-de"
-  },
-  {
    "id_ansm": "1665",
    "statut": "Tension d'approvisionnement",
    "mise_a_jour": "09/12/2026",
@@ -569,15 +614,6 @@
    "remise_dispo": "01/12/2026",
    "domaine": "Néphrologie, Pneumologie, Cardiologie",
    "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/celsior-solution-pour-conservation-dorganes-acide-glutamique-calcium-chlorure-de-dihydrate-glutathion-histidine-lactobionique-acide-magnesium-chlorure-de-hexahydrate-mannitol-potassium-chlorure-de-sodium-hydroxyde-de"
-  },
-  {
-   "id_ansm": "1659",
-   "statut": "Tension d'approvisionnement",
-   "mise_a_jour": "02/12/2026",
-   "nom": "Diamox 500 mg, poudre et solvant pour préparation injectable – [acétazolamide]",
-   "remise_dispo": "",
-   "domaine": "Ophtalmologie, Pneumologie",
-   "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/diamox-500-mg-poudre-et-solvant-pour-preparation-injectable-acetazolamide"
   },
   {
    "id_ansm": "1415",
@@ -2054,15 +2090,6 @@
    "remise_dispo": "22/07/2026",
    "domaine": "Endocrinologie, Neurologie",
    "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/synacthene-0-25-mg-1-ml-solution-injectable-tetracosactide"
-  },
-  {
-   "id_ansm": "1475",
-   "statut": "Tension d'approvisionnement",
-   "mise_a_jour": "24/07/2026",
-   "nom": "Bosentan 125 mg, comprimé pelliculé – [bosentan monohydraté]",
-   "remise_dispo": "",
-   "domaine": "Cardiologie",
-   "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/bosentan-125-mg-comprime-pellicule-bosentan-monohydrate"
   },
   {
    "id_ansm": "1221",
