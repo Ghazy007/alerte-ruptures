@@ -1,8 +1,17 @@
 {
  "source": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments",
- "collecte_le": "2026-12-30T06:27+00:00",
- "nombre": 311,
+ "collecte_le": "2026-12-30T20:40+00:00",
+ "nombre": 312,
  "medicaments": [
+  {
+   "id_ansm": "1686",
+   "statut": "Tension d'approvisionnement",
+   "mise_a_jour": "30/12/2026",
+   "nom": "Kytril 2 mg, comprimé pelliculé – [granisétron (chlorhydrate de)]",
+   "remise_dispo": "",
+   "domaine": "Oncologie/Radiothérapie",
+   "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/kytril-2-mg-comprime-pellicule-granisetron-chlorhydrate-de"
+  },
   {
    "id_ansm": "1685",
    "statut": "Tension d'approvisionnement",
