@@ -1,8 +1,44 @@
 {
  "source": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments",
- "collecte_le": "2026-12-31T06:22+00:00",
- "nombre": 312,
+ "collecte_le": "2026-12-31T17:13+00:00",
+ "nombre": 313,
  "medicaments": [
+  {
+   "id_ansm": "1688",
+   "statut": "Rupture de stock",
+   "mise_a_jour": "31/12/2026",
+   "nom": "Bexarotène Cipla 75 mg, capsule molle – [bexarotène]",
+   "remise_dispo": "",
+   "domaine": "Oncologie/Radiothérapie",
+   "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/bexarotene-cipla-75-mg-capsule-molle-bexarotene"
+  },
+  {
+   "id_ansm": "1042",
+   "statut": "Arrêt de commercialisation",
+   "mise_a_jour": "31/12/2026",
+   "nom": "Cidermex, pommade ophtalmique – [néomycine (sulfate de), triamcinolone (acétonide de)] [MAJ]",
+   "remise_dispo": "",
+   "domaine": "Ophtalmologie",
+   "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/cidermex-pommade-ophtalmique-neomycine-sulfate-de-triamcinolone-acetonide-de"
+  },
+  {
+   "id_ansm": "1618",
+   "statut": "Rupture de stock",
+   "mise_a_jour": "31/12/2026",
+   "nom": "Microval, comprimé enrobé – [lévonorgestrel] [MAJ]",
+   "remise_dispo": "",
+   "domaine": "Gynécologie",
+   "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/microval-comprime-enrobe-levonorgestrel"
+  },
+  {
+   "id_ansm": "1683",
+   "statut": "Tension d'approvisionnement",
+   "mise_a_jour": "31/12/2026",
+   "nom": "Spécialités à base de céfixime enfants 100 mg/5 ml, poudre pour suspension buvable en flacon – [céfixime] [MAJ]",
+   "remise_dispo": "",
+   "domaine": "Infectiologie",
+   "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/specialites-a-base-de-cefixime-enfants-100-mg-5-ml-poudre-pour-suspension-buvable-en-flacon-cefixime"
+  },
   {
    "id_ansm": "1686",
    "statut": "Tension d'approvisionnement",
@@ -29,15 +65,6 @@
    "remise_dispo": "",
    "domaine": "Oncologie/Radiothérapie",
    "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/phelinun-200-mg-poudre-et-solvant-pour-solution-a-diluer-pour-perfusion-melphalan-chlorhydrate-de"
-  },
-  {
-   "id_ansm": "1683",
-   "statut": "Tension d'approvisionnement",
-   "mise_a_jour": "29/12/2026",
-   "nom": "Spécialités à base de céfixime enfants 100 mg/5 ml, poudre pour suspension buvable en flacon – [céfixime]",
-   "remise_dispo": "",
-   "domaine": "Infectiologie",
-   "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/specialites-a-base-de-cefixime-enfants-100-mg-5-ml-poudre-pour-suspension-buvable-en-flacon-cefixime"
   },
   {
    "id_ansm": "1475",
@@ -407,15 +434,6 @@
    "remise_dispo": "",
    "domaine": "Cardiologie",
    "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/cardiorythmine-50-mg-10-ml-solution-injectable-ajmaline"
-  },
-  {
-   "id_ansm": "1618",
-   "statut": "Rupture de stock",
-   "mise_a_jour": "14/12/2026",
-   "nom": "Microval, comprimé enrobé – [lévonorgestrel] [MAJ]",
-   "remise_dispo": "",
-   "domaine": "Gynécologie",
-   "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/microval-comprime-enrobe-levonorgestrel"
   },
   {
    "id_ansm": "1413",
@@ -2738,15 +2756,6 @@
    "remise_dispo": "",
    "domaine": "Hématologie, Oncologie/Radiothérapie",
    "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/eldisine-5-mg-poudre-pour-solution-injectable-sulfate-de-vindesine"
-  },
-  {
-   "id_ansm": "1042",
-   "statut": "Tension d'approvisionnement",
-   "mise_a_jour": "24/05/2024",
-   "nom": "Cidermex, pommade ophtalmique – [néomycine (sulfate de), triamcinolone (acétonide de)]",
-   "remise_dispo": "",
-   "domaine": "Ophtalmologie",
-   "lien": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/cidermex-pommade-ophtalmique-neomycine-sulfate-de-triamcinolone-acetonide-de"
   },
   {
    "id_ansm": "920",
